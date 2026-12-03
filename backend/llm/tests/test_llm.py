@@ -31,6 +31,7 @@ def isolate(monkeypatch, tmp_path):
         monkeypatch.delenv(k, raising=False)
     monkeypatch.setattr(config, "load_dotenv", lambda *a, **k: None)
     monkeypatch.setattr(config, "CALIBRATION_PATH", tmp_path / "calibration.json")
+    adj._CACHE.clear()
 
 
 def fake_call(deltas_by_member):

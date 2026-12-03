@@ -33,6 +33,7 @@ from .providers import ProviderError, chat, mock_chat
 
 HORIZONS = ("p_ban_12m", "p_ban_24m", "p_ban_36m")
 HISTORICAL_GUARD_DAYS = 14
+_CACHE: dict = {}   # in-process cache: identical (substance, anchor, as_of) -> same result, no re-spend
 
 SYSTEM = """You are a careful EU regulatory forecaster on a team that forecasts bans and restrictions of cosmetic ingredients under Regulation (EC) 1223/2009 (Annex II/III), CLP CMR classification (Article 15), and REACH restrictions.
 
@@ -95,7 +96,7 @@ def _passthrough(base: dict, reason: str, **extra) -> dict:
 def adjust_forecast(substance: dict, base: dict, as_of: str | None = None, enabled: bool = True,
                     use_search: bool | None = None, fetch_top: int = 0,
                     samples: int | None = None, allow_historical: bool = False,
-                    mock: bool | None = None) -> dict:
+                    mock: bool | None = None, cache: bool = True) -> dict:
     """Adjust the statistical engine's forecast with an LLM ensemble.
 
     substance: record from data/substances.json (CONTRACT.md)
@@ -120,6 +121,10 @@ def adjust_forecast(substance: dict, base: dict, as_of: str | None = None, enabl
 
     config.load_dotenv()
     is_mock = config.use_mock() if mock is None else mock
+    key = json.dumps([substance.get("id") or substance.get("name"), anchor, base.get("stage"), as_of,
+                      is_mock, use_search, fetch_top, samples], sort_keys=True, default=str)
+    if cache and key in _CACHE:
+        return json.loads(_CACHE[key])
     call = mock_chat if is_mock else chat
     if use_search is None:
         import os
@@ -194,4 +199,6 @@ def adjust_forecast(substance: dict, base: dict, as_of: str | None = None, enabl
         "tokens": {"prompt": tokens_in, "completion": tokens_out}, "cost_usd": round(cost, 6),
         "note": "LLM layer is for live forecasts only; never used in historical backtests.",
     }
+    if cache and per_model:
+        _CACHE[key] = json.dumps(out)
     return out

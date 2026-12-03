@@ -63,7 +63,9 @@ def main(argv):
         print(json.dumps({"text": text, "expected": TEST_INCI, "exact_match": text == TEST_INCI,
                           **{k: trace[k] for k in ("model", "mock", "usage", "cost_usd")}}, indent=2))
     elif cmd == "adjust":
-        subs = json.loads((REPO / "data" / "substances.json").read_text())["substances"]
+        import os
+        data = Path(os.environ.get("BANWATCH_SUBSTANCES", REPO / "data" / "substances.json"))
+        subs = json.loads(data.read_text())["substances"]
         sid = argv[2] if len(argv) > 2 else subs[0]["id"]
         sub = next(s for s in subs if s["id"] == sid)
         out = adjust_forecast(sub, _demo_base(sub))
