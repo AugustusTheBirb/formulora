@@ -325,3 +325,43 @@ SCCS_CONCLUSION = {
     "salicylic-acid": "safe_with_limits", "titanium-dioxide": "safe_with_limits", "methyl-salicylate": "safe_with_limits",
     "silver": "safe_with_limits", "hexyl-salicylate": "safe_with_limits", "o-phenylphenol": "safe_with_limits",
 }
+
+# ---------------------------------------------------------------- REACH restrictions affecting cosmetics
+# Contract stage mapping: rac_opinion = RAC opinion on the Annex XV dossier, omnibus_adopted/published = the
+# Annex XVII amending regulation. Extra stage keys: annex_xv_request, annex_xv_submitted, seac_opinion.
+R1, R2, R3 = "32018R0035", "32024R1328", "32023R2055"
+REACH_CASES = [
+    case("D4 and D5 in wash-off cosmetics", ["556-67-2", "541-02-6"], "reach_restriction", R1, "Commission Regulation (EU) 2018/35 (REACH Annex XVII entry 70)",
+         {"rac_opinion": "2016-03-10", "seac_opinion": "2016-06-09", "ban_applies": "2020-02-01"},
+         [(R1, "On 10 March 2016, the Agency's Risk Assessment Committee ('RAC') adopted its opinion"),
+          (R1, "On 9 June 2016, the Agency's Socio-Economic Assessment Committee ('SEAC') adopted its opinion"),
+          (R1, "Shall not be placed on the market in wash-off cosmetic products in a concentration equal to or greater than 0,1 % by weight of either substance, after 31 January 2020.")],
+         substance_id="d4-d5-wash-off", notes="ban_applies = day after 'after 31 January 2020'. Annex XV dossier by UK (2015) not dated in act."),
+    case("D4 and D5 in leave-on cosmetics", ["556-67-2", "541-02-6"], "reach_restriction", R2, "Commission Regulation (EU) 2024/1328 (REACH Annex XVII entry 70)",
+         {"annex_xv_request": "2016-12-15", "annex_xv_submitted": "2019-03-20", "rac_opinion": "2019-11-28", "seac_opinion": "2020-03-12", "ban_applies": "2027-06-07"},
+         [(R2, "on 15 December 2016, the Commission requested (3) the Agency to prepare a dossier pursuant to Article 69(1) of Regulation (EC) No 1907/2006 (the 'Annex XV dossier')"),
+          (R2, "On 20 March 2019, the Agency submitted the Annex XV dossier (5)"),
+          (R2, "On 28 November 2019, RAC adopted its opinion (6)"),
+          (R2, "On 12 March 2020, the Agency's Socio-Economic Assessment Committee ('SEAC') adopted its opinion (7)"),
+          (R2, "for all cosmetic products other than the ones mentioned in paragraph 3(a), paragraph 1 shall apply after 6 June 2027")],
+         substance_id="d4-d5-leave-on", notes="ban_applies = day after 'after 6 June 2027'."),
+    case("D6 (dodecamethylcyclohexasiloxane) in cosmetics", ["540-97-6"], "reach_restriction", R2, "Commission Regulation (EU) 2024/1328 (REACH Annex XVII entry 70)",
+         {"annex_xv_request": "2018-02-05", "annex_xv_submitted": "2019-03-20", "rac_opinion": "2019-11-28", "seac_opinion": "2020-03-12", "ban_applies": "2026-06-07"},
+         [(R2, "On 5 February 2018, the Commission requested (4) the Agency to include D6 in the Annex XV dossier."),
+          (R2, "On 28 November 2019, RAC adopted its opinion (6)"),
+          (R2, "in a concentration equal to or greater than 0,1 % by weight of the respective substance after 6 June 2026.")],
+         substance_id="d6-cyclohexasiloxane", notes="Wash-off cosmetics from 7 June 2026; leave-on cosmetics after 6 June 2027."),
+    case("Synthetic polymer microparticles in rinse-off cosmetics", [], "reach_restriction", R3, "Commission Regulation (EU) 2023/2055 (REACH Annex XVII entry 78, microplastics)",
+         {"annex_xv_request": "2017-11-09", "annex_xv_submitted": "2019-01-29", "rac_opinion": "2020-06-03", "seac_opinion": "2020-12-10", "ban_applies": "2027-10-17"},
+         [(R3, "On 9 November 2017, the Commission asked (9) the European Chemicals Agency ('the Agency'), pursuant to Article 69(1) of Regulation (EC) No 1907/2006, to prepare a dossier"),
+          (R3, "On 29 January 2019, the Agency published the Annex XV dossier (10)"),
+          (R3, "On 3 June 2020, the Agency's Committee for Risk Assessment (RAC) adopted an opinion (22)"),
+          (R3, "On 10 December 2020, the Agency's Committee for Socioeconomic Analysis (SEAC) adopted an opinion"),
+          (R3, "from 17 October 2027 for “rinse-off products” as defined in point (1)(a) of the Preamble to Annexes II to VI to Regulation (EC) No 1223/2009")],
+         substance_id="microplastics-rinse-off"),
+    case("Synthetic polymer microparticles in leave-on cosmetics", [], "reach_restriction", R3, "Commission Regulation (EU) 2023/2055 (REACH Annex XVII entry 78, microplastics)",
+         {"annex_xv_request": "2017-11-09", "annex_xv_submitted": "2019-01-29", "rac_opinion": "2020-06-03", "seac_opinion": "2020-12-10", "ban_applies": "2029-10-17"},
+         [(R3, "On 3 June 2020, the Agency's Committee for Risk Assessment (RAC) adopted an opinion (22)"),
+          (R3, "from 17 October 2029 for leave-on products, as defined in point (1)(b) of the Preamble to Annexes II to VI to Regulation")],
+         substance_id="microplastics-leave-on", notes="Lip products 17 October 2035; make-up/nail 2035; loose glitter 17 October 2023."),
+]

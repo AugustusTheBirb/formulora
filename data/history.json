@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:19:30+00:00",
+ "generated_at": "2026-12-03T12:22:02+00:00",
  "notes": "Dates parsed from EUR-Lex act texts (adoption = 'of DD Month YYYY', publication = OJ header, application = 'shall apply from'); RAC opinion dates from ATP recitals. 'imputed' lists stages whose date is inferred rather than quoted. 'status' distinguishes applied vs pending events.",
  "events": [
   {
@@ -5911,7 +5911,7 @@
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
-     "quote": "Opinion of 10 June 2021 concerning reaction mass of 1-(2,3-epoxypropoxy)-2,2-bis ((2,3-epoxypropoxy)methyl) butane and 1-(2,3-epoxypropoxy)-2-((2,3-epoxypropoxy)methyl)-2-hydroxymethyl butane"
+     "quote": "Opinion of 10 June 2021 Concerning reaction mass of 1-(2,3-epoxypropoxy)-2,2-bis ((2,3-epoxypropoxy)methyl) butane and 1-(2,3-epoxypropoxy)-2-((2,3-epoxypropoxy)methyl)-2-hydroxymethyl butane"
     }
    ],
    "hazard_class": null
@@ -6091,7 +6091,7 @@
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
-     "quote": "Opinion of 10 June 2021 concerning N,N-dimethyl-p-toluidine"
+     "quote": "Opinion 10 June 2021 concerning N,N-dimethyl-p-toluidine"
     }
    ],
    "hazard_class": "Carc. 1B"
@@ -6391,7 +6391,7 @@
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
-     "quote": "Opinion of 18 March 2021 concerning 3,3'-dimethylbiphenyl-4,4'-diyl diisocyanate"
+     "quote": "Opinion 18 March 2021 concerning 3,3'-dimethylbiphenyl-4,4'-diyl diisocyanate"
     }
    ],
    "hazard_class": "Carc. 2"
@@ -10158,6 +10158,294 @@
     {
      "url": "https://criticalcatalyst.com/european-union-will-ban-and-restrict-new-substances-in-cosmetics-omnibus-act-ix",
      "quote": "On 8 July 2026, the European Commission notified the World Trade Organization (WTO) about the draft Omnibus Act IX, proposing amendments to Annexes II, III, and V of the EU Cosmetics Regulation."
+    }
+   ],
+   "hazard_class": null
+  },
+  {
+   "substance_id": "d4-d5-wash-off",
+   "name": "D4 and D5 in wash-off cosmetics",
+   "cas": [
+    "556-67-2",
+    "541-02-6"
+   ],
+   "route": "reach_restriction",
+   "outcome": "reach_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": "2016-03-10",
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": null,
+    "wto_notified": null,
+    "omnibus_adopted": "2018-01-10",
+    "omnibus_published": "2018-01-11",
+    "ban_applies": "2020-02-01",
+    "seac_opinion": "2016-06-09"
+   },
+   "act": "Commission Regulation (EU) 2018/35 (REACH Annex XVII entry 70)",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "applied",
+   "notes": "ban_applies = day after 'after 31 January 2020'. Annex XV dossier by UK (2015) not dated in act.",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0035",
+     "quote": "On 10 March 2016, the Agency's Risk Assessment Committee ('RAC') adopted its opinion"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0035",
+     "quote": "On 9 June 2016, the Agency's Socio-Economic Assessment Committee ('SEAC') adopted its opinion"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0035",
+     "quote": "Shall not be placed on the market in wash-off cosmetic products in a concentration equal to or greater than 0,1 % by weight of either substance, after 31 January 2020."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0035",
+     "quote": "COMMISSION REGULATION (EU) 2018/35 of 10 January 2018"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0035",
+     "quote": "| 11.1.2018 | EN |"
+    }
+   ],
+   "hazard_class": null
+  },
+  {
+   "substance_id": "d4-d5-leave-on",
+   "name": "D4 and D5 in leave-on cosmetics",
+   "cas": [
+    "556-67-2",
+    "541-02-6"
+   ],
+   "route": "reach_restriction",
+   "outcome": "reach_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": "2019-11-28",
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": null,
+    "wto_notified": null,
+    "omnibus_adopted": "2024-05-16",
+    "omnibus_published": "2024-05-17",
+    "ban_applies": "2027-06-07",
+    "annex_xv_request": "2016-12-15",
+    "annex_xv_submitted": "2019-03-20",
+    "seac_opinion": "2020-03-12"
+   },
+   "act": "Commission Regulation (EU) 2024/1328 (REACH Annex XVII entry 70)",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "pending",
+   "notes": "ban_applies = day after 'after 6 June 2027'.",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "on 15 December 2016, the Commission requested (3) the Agency to prepare a dossier pursuant to Article 69(1) of Regulation (EC) No 1907/2006 (the 'Annex XV dossier')"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "On 20 March 2019, the Agency submitted the Annex XV dossier (5)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "On 28 November 2019, RAC adopted its opinion (6)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "On 12 March 2020, the Agency's Socio-Economic Assessment Committee ('SEAC') adopted its opinion (7)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "for all cosmetic products other than the ones mentioned in paragraph 3(a), paragraph 1 shall apply after 6 June 2027"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "COMMISSION REGULATION (EU) 2024/1328 of 16 May 2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "| | 2024/1328 | 17.5.2024 |"
+    }
+   ],
+   "hazard_class": null
+  },
+  {
+   "substance_id": "d6-cyclohexasiloxane",
+   "name": "D6 (dodecamethylcyclohexasiloxane) in cosmetics",
+   "cas": [
+    "540-97-6"
+   ],
+   "route": "reach_restriction",
+   "outcome": "reach_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": "2019-11-28",
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": null,
+    "wto_notified": null,
+    "omnibus_adopted": "2024-05-16",
+    "omnibus_published": "2024-05-17",
+    "ban_applies": "2026-06-07",
+    "annex_xv_request": "2018-02-05",
+    "annex_xv_submitted": "2019-03-20",
+    "seac_opinion": "2020-03-12"
+   },
+   "act": "Commission Regulation (EU) 2024/1328 (REACH Annex XVII entry 70)",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "applied",
+   "notes": "Wash-off cosmetics from 7 June 2026; leave-on cosmetics after 6 June 2027.",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "On 5 February 2018, the Commission requested (4) the Agency to include D6 in the Annex XV dossier."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "On 28 November 2019, RAC adopted its opinion (6)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "in a concentration equal to or greater than 0,1 % by weight of the respective substance after 6 June 2026."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "COMMISSION REGULATION (EU) 2024/1328 of 16 May 2024"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+     "quote": "| | 2024/1328 | 17.5.2024 |"
+    }
+   ],
+   "hazard_class": null
+  },
+  {
+   "substance_id": "microplastics-rinse-off",
+   "name": "Synthetic polymer microparticles in rinse-off cosmetics",
+   "cas": [],
+   "route": "reach_restriction",
+   "outcome": "reach_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": "2020-06-03",
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": null,
+    "wto_notified": null,
+    "omnibus_adopted": "2023-09-25",
+    "omnibus_published": "2023-09-27",
+    "ban_applies": "2027-10-17",
+    "annex_xv_request": "2017-11-09",
+    "annex_xv_submitted": "2019-01-29",
+    "seac_opinion": "2020-12-10"
+   },
+   "act": "Commission Regulation (EU) 2023/2055 (REACH Annex XVII entry 78, microplastics)",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "pending",
+   "notes": null,
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "On 9 November 2017, the Commission asked (9) the European Chemicals Agency ('the Agency'), pursuant to Article 69(1) of Regulation (EC) No 1907/2006, to prepare a dossier"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "On 29 January 2019, the Agency published the Annex XV dossier (10)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "On 3 June 2020, the Agency's Committee for Risk Assessment (RAC) adopted an opinion (22)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "On 10 December 2020, the Agency's Committee for Socioeconomic Analysis (SEAC) adopted an opinion"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "from 17 October 2027 for “rinse-off products” as defined in point (1)(a) of the Preamble to Annexes II to VI to Regulation (EC) No 1223/2009"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "COMMISSION REGULATION (EU) 2023/2055 of 25 September 2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "| 27.9.2023 | EN |"
+    }
+   ],
+   "hazard_class": null
+  },
+  {
+   "substance_id": "microplastics-leave-on",
+   "name": "Synthetic polymer microparticles in leave-on cosmetics",
+   "cas": [],
+   "route": "reach_restriction",
+   "outcome": "reach_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": "2020-06-03",
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": null,
+    "wto_notified": null,
+    "omnibus_adopted": "2023-09-25",
+    "omnibus_published": "2023-09-27",
+    "ban_applies": "2029-10-17",
+    "annex_xv_request": "2017-11-09",
+    "annex_xv_submitted": "2019-01-29",
+    "seac_opinion": "2020-12-10"
+   },
+   "act": "Commission Regulation (EU) 2023/2055 (REACH Annex XVII entry 78, microplastics)",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "pending",
+   "notes": "Lip products 17 October 2035; make-up/nail 2035; loose glitter 17 October 2023.",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "On 3 June 2020, the Agency's Committee for Risk Assessment (RAC) adopted an opinion (22)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "from 17 October 2029 for leave-on products, as defined in point (1)(b) of the Preamble to Annexes II to VI to Regulation"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "COMMISSION REGULATION (EU) 2023/2055 of 25 September 2023"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+     "quote": "| 27.9.2023 | EN |"
     }
    ],
    "hazard_class": null

@@ -102,6 +102,19 @@
   "available_dates": [],
   "annex_ii_added": []
  },
+ "32018R0035": {
+  "celex": "32018R0035",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0035",
+  "title": "COMMISSION REGULATION (EU) 2018/35",
+  "number": "2018/35",
+  "adopted": "2018-01-10",
+  "adopted_quote": "COMMISSION REGULATION (EU) 2018/35 of 10 January 2018",
+  "published": "2018-01-11",
+  "published_quote": "| 11.1.2018 | EN |",
+  "placing_dates": [],
+  "available_dates": [],
+  "annex_ii_added": []
+ },
  "32018R0669": {
   "celex": "32018R0669",
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0669",
@@ -4483,6 +4496,19 @@
   "available_dates": [],
   "annex_ii_added": []
  },
+ "32023R2055": {
+  "celex": "32023R2055",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2055",
+  "title": "COMMISSION REGULATION (EU) 2023/2055",
+  "number": "2023/2055",
+  "adopted": "2023-09-25",
+  "adopted_quote": "COMMISSION REGULATION (EU) 2023/2055 of 25 September 2023",
+  "published": "2023-09-27",
+  "published_quote": "| 27.9.2023 | EN |",
+  "placing_dates": [],
+  "available_dates": [],
+  "annex_ii_added": []
+ },
  "32024R0197": {
   "celex": "32024R0197",
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
@@ -4535,7 +4561,7 @@
    {
     "date": "2021-03-18",
     "name": "3,3'-dimethylbiphenyl-4,4'-diyl diisocyanate",
-    "quote": "Opinion of 18 March 2021 concerning 3,3'-dimethylbiphenyl-4,4'-diyl diisocyanate"
+    "quote": "Opinion 18 March 2021 concerning 3,3'-dimethylbiphenyl-4,4'-diyl diisocyanate"
    },
    {
     "date": "2021-03-18",
@@ -4595,7 +4621,7 @@
    {
     "date": "2021-06-10",
     "name": "N,N-dimethyl-p-toluidine",
-    "quote": "Opinion of 10 June 2021 concerning N,N-dimethyl-p-toluidine"
+    "quote": "Opinion 10 June 2021 concerning N,N-dimethyl-p-toluidine"
    },
    {
     "date": "2021-06-10",
@@ -4610,7 +4636,7 @@
    {
     "date": "2021-06-10",
     "name": "reaction mass of 1-(2,3-epoxypropoxy)-2,2-bis ((2,3-epoxypropoxy)methyl) butane and 1-(2,3-epoxypropoxy)-2-((2,3-epoxypropoxy)methyl)-2-hydroxymethyl butane",
-    "quote": "Opinion of 10 June 2021 concerning reaction mass of 1-(2,3-epoxypropoxy)-2,2-bis ((2,3-epoxypropoxy)methyl) butane and 1-(2,3-epoxypropoxy)-2-((2,3-epoxypropoxy)methyl)-2-hydroxymethyl butane"
+    "quote": "Opinion of 10 June 2021 Concerning reaction mass of 1-(2,3-epoxypropoxy)-2,2-bis ((2,3-epoxypropoxy)methyl) butane and 1-(2,3-epoxypropoxy)-2-((2,3-epoxypropoxy)methyl)-2-hydroxymethyl butane"
    },
    {
     "date": "2021-06-10",
@@ -4620,7 +4646,7 @@
    {
     "date": "2021-09-16",
     "name": "lithium carbonate [1] lithium chloride [2] lithium hydroxide [3]",
-    "quote": "Opinion of 16 September 2021 concerning lithium carbonate [1] lithium chloride [2] lithium hydroxide [3]"
+    "quote": "Opinion 16 September 2021 concerning lithium carbonate [1] lithium chloride [2] lithium hydroxide [3]"
    },
    {
     "date": "2021-09-16",
@@ -4848,6 +4874,19 @@
    "2026-05-01",
    "2027-05-01"
   ],
+  "annex_ii_added": []
+ },
+ "32024R1328": {
+  "celex": "32024R1328",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1328",
+  "title": "COMMISSION REGULATION (EU) 2024/1328",
+  "number": "2024/1328",
+  "adopted": "2024-05-16",
+  "adopted_quote": "COMMISSION REGULATION (EU) 2024/1328 of 16 May 2024",
+  "published": "2024-05-17",
+  "published_quote": "| | 2024/1328 | 17.5.2024 |",
+  "placing_dates": [],
+  "available_dates": [],
   "annex_ii_added": []
  },
  "32024R2564": {

@@ -179,7 +179,7 @@ def curated_events(cases, route):
     out = []
     for c in cases:
         st = empty_stages()
-        st.update({k: v for k, v in c.get("stages", {}).items() if k in st})
+        st.update(c.get("stages", {}))  # extra REACH keys (annex_xv_*, seac_opinion) allowed
         ev = {"substance_id": c.get("substance_id") or slug(c["name"]), "name": c["name"], "cas": c.get("cas", []),
               "route": c.get("route", route), "outcome": c["outcome"], "stages": st, "act": c.get("act"),
               "atp": c.get("atp"), "annex_entry": c.get("annex_entry"), "imputed": c.get("imputed", []),

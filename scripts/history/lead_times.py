@@ -23,6 +23,8 @@ PAIRS = [
     ("sccs_final", "wto_notified"), ("sccs_final", "omnibus_adopted"), ("sccs_final", "ban_applies"),
     ("wto_notified", "omnibus_adopted"), ("wto_notified", "ban_applies"),
     ("omnibus_adopted", "ban_applies"), ("omnibus_published", "ban_applies"),
+    ("rac_opinion", "omnibus_adopted"), ("annex_xv_request", "annex_xv_submitted"), ("annex_xv_submitted", "rac_opinion"),
+    ("rac_opinion", "seac_opinion"), ("seac_opinion", "omnibus_adopted"), ("annex_xv_submitted", "ban_applies"),
 ]
 
 
