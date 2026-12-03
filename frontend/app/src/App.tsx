@@ -3,7 +3,7 @@ import { analyzeImage, analyzeText, ApiError, startCheckout, type AnalyzeResult,
 import demo from './demo_products.json'
 
 type Product = { id: string; name: string; category: string; inci_text: string }
-const DEMOS: Product[] = (demo as { products: Product[] }).products
+const DEMOS: Product[] = (demo as { products: Product[] }).products.filter(p => ['spf50-fluid', 'lash-serum'].includes(p.id))
 
 type Job = { kind: 'text'; text: string; llm: boolean; label: string } | { kind: 'image'; file: File; llm: boolean; label: string }
 type Err = { title: string; body: string }
@@ -32,7 +32,7 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
 /* ---------- grouping ---------- */
 type GroupKey = 'law' | 'likely' | 'watch' | 'clear' | 'unrec'
 const GROUPS: { key: GroupKey; title: string; note: string; f: string; c2: string; dot: string }[] = [
-  { key: 'law', title: 'Set in law', note: 'Banned, or a ban date is already written into law.', f: '#fbd9d6', c2: '#a8321b', dot: '#e8553a' },
+  { key: 'law', title: 'Banned or restricted', note: 'Already banned or restricted in the EU, or the date is fixed in law.', f: '#fbd9d6', c2: '#a8321b', dot: '#e8553a' },
   { key: 'likely', title: 'Likely', note: 'The EU is far along the path to a ban or restriction.', f: '#fdefc4', c2: '#80540c', dot: '#f2b045' },
   { key: 'watch', title: 'Watch', note: 'Early signals. Worth keeping an eye on.', f: '#fff3e6', c2: '#80540c', dot: '#f2b045' },
   { key: 'clear', title: 'Clear', note: 'No open EU ban or restriction procedure that we track.', f: '#dcebd5', c2: '#3e6536', dot: '#a9cfa0' },
@@ -52,6 +52,7 @@ export default function App() {
   const [result, setResult] = useState<AnalyzeResult | null>(() => { try { return JSON.parse(sessionStorage.getItem('fl.result') || 'null') } catch { return null } })
   const [label, setLabel] = useState<string>(() => sessionStorage.getItem('fl.label') || 'Your formula')
   const [job, setJob] = useState<Job | null>(null)
+  const [finishing, setFinishing] = useState(false)
   const [err, setErr] = useState<Err | null>(null)
   const [checkout, setCheckout] = useState<{ product: 'report' | 'watch'; res?: CheckoutResult; err?: string } | null>(null)
 
@@ -62,6 +63,7 @@ export default function App() {
     try {
       const r = j.kind === 'text' ? await analyzeText(j.text, j.llm) : await analyzeImage(j.file, j.llm)
       if (!r.ingredients?.length) throw new ApiError('http', j.kind === 'image' ? "We couldn't read any ingredients on that photo. Try a sharper, straight-on shot of the INCI list, or paste the text." : "We couldn't find any ingredients in that text. Paste the INCI list, separated by commas.")
+      setFinishing(true); await new Promise(res => setTimeout(res, 550))
       setResult(r); setLabel(j.label)
       try { sessionStorage.setItem('fl.result', JSON.stringify(r)); sessionStorage.setItem('fl.label', j.label) } catch { /* quota */ }
       location.hash = '#report'; scrollTo(0, 0)
@@ -72,7 +74,7 @@ export default function App() {
         title: ae.kind === 'down' ? 'The forecaster is offline' : ocr ? "We couldn't read that label" : "That didn't work",
         body: ocr && ae.kind === 'http' && /answered 5\d\d/.test(ae.message) ? "We couldn't read the ingredients on that photo. Try a sharper, straight-on shot of the INCI list, or paste the text instead." : ae.message,
       })
-    } finally { setJob(null) }
+    } finally { setJob(null); setFinishing(false) }
   }
 
   async function buy(product: 'report' | 'watch') {
@@ -87,7 +89,7 @@ export default function App() {
   const showReport = hash === '#report' && result
   return (
     <>
-      {job ? <Loading job={job} /> : showReport ? <Report r={result} label={label} onBuy={buy} /> : <Landing onRun={run} err={err} clearErr={() => setErr(null)} />}
+      {job ? <Loading job={job} done={finishing} /> : showReport ? <Report r={result} label={label} onBuy={buy} /> : <Landing onRun={run} err={err} clearErr={() => setErr(null)} />}
       {checkout && <CheckoutModal c={checkout} onClose={() => setCheckout(null)} />}
     </>
   )
@@ -140,7 +142,7 @@ function Landing({ onRun, err, clearErr }: { onRun: (j: Job) => void; err: Err |
               <label className="tog"><input type="checkbox" checked={llm} onChange={e => setLlm(e.target.checked)} /><span className="sw" />Ask the AI panel (slower)</label>
             </div>
             <div className="chips"><span>Try an example</span>
-              {DEMOS.map(p => <button key={p.id} type="button" className="chip" onClick={() => onRun({ kind: 'text', text: p.inci_text, llm, label: p.name })}>{p.name}</button>)}
+              <div className="exs">{DEMOS.map(p => <button key={p.id} type="button" className="ex" onClick={() => onRun({ kind: 'text', text: p.inci_text, llm, label: p.name })}><b>{p.name}</b><small>{p.id === 'lash-serum' ? 'Lash serum' : 'Sunscreen'}</small></button>)}</div>
             </div>
             {err && <div className="alert" role="alert"><b>{err.title}</b><span>{err.body}</span><button className="x" onClick={clearErr} aria-label="Dismiss">Close</button></div>}
           </div>
@@ -203,7 +205,7 @@ function Diagram() {
     <div className="dg" ref={st}>
       <svg className="wires" ref={w} aria-hidden="true" />
       <div className="col l">
-        <div className="card" data-pin="p1" style={{ ['--f' as string]: '#fbd9d6', ['--c2' as string]: '#a8321b' }}><span className="t">Set in law</span><b>DHHB</b><div className="v">1 Jan 2027</div></div>
+        <div className="card" data-pin="p1" style={{ ['--f' as string]: '#fbd9d6', ['--c2' as string]: '#a8321b' }}><span className="t">Restricted</span><b>DHHB</b><div className="v">1 Jan 2027</div></div>
         <div className="card" data-pin="p2" style={{ ['--f' as string]: '#fdefc4', ['--c2' as string]: '#80540c' }}><span className="t">Likely</span><b>Octocrylene</b><div className="v">78%<small>by end 2029</small></div></div>
       </div>
       <div className="shot">
@@ -229,7 +231,7 @@ function Diagram() {
 }
 
 /* ---------- loading ---------- */
-function Loading({ job }: { job: Job }) {
+function Loading({ job, done: finished }: { job: Job; done?: boolean }) {
   const [t, setT] = useState(0)
   useEffect(() => { const s = performance.now(); const id = setInterval(() => setT(performance.now() - s), 100); return () => clearInterval(id) }, [])
   const steps = [
@@ -240,7 +242,7 @@ function Loading({ job }: { job: Job }) {
     ...(job.llm ? [['Asking the AI panel to review each forecast', 24000]] as [string, number][] : []),
   ]
   const total = steps.reduce((a, s) => a + s[1], 0)
-  const frac = Math.min(0.95, 1 - Math.exp(-t / (total * 0.6)))
+  const frac = finished ? 1 : Math.min(0.95, 1 - Math.exp(-t / (total * 0.6)))
   let acc = 0; const done = frac * total
   return (
     <header className="hero full"><div className="wrap">
@@ -276,7 +278,7 @@ function Report({ r, label, onBuy }: { r: AnalyzeResult; label: string; onBuy: (
             </div>
           </div>
           <div className="tally">
-            {([['law', 'Set in law'], ['likely', 'Likely'], ['watch', 'Watch'], ['clear', 'Clear']] as [GroupKey, string][]).map(([k, t]) => {
+            {([['law', 'Banned or restricted'], ['likely', 'Likely'], ['watch', 'Watch'], ['clear', 'Clear']] as [GroupKey, string][]).map(([k, t]) => {
               const g = GROUPS.find(x => x.key === k)!
               return <div key={k} className="card" style={{ ['--f' as string]: g.f, ['--c2' as string]: g.c2 }}><span className="t">{t}</span><div className="v">{count(k)}</div></div>
             })}
@@ -323,7 +325,7 @@ function IngCard({ i, g }: { i: Ingredient; g: typeof GROUPS[number] }) {
   return (
     <article className="card rc" style={{ ['--f' as string]: g.f, ['--c2' as string]: g.c2 }}>
       <div className="rtop">
-        <div><span className="t">{g.title}{i.status_today === 'restricted' && g.key !== 'clear' ? ' · restricted today' : ''}</span><b>{i.input}</b>{showName && <span className="aka">{i.name}</span>}</div>
+        <div><span className="t">{g.key === 'law' ? (i.status_today === 'banned' ? 'Banned' : i.status_today === 'restricted' ? 'Restricted' : 'Banned from ' + fmtDate(i.forecast.expected_date ?? '')) : g.title + (i.status_today === 'restricted' && g.key !== 'clear' ? ' · restricted today' : '')}</span><b>{i.input}</b>{showName && <span className="aka">{i.name}</span>}</div>
         <div className="v">{big}<small>{sub}</small></div>
       </div>
       {g.key === 'law' && f.expected_date && f.expected_date > (f.as_of ?? '') && (
