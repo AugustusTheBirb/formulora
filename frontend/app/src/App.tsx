@@ -114,7 +114,7 @@ function Footer() {
 function Landing({ onRun, err, clearErr }: { onRun: (j: Job) => void; err: Err | null; clearErr: () => void }) {
   const [text, setText] = useState('')
   const [text2, setText2] = useState('')
-  const [llm, setLlm] = useState(false)
+  const [llm, setLlm] = useState(true)
   const [drag, setDrag] = useState(false)
   const fileRef = useRef<HTMLInputElement>(null)
 
