@@ -24,7 +24,8 @@ DAYS_PER_MONTH = 30.4375
 STAGE_RANK = {
     "clh_intention": 1, "sccs_mandate": 1,
     "clh_proposal": 2, "sccs_preliminary": 2, "reach_annex_xv": 2,
-    "no_defence": 2.5,
+    "no_defence": 2.5, "bpr_assessment": 2,
+    "bpc_opinion": 3,
     "rac_opinion": 3, "sccs_final": 3, "reach_rac_opinion": 3,
     "clp_atp_draft_notified": 3.5, "reach_seac_opinion": 3.5,
     "clp_atp_adopted": 4,
@@ -38,6 +39,10 @@ STAGE_RANK = {
 }
 ALIASES = {"sccs_opinion": "sccs_final", "sccs_final_opinion": "sccs_final", "rac": "rac_opinion",
            "omnibus_published_oj": "omnibus_published", "clp_atp": "clp_atp_adopted"}
+# Stages without their own history: lead times / outcome rates borrowed from a canonical stage.
+LEAD_CANON = {"bpc_opinion": "rac_opinion", "bpr_assessment": "clh_proposal"}
+# Recognised but never used as forecast anchors (deadlines, exemption requests): kept as evidence only.
+IGNORED_STAGES = {"rac_opinion_due", "exemption_request"}
 # Stages whose *date* lies in the future but is *known* once another stage happens.
 KNOWN_VIA = {"clp_atp_applies": ("clp_atp_adopted", "clp_atp_published"),
              "ban_applies": ("omnibus_adopted", "omnibus_published", "reach_restriction_adopted")}
@@ -70,6 +75,8 @@ STAGE_LABEL = {
     "reach_seac_opinion": "ECHA's SEAC adopted its REACH restriction opinion",
     "reach_restriction_adopted": "the REACH restriction was adopted",
     "no_defence": "no industry safety dossier was submitted to defend the substance",
+    "bpr_assessment": "a biocides (BPR) assessment report was issued",
+    "bpc_opinion": "ECHA's Biocidal Products Committee adopted its opinion",
 }
 STAGE_SHORT = {
     "clh_intention": "CLH intention", "clh_proposal": "CLH proposal", "rac_opinion": "RAC opinion",
@@ -81,7 +88,7 @@ STAGE_SHORT = {
     "committee_vote": "committee vote", "clp_atp_draft_notified": "draft ATP notification",
     "reach_annex_xv": "REACH Annex XV dossier", "reach_rac_opinion": "REACH RAC opinion",
     "reach_seac_opinion": "SEAC opinion", "reach_restriction_adopted": "REACH restriction adoption",
-    "no_defence": "missing defence dossier",
+    "no_defence": "missing defence dossier", "bpr_assessment": "BPR assessment", "bpc_opinion": "BPC opinion",
 }
 NEXT_SIGNAL = {
     "clh_intention": "CLH proposal submitted to ECHA, then the RAC opinion (ECHA RAC meeting minutes).",
@@ -103,6 +110,8 @@ NEXT_SIGNAL = {
     "reach_seac_opinion": "Commission draft amending REACH Annex XVII and committee vote.",
     "reach_restriction_adopted": "The application date of the restriction.",
     "no_defence": "SCCS opinion / Commission draft adding it to Annex II.",
+    "bpr_assessment": "ECHA Biocidal Products Committee opinion and CLH classification.",
+    "bpc_opinion": "CLP ATP / cosmetics measure following the biocides classification.",
 }
 
 # ---------------------------------------------------------------------------------------------
@@ -169,14 +178,19 @@ def canon_stage(s: str) -> str | None:
     return s if s in STAGE_RANK else None
 
 
-def stages_from_pipeline(pipeline: list[dict]) -> dict[str, date]:
-    """substances.json pipeline list -> {stage: earliest date}."""
+def stages_from_pipeline(pipeline: list[dict], with_status: bool = False):
+    """substances.json pipeline list -> {stage: earliest date}. Steps with status 'estimated' are
+    projections by the data pipeline, not facts, so they are never model inputs."""
     out: dict[str, date] = {}
+    status: dict[str, str] = {}
     for p in pipeline or []:
         st, d = canon_stage(p.get("stage")), parse_date(p.get("date"))
-        if st and d and (st not in out or d < out[st]):
-            out[st] = d
-    return out
+        stt = (p.get("status") or "").lower()
+        if not st or not d or st in IGNORED_STAGES or stt == "estimated":
+            continue
+        if st not in out or d < out[st]:
+            out[st], status[st] = d, stt
+    return (out, status) if with_status else out
 
 
 def stages_from_event(ev: dict) -> dict[str, date]:
@@ -295,6 +309,8 @@ class LeadModel:
         their stages dated <= as_of (so nothing after as_of can leak into a backtest)."""
         m = cls()
         for ev in events:
+            if str(ev.get("status") or "").startswith("pending"):
+                continue          # outcome not realised yet (draft dates are not outcomes)
             st = stages_from_event(ev)
             outcome = (ev.get("outcome") or "").lower()
             is_ban = outcome in BAN_OUTCOMES
@@ -361,7 +377,14 @@ class LeadModel:
             else:
                 ss.bans = len(ss.leads)
 
-        body = lt.get("stages") or lt.get("lead_times") or lt.get("distributions") or lt
+        # schema used by data-history: {"pairs": {"rac_opinion->ban_applies": {n, median_days, p10, p90}}}
+        for pk, v in (lt.get("pairs") or {}).items():
+            a, _, b = pk.partition("->")
+            if b == "ban_applies" and isinstance(v, dict) and v.get("median_days"):
+                take("*", a, {"n": v.get("n"), "median": v["median_days"] / DAYS_PER_MONTH,
+                              "p10": (v.get("p10") or v["median_days"] * 0.6) / DAYS_PER_MONTH,
+                              "p90": (v.get("p90") or v["median_days"] * 1.6) / DAYS_PER_MONTH})
+        body = lt.get("stages") or lt.get("lead_times") or lt.get("distributions") or ({} if "pairs" in lt else lt)
         for k, v in (body.items() if isinstance(body, dict) else []):
             if canon_stage(k):
                 take("*", k, v)
@@ -391,7 +414,8 @@ class LeadModel:
         key = (route, stage)
         if key in self._cache:
             return self._cache[key]
-        ss, scope = self._stats_for(route, stage)
+        ss, scope = self._stats_for(route, LEAD_CANON.get(stage, stage))
+        stage = LEAD_CANON.get(stage, stage)
         a0 = PRIOR_Q.get(stage, 0.6) * PRIOR_Q_STRENGTH
         # history.json may contain only realised bans (no stalled/exempted cases). Then outcome counts
         # carry no information about P(ban) (pure selection), so q stays at the documented prior.
@@ -434,9 +458,12 @@ def risk_bucket(p12: float, p24: float, p36: float, has_stage: bool) -> str:
 
 
 def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str | None = None,
-             hazard_class: str | None = None, proposed_date: date | None = None) -> dict:
+             hazard_class: str | None = None, proposed_date: date | None = None,
+             fixed_ban_date: date | None = None) -> dict:
     """stages must already be restricted to what is known on as_of (see known_stages)."""
     stages = known_stages(stages, as_of)    # idempotent safety net
+    if fixed_ban_date is not None:          # 'scheduled' date in an adopted act (live data only)
+        stages = {**stages, "ban_applies": fixed_ban_date}
     route = infer_route(stages, hazard_class, route)
     base = {"route": route, "as_of": as_of.isoformat()}
 
@@ -549,10 +576,14 @@ def _median(xs: list[float]) -> float:
 
 
 def forecast_substance(sub: dict, as_of: date, model: LeadModel) -> dict:
-    st = stages_from_pipeline(sub.get("pipeline", []))
+    st, status = stages_from_pipeline(sub.get("pipeline", []), with_status=True)
     known = known_stages(st, as_of)
-    proposed = None
-    if "ban_applies" in st and "ban_applies" not in known and any(x in known for x in PROPOSAL_STAGES):
-        proposed = st["ban_applies"]       # date in a draft measure, not yet adopted
+    fixed = proposed = None
+    if "ban_applies" in st and "ban_applies" not in known:
+        occurred = [d for k, d in st.items() if status.get(k) != "scheduled" and d <= as_of]
+        if status.get("ban_applies") == "scheduled" and occurred and as_of >= max(occurred):
+            fixed = st["ban_applies"]          # legally fixed future date (adopted act)
+        elif any(x in known for x in PROPOSAL_STAGES):
+            proposed = st["ban_applies"]       # date in a draft measure, not yet adopted
     return forecast(known, as_of, model, route=sub.get("route"), hazard_class=sub.get("hazard_class"),
-                    proposed_date=proposed)
+                    proposed_date=proposed, fixed_ban_date=fixed)

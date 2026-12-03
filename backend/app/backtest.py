@@ -51,6 +51,8 @@ def run_backtest(events: list[dict], as_of: date, today: date | None = None, thr
     model = LeadModel.from_history(events, as_of=as_of)
     rows = []
     for ev in events:
+        if str(ev.get("status") or "").startswith("pending"):
+            continue                                   # outcome not yet realised -> cannot be scored
         st = stages_from_event(ev)
         if not st:
             continue

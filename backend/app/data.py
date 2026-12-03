@@ -1,5 +1,6 @@
 """Data loading. Resolution order for each file (first hit wins):
 
+0. $BANWATCH_SUBSTANCES / $BANWATCH_HISTORY / $BANWATCH_LEAD_TIMES (explicit per-file path)
 1. $BANWATCH_DATA_DIR/<file>
 2. <repo>/data/<file>                    (after the data branches are merged)
 3. `git show <branch>:data/<file>`        (live pick-up of the other agents' branches)
@@ -35,12 +36,13 @@ def _git_show(branch: str, path: str) -> str | None:
 
 def load_json(name: str, use_git: bool = True) -> tuple[dict | None, str]:
     env_dir = os.environ.get("BANWATCH_DATA_DIR")
-    if env_dir and (Path(env_dir) / name).exists():
-        p = Path(env_dir) / name
-        return json.loads(p.read_text()), str(p)
-    p = REPO_DIR / "data" / name
-    if p.exists():
-        return json.loads(p.read_text()), str(p)
+    per_file = os.environ.get("BANWATCH_" + name.split(".")[0].upper())   # e.g. BANWATCH_HISTORY=/path/history.json
+    for p in ([Path(per_file)] if per_file else []) + ([Path(env_dir) / name] if env_dir else []) + [REPO_DIR / "data" / name]:
+        if p.exists():
+            try:
+                return json.loads(p.read_text()), str(p)
+            except json.JSONDecodeError:
+                continue   # file mid-write by another agent: fall through
     if use_git and os.environ.get("BANWATCH_NO_GIT") != "1":
         for br in BRANCH_FOR[name]:
             txt = _git_show(br, f"data/{name}")

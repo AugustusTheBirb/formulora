@@ -96,3 +96,40 @@ def test_lead_times_json_reader():
     m = LeadModel.from_lead_times(lt)
     p = m.params("cmr_art15", "rac_opinion")
     assert p["n_cases"] == 23 and abs(p["dist"].median - 31) < 3
+
+
+def test_lead_times_pairs_schema():
+    lt = {"pairs": {"rac_opinion->ban_applies": {"n": 118, "median_days": 1324.0, "p10": 1108.0, "p90": 1575.0}}}
+    p = LeadModel.from_lead_times(lt).params("cmr_art15", "rac_opinion")
+    assert p["n_cases"] == 118 and abs(p["dist"].median - 1324 / 30.4375) < 2
+
+
+def test_pending_events_ignored_in_training():
+    evs = hist(5) + [{"substance_id": "p", "route": "cmr_art15", "outcome": "annex_ii_ban", "status": "pending_adoption",
+                      "stages": {"rac_opinion": "2020-01-01", "ban_applies": "2028-01-01"}}]
+    assert LeadModel.from_history(evs).n_events == 5
+
+
+def test_step_status_handling():
+    from app.forecast import forecast_substance
+    m = LeadModel()
+    base = [{"stage": "wto_notified", "date": "2026-07-08", "status": "occurred"},
+            {"stage": "omnibus_adopted", "date": "2026-11-01", "status": "occurred"}]
+    sched = {"pipeline": base + [{"stage": "ban_applies", "date": "2027-06-01", "status": "scheduled"}]}
+    est = {"pipeline": base[:1] + [{"stage": "ban_applies", "date": "2027-06-01", "status": "estimated"},
+                                   {"stage": "clp_atp_adopted", "date": "2026-12-01", "status": "estimated"}]}
+    f = forecast_substance(sched, date(2026, 12, 3), m)
+    assert f["method"] == "legally_fixed" and f["expected_date"] == "2027-06"
+    g = forecast_substance(est, date(2026, 12, 3), m)
+    assert g["method"] != "legally_fixed" and g["stage"] == "wto_notified" and g["point_date"] is None
+    # scheduled date of an adopted act is legally fixed even without an omnibus_adopted step
+    sched2 = {"pipeline": [{"stage": "committee_vote", "date": "2026-09-21", "status": "occurred"},
+                           {"stage": "ban_applies", "date": "2027-02-01", "status": "scheduled"}]}
+    assert forecast_substance(sched2, date(2026, 12, 3), m)["method"] == "legally_fixed"
+
+
+def test_new_vocabulary_stages():
+    st = stages_from_pipeline([{"stage": "bpc_opinion", "date": "2025-01-01"}, {"stage": "rac_opinion_due", "date": "2027-01-01"}])
+    assert st == {"bpc_opinion": date(2025, 1, 1)}
+    f = forecast(st, date(2026, 1, 1), LeadModel())
+    assert f["stage"] == "bpc_opinion" and f["p_ban_36m"] > 0

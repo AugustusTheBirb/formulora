@@ -120,9 +120,9 @@ def evidence_for(sub: dict, as_of: date) -> list[dict]:
     ev = []
     for p in sub.get("pipeline") or []:
         d = parse_date(p.get("date"))
-        if d and d > as_of and p.get("stage") != "ban_applies":
+        if d and d > as_of and p.get("stage") != "ban_applies" and p.get("status") not in ("scheduled", "estimated"):
             continue
-        ev.append({"stage": p.get("stage"), "date": p.get("date"), "detail": p.get("detail"),
+        ev.append({"stage": p.get("stage"), "date": p.get("date"), "status": p.get("status"), "detail": p.get("detail"),
                    "source_url": p.get("source_url"), "quote": p.get("quote"),
                    "verified": V.cached(p.get("source_url"), p.get("quote")) if p.get("source_url") else None})
     return sorted(ev, key=lambda e: e["date"] or "", reverse=True)
