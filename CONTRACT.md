@@ -35,3 +35,23 @@ response: {
   ],
   "summary": {"n": 0, "banned": 0, "restricted": 0, "at_risk": 0, "headline": "one sentence"}
 }
+
+## data/history.json  (past EU cosmetic bans/restrictions with their upstream pipeline dates; used to fit lead times and to backtest)
+{
+  "generated_at": "...",
+  "events": [
+    {"substance_id": "slug", "name": "...", "cas": ["..."], "route": "cmr_art15 | sccs_art31 | reach_restriction",
+     "outcome": "annex_ii_ban | annex_iii_restriction | exemption | reach_restriction",
+     "stages": {"clh_intention": "YYYY-MM-DD|null", "clh_proposal": "...", "rac_opinion": "...", "clp_atp_adopted": "...",
+                "clp_atp_published": "...", "clp_atp_applies": "...", "sccs_mandate": "...", "sccs_preliminary": "...",
+                "sccs_final": "...", "wto_notified": "...", "omnibus_adopted": "...", "omnibus_published": "...", "ban_applies": "..."},
+     "act": "e.g. Regulation (EU) 2026/78 (Omnibus VIII)", "atp": "e.g. Delegated Regulation (EU) 2024/2564 (ATP 22)",
+     "sources": [{"url": "...", "quote": "..."}]}
+  ]
+}
+
+## Forecast fields (backend adds to each ingredient in /api/analyze)
+"forecast": {"route": "...", "stage": "latest stage reached", "p_ban_12m": 0.0, "p_ban_24m": 0.0, "p_ban_36m": 0.0,
+             "expected_date": "YYYY-MM", "interval_80": ["YYYY-MM", "YYYY-MM"], "risk": "none|watch|likely|imminent",
+             "reason": "plain sentence naming the stage and the empirical lead time", "next_signal": "what to watch next"}
+Also: GET /api/backtest?as_of=YYYY-MM-DD -> predictions made with only data dated <= as_of vs what actually happened.
