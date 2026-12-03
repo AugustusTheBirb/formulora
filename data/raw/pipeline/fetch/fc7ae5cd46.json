@@ -1,0 +1,32 @@
+{
+ "url": "https://coslaw.eu/eu-introduces-new-cmr-classifications-under-the-24th-atp-to-the-clp-regulation",
+ "resp": {
+  "url": "https://coslaw.eu/eu-introduces-new-cmr-classifications-under-the-24th-atp-to-the-clp-regulation/",
+  "title": "EU introduces new CMR classifications under the 24th ATP to the CLP Regulation",
+  "content": "![](https://b3979638.assetcdn.net/2.0/3979638/wp-content/uploads/2026/01/Copy-of-new-wordpress-right-size-12.png?lossy=2&strip=1&webp=1)\n\n# EU introduces new CMR classifications under the 24th ATP to the CLP Regulation\n\nOn 27 November 2025, the European Commission notified the World Trade Organization (WTO) of a draft amendment to Annex VI of [Regulation (EC) No 1272/2008](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02008R1272-20250901) on Classification, Labelling and Packaging (the CLP Regulation). This amendment constitutes the 24th Adaptation to Technical Progress (ATP) and introduces new harmonised classifications of certain chemical substances as carcinogenic, mutagenic, or toxic to reproduction (CMRs).\n\n### CMRs under the EU Cosmetics Regulation\n\nPursuant to [Article 15](https://coslaw.eu/european-parliament-votes-to-delay-new-clp-regulation/) of Regulation (EC) No 1223/2009 (the EU Cosmetics Regulation), the use in cosmetic products of substances classified as CMRs under Annex VI of the CLP Regulation is by default prohibited. A substance classified as a CMR may only be used in cosmetic products if it has been evaluated by the Scientific Committee on Consumer Safety (SCCS) and found to be safe for such use.\n\nAccordingly, unless the SCCS concludes that they are safe for use in cosmetic products, the substances newly classified as CMRs under the 24th ATP will be added to Annex II (the list of prohibited substances) of the EU Cosmetics Regulation.\n\n### Eight newly classified CMR substances\n\nThe following substances have been newly classified as CMRs under the 24th ATP:\n\n1. **Lithium carbonate** (CAS No 554-13-2) \u2013 CMR 1A (toxic to reproduction)\n2. **Potassium borate** (CAS No 1332-77-0) \u2013 CMR 1B (toxic to reproduction)\n3. **Sodium EDTMP** (CAS No 22036-77-7) \u2013 CMR 1B (carcinogenic)\n4. **Potassium EDTMP** (CAS No 34274-30-1) \u2013 CMR 1B (carcinogenic)\n5. **Potassium bromide** (CAS No 7758-02-3) \u2013 CMR 1B (toxic to reproduction)\n6. **2-pyrrolidone** (CAS No 616-45-5) \u2013 CMR 1B (toxic to reproduction)\n7. **Heliotropin** (CAS No 120-57-0) \u2013 CMR 1B (toxic to reproduction)\n8. **Melaleuca alternifolia (tea tree oil)** (CAS Nos 68647-73-4 and 85085-48-9) \u2013 CMR 1B (toxic to reproduction)\n\n### Heliotropin and Tea Tree Oil\n\nTwo of the substances listed above \u2013 heliotropin and tea tree oil \u2013 are currently subject to ongoing discussions with the cosmetics industry.\n\nThe SCCS has already issued an opinion on the safety of [tea tree oil](https://coslaw.eu/new-sccs-opinions-tea-tree-oil-cbd-and-other-ingredients/), concluding that it is safe for use in cosmetic products at certain concentrations. As a result, tea tree oil is likely to be included in Annex III (the list of restricted substances) of the EU Cosmetics Regulation rather than Annex II.\n\nIn addition, the SCCS has accepted a mandate to assess the safety of [heliotropin](https://coslaw.eu/new-sccs-opinions-published-in-june-2025/). Should the SCCS determine that heliotropin is safe for use at specified concentration limits, it would similarly be included in Annex III instead of being banned under Annex II.\n\n##### References\n\nWTO. (2025). [Draft Commission Delegated Regulation](https://docs.wto.org/Dol2FE/Pages/FE_Search/ExportFile.aspx?id=320460&filename=2025/TBT/EEC/25_08180_01_e.pdf&Open=True) amending Regulation (EC) No 1272/2008 of the European Parliament and of the Council as regards the harmonised classification and labelling of certain substances. Retrieved on 28 November 2025.\n\nWTO. (2025). [Draft Annex](https://docs.wto.org/Dol2FE/Pages/FE_Search/ExportFile.aspx?id=320460&filename=2025/TBT/EEC/25_08180_00_e.pdf&Open=True) amending Regulation (EC) No 1272/2008 of the European Parliament and of the Council as regards the harmonised classification and labelling of certain substances. Retrieved on 28 November 2025.",
+  "description": "",
+  "author": "Chiara Lai",
+  "published_at": "2026-01-12T13:50:22Z",
+  "image": null,
+  "favicon": "https://coslaw.eu/favicon.ico",
+  "truncated": false,
+  "total_chars": 3848,
+  "usage": {
+   "sku": "fetch",
+   "amount": 1,
+   "credits": 1,
+   "paid": false,
+   "credits_remaining": 99546,
+   "cost": {
+    "amount": 0.004,
+    "amount_decimal": "0.004",
+    "currency": "usd"
+   },
+   "balance": {
+    "amount": 398.184,
+    "amount_decimal": "398.184",
+    "currency": "usd"
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "url": "https://criticalcatalyst.com/sccs-publishes-final-scientific-opinion-on-tea-tree-oil",
+ "resp": {
+  "url": "https://criticalcatalyst.com/sccs-publishes-final-scientific-opinion-on-tea-tree-oil/",
+  "title": "SCCS publishes final Scientific Opinion on Tea Tree Oil | CRITICAL CATALYST",
+  "content": "# SCCS publishes final Scientific Opinion on Tea Tree Oil\n\n## What\u2019s new?\n\nOn 30 October 2025, The Scientific Committee on Consumer Safety (SCCS) adopted its final opinion on **Tea Tree Oil (TTO)**, following public consultation that ended in August 2025. This assessment was conducted under Article 15(2)(d) of the EU Cosmetics Regulation, which provides a safety pathway for substances classified as CMR (Carcinogenic, Mutagenic, or toxic to Reproduction) when sufficient safety data demonstrates their safe use in cosmetics.\n\nThis assessment addresses the European Chemicals Agency (ECHA) Risk Assessment Committee (RAC) opinion classifying Tea Tree Oil as a **category 1B reproductive toxicant**. The SCCS evaluation was requested by the European Commission to determine whether industry-submitted safety data could support continued cosmetic use, as an anti-seborrheic and anti-microbial agent, under the CMR derogation provisions.\n\nTea Tree Oil (CAS/EC No. 68647-73-4 /285-377-1), with INCI name **Melaleuca alternifolia leaf oil**, is a complex mixture of mono- and sesquiterpenes used in cosmetics for its antimicrobial, skin conditioning, antioxidant and perfuming properties. This Opinion specifically evaluates TTO\u2019s safety, addressing aggregated exposure from both cosmetic and non-cosmetic sources, and considering it as a moderate skin sensitizer.\n\n## Key provisions:\n\nThe SCCS concludes that Tea Tree Oil is safe when used as an anti-seborrheic and anti-microbial agent at the following maximum concentrations:\n\n- **2.0%** in shampoo\n\n- **1.0%** in shower gel\n\n- **1.0%** in face wash\n\n- **0.1%** in face cream\n\nThe Opinion applies only to **dermally applied cosmetic products for adults**, excluding aerosolised or sprayable products that may cause inhalation exposure.\n\n- TTO must maintain stability in final cosmetic products to prevent degradation/transformation of components\n\n- Chemical composition must remain within specifications of the updated ISO 4730:2017 standard throughout product shelf life\n\n- The new version of ISO 4730:2025, related to enantiomeric distribution parameters for terpinen-4-ol type (tea tree oil), should also be taken into account.\n\n## What now?\n\nThe European Commission will likely amend Annex III of the Cosmetics Regulation to implement these restrictions, with typical transition periods of 18-24 months for compliance.\n\n## References:",
+  "description": "",
+  "author": "Joana Oliveira",
+  "published_at": "2025-12-22T11:39:38Z",
+  "image": null,
+  "favicon": "https://criticalcatalyst.com/favicon.ico",
+  "truncated": false,
+  "total_chars": 2388,
+  "usage": {
+   "sku": "fetch",
+   "amount": 1,
+   "credits": 1,
+   "paid": false,
+   "credits_remaining": 99536,
+   "cost": {
+    "amount": 0.004,
+    "amount_decimal": "0.004",
+    "currency": "usd"
+   },
+   "balance": {
+    "amount": 398.144,
+    "amount_decimal": "398.144",
+    "currency": "usd"
+   }
+  }
+ }
+}

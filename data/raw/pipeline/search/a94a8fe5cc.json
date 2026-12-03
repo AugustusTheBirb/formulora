@@ -1,0 +1,100 @@
+{
+ "query": "test",
+ "resp": {
+  "query": "test",
+  "mode": "pro",
+  "results": [
+   {
+    "title": "Definition of test",
+    "url": "https://merriam-webster.com/dictionary/TEST?dir=t&file=test0001&lang=en_us&pronunciation=",
+    "description": "",
+    "snippet": "a\n**:** a means of [testing](https://merriam-webster.com/dictionary/testing): such as\n(1)\n**:** something (such as a series of questions or exercises) for measuring the skill, knowledge, intelligence, capacities, or aptitudes of an individual or group\n(2)\n**:** a procedure, reaction, or reagent used to identify or characterize a substance or constituent\nb\n**:** a positive result in such a test\n2\na(1)\n**:** a critical examination, observation, or evaluation **:** [trial](https://merriam-webster.com/dictionary/trial)\nspecifically **:** the procedure of submitting a statement to such conditions or operations as will lead to its proof or disproof or to its acceptance or rejection\na test of a statistical hypothesis\n(2)\n**:** a basis for evaluation **:** [criterion](https://merriam-webster.com/dictionary/criterion)\nb\n**:** an ordeal or oath required as proof of conformity with a set of beliefs\n3\n**:** a result or value determined by testing\n4\ntested; testing; tests\n1\n**:** to put to test or proof **:** [try](https://merriam-webster.com/dictionary/try) \u2014often used with *out*\n2\n**:** to require a doctrinal oath of\n1\na\n**:** to undergo a test\nb\n**:** to be assigned a standing or evaluation on the basis of [tests](https://merriam-webster.com/dictionary/tests)\ntested positive for cocaine\nthe cake tested done\n2\n**:** to apply a test as a means of analysis or diagnosis \u2014used with *for*\n\n2 of 3 verb\n1\n**:** to put to test or proof **:** [try](https://merriam-webster.com/dictionary/try?ref=kidsdictionary#kidsdictionary)\n*test* out your strength\n2\na\n**:** to take part in a test\nactors *testing* for roles in the play\nb\n**:** to achieve or be assigned a rating on the basis of tests\nthe class *tested* high in math\n3\n**:** to use tests as a way to analyze or identify\n*test* for copper\n\n**:** a critical examination, observation, evaluation, or trial\nspecifically **:** the procedure of submitting a statement to such conditions or operations as will lead to its proof or disproof or to its acceptance or rejection\na test of a statistical hypothesis\n\n**:** a diagnostic procedure for determining the presence or nature of a condition or disease or for revealing a change in function\nc\n**:** something (as a series of questions or exercises) for measuring the skill, knowledge, intelligence, capacities, or aptitudes of an individual or group\n3\n**:** a result or value determined by testing\ntest\n2 of 3 transitive verb\n**:** to subject to a test\n1\n**:** to undergo a test\n2\n**:** to apply a test as a means of analysis or diagnosis \u2014used with *for*\ntest for the presence of starch\ntest\n3 of 3 adjective\n1\n**:** of, relating to, or constituting a test\nthe test environment affected the scores\n2\n**:** subjected to, used for, or revealed by [testing](https://merriam-webster.com/dictionary/testing)\ntest substances",
+    "published_at": "2026-11-23T00:00:00Z",
+    "acquired_at": "2026-11-26T13:03:21Z"
+   },
+   {
+    "title": "Test Definition & Meaning | Britannica Dictionary",
+    "url": "https://britannica.com/dictionary/test",
+    "description": "",
+    "snippet": "**1**\n: a set of questions or problems that are designed to measure a person's knowledge, skills, or abilities\n- She is studying for her math/spelling/history *test*.\n- I passed/failed/flunked my biology *test*.\n- The teacher sat at his desk grading *tests*.\n- a driver's/driving *test* [=a test that is used to see if someone is able to safely drive a car]\n- an IQ *test*\n- *test* questions\n- The *test* will be on [=the questions on the test will be about] the first three chapters of the book.\n\n**2**\n**a** : a careful study of a part of the body or of a substance taken from the body\n- The *test* showed/revealed a problem with your liver function.\n\n**4**\n[+ object] : to use (something) in a planned and usually controlled way in order to see if it works properly \u2014 see also [field-test](https://britannica.com/dictionary/field-test)",
+    "acquired_at": "2026-11-14T10:11:51Z"
+   },
+   {
+    "title": "Test",
+    "url": "https://en.wikipedia.org/wiki/Test",
+    "description": "",
+    "snippet": "Test ( s), testing, or TEST most often refers to:\n- Test (assessment), an educational assessment intended to measure the respondents' knowledge or other abilities\n\n- Test (law), an applied method of evaluation used to resolve matters of jurisprudence\n- Testament (abbreviated test.), in reference to the Old Testament or New Testament of the Christian Bible",
+    "published_at": "2026-09-29T20:57:20Z",
+    "acquired_at": "2026-10-20T16:38:36Z"
+   },
+   {
+    "title": "test invocation (GNU Coreutils 9.12)",
+    "url": "https://gnu.org/software/coreutils/test",
+    "description": "",
+    "snippet": "### 16.3 `test`: Check file types and compare values \u00b6\n`test` returns a status of 0 (true) or 1 (false) depending on the evaluation of the conditional expression expr. Each part of the expression must be a separate argument.\n`test` has file status checks, string operators, and numeric comparison operators.\n`test` has an alternate form that uses opening and closing square brackets instead a leading \u2018test\u2019. For example, instead of \u2018test -d /\u2019, you can write \u2018[ -d / ]\u2019. The square brackets must be separate arguments; for example, \u2018[-d /]\u2019 does not have the desired effect. Since \u2018test expr\u2019 and \u2018[ expr ]\u2019 have the same meaning, only the former form is discussed below.\n\nIf expression is omitted, `test` returns false. If expression is a single argument, `test` returns false if the argument is null and true otherwise. The argument can be any string, including strings like \u2018-d\u2019, \u2018-1\u2019, \u2018--\u2019, \u2018--help\u2019, and \u2018--version\u2019 that most other programs would treat as options. To get help and version information, invoke the commands \u2018[ --help\u2019 and \u2018[ --version\u2019, without the usual closing brackets. See [Common options](https://gnu.org/software/coreutils/Common-options.html).\nExit status:\n```\n0 if the expression is true,\n1 if the expression is false,\n2 if an error occurred.\n```",
+    "acquired_at": "2026-11-14T12:00:43Z"
+   },
+   {
+    "title": "test(1) \u2014 coreutils \u2014 Debian bookworm",
+    "url": "https://manpages.debian.org/bookworm/coreutils/test.1",
+    "description": "",
+    "snippet": "# NAME\u00b6\ntest - check file types and compare values\n# SYNOPSIS\u00b6\n**test** *EXPRESSION*\n**test**\n**[** *EXPRESSION* **]**\n**[ ]**\n**[** *OPTION*\n# DESCRIPTION\u00b6\nExit with the status determined by EXPRESSION.\n- ****--help**** display this help and exit\n- ****--version**** output version information and exit\nAn omitted EXPRESSION defaults to false. Otherwise, EXPRESSION is true or false and sets exit status. It is one of:\n- **( EXPRESSION )** EXPRESSION is true\n- **! EXPRESSION** EXPRESSION is false\n- **EXPRESSION1 **-a** EXPRESSION2** both EXPRESSION1 and EXPRESSION2 are true\n- **EXPRESSION1 **-o** EXPRESSION2** either EXPRESSION1 or EXPRESSION2 is true\n- ****-n** STRING** the length of STRING is nonzero\n- **STRING** equivalent to **-n** STRING\n- ****-z** STRING** the length of STRING is zero\n- **STRING1 = STRING2** the strings are equal\n- **STRING1 != STRING2** the strings are not equal\n- **INTEGER1 **-eq** INTEGER2** INTEGER1 is equal to INTEGER2\n\nExcept for **-h** and **-L**, all FILE-related tests dereference symbolic links. Beware that parentheses need to be escaped (e.g., by backslashes) for shells. INTEGER may also be **-l** STRING, which evaluates to the length of STRING.",
+    "acquired_at": "2026-09-15T00:36:40Z"
+   },
+   {
+    "title": "test(1) - NetBSD Manual Pages",
+    "url": "https://man.netbsd.org/x86/test.1",
+    "description": "",
+    "snippet": "DESCRIPTION\nThe test utility evaluates expression and, if it evaluates to true,\nreturns a zero (true) exit status; otherwise it returns 1 (false).  If\nexpression is not given, test also returns 1 (false).\nAll operators and flags are separate arguments to the test utility.\nThe following primaries are used to construct expression:\n-b file       True if file exists and is a block special file.\n-c file       True if file exists and is a character special file.\n-d file       True if file exists and is a directory.\n-e file       True if file exists (regardless of type).\n-f file       True if file exists and is a regular file.\n-g file       True if file exists and its set group ID flag is set.\n-h file       True if file exists and is a symbolic link.\n-k file       True if file exists and its sticky bit is set.",
+    "acquired_at": "2026-11-20T22:45:12Z"
+   },
+   {
+    "title": "Test (m\u00e9thode)",
+    "url": "https://fr.wikipedia.org/wiki/Test_%28m%C3%A9thode%29",
+    "description": "",
+    "snippet": "Un test est une m\u00e9thode de travail dans de nombreux domaines, tant en sciences exactes qu'en sciences humaines.\nIl consiste en un essai d'actions ou d'interaction pour apprendre \u00e0 connaitre un milieu, un objet, un syst\u00e8me, une personne en mesurant ses r\u00e9actions. Le r\u00e9sultat d'un test peut \u00eatre positif ou n\u00e9gatif, parfois \u00e0 tort: on parle alors de faux positif ou de faux n\u00e9gatif.\n## Test sur des personnes\n### P\u00e9dagogie\nUn test est une \u00e9preuve permettant d' \u00e9valuer les aptitudes ou comp\u00e9tences d'une personne. En ce sens, il est synonyme d' examen. Lorsque l'\u00e9preuve met en concurrence les candidats, on parle de concours.\n\nEn statistiques, le test d'hypoth\u00e8se teste l'ad\u00e9quation d'une hypoth\u00e8se \u00e0 des donn\u00e9es. Il consiste \u00e0 v\u00e9rifier si une hypoth\u00e8se statistique est ou n\u2019est pas plausible dans le cadre d'une distribution suppos\u00e9e, et en fonction d\u2019un jeu de donn\u00e9es (\u00e9chantillon) et pour un niveau de probabilit\u00e9 choisi (on v\u00e9rifie quelle est la probabilit\u00e9 que la distribution produise l'\u00e9chantillon, et si cette probabilit\u00e9 est inf\u00e9rieure \u00e0 la limite choisie, l'hypoth\u00e8se est rejet\u00e9e. On peut \u00e9galement \u00e9valuer la puissance du test qui est un indicateur de la probabilit\u00e9 que l'hypoth\u00e8se soit vraie.\n### Informatique\nEn informatique, le test est une proc\u00e9dure de v\u00e9rification lors de la programmation d\u2019un logiciel, lors de la validation par le client ayant ordonn\u00e9 cette programmation, et permettant la validation de ce qui a \u00e9t\u00e9 produit. Les tests forment une phase d'un projet o\u00f9 l'on v\u00e9rifie que les sp\u00e9cifications attendues sont satisfaites. Voir aussi Test (jeu vid\u00e9o), pratique consistant \u00e0 \u00e9valuer les fonctionnalit\u00e9s d'un jeu vid\u00e9o.",
+    "published_at": "2026-08-25T08:09:06Z",
+    "acquired_at": "2026-09-05T13:18:37Z"
+   },
+   {
+    "title": "TEST (x86 instruction)",
+    "url": "https://en.wikipedia.org/wiki/TEST_(x86_instruction)",
+    "description": "",
+    "snippet": "In the x86 assembly language, the TEST instruction performs a bitwise AND on two operands. The flags SF, ZF, PF are modified while the numerical result of the AND is discarded. The OF and CF flags are set to 0, while AF flag is undefined. There are 9 different opcodes for the TEST instruction depending on the type and size of the operands. It can test 8-bit, 16-bit, 32-bit, or 64-bit values. It can also test registers and memory against registers and immediate values.\n## TEST opcode variations\nThe TEST operation clears the flags CF and OF to zero. The SF is set to the most significant bit of the result of the AND. If the result is 0, the ZF is set to 1, otherwise set to 0. The parity flag is set to the bitwise XNOR of all eight least significant bits of the result, 1 if the number of ones in that byte is even, 0 otherwise. The value of AF is undefined.\n## Examples\n; Conditional Jump test cl, cl; set ZF to 1 if cl == 0 jz 0x8004f430; jump if ZF == 1; Conditional Jump with NOT test cl, cl; set ZF to 1 if cl == 0 jnz 0x8004f430; jump if ZF == 0; or test eax, eax; set SF to 1 if eax < 0 (negative) js error; jump if SF == 1; regular application test al, $ 0 F; set ZF if \"al AND $0f = 0\" (here: address-align test for 16b) jnz @ destination; jump if eax IS NOT \"MODULO 16=0\"",
+    "published_at": "2026-06-06T16:12:54Z",
+    "acquired_at": "2026-10-18T05:43:25Z"
+   },
+   {
+    "title": "Test - provides a simple framework for writing test scripts",
+    "url": "https://perldoc.perl.org/Test",
+    "description": "",
+    "snippet": "Test - provides a simple framework for writing test scripts\n\nThis module simplifies the task of writing test files for Perl modules, such that their output is in the format that [Test::Harness](https://perldoc.perl.org/Test::Harness) expects to see.\n# #QUICK START GUIDE\nTo write a test for your new (and probably not even done) module, create a new file called *t/test.t* (in a new *t* directory). If you have multiple test files, to test the \"foo\", \"bar\", and \"baz\" feature sets, then feel free to call your files *t/foo.t*, *t/bar.t*, and *t/baz.t*\n## #Functions\nThis module defines three public functions, `plan(...)`, `ok(...)`, and `skip(...)`. By default, all three are exported by the `use Test;` statement.\n- **#`plan(...)`** ```\nBEGIN { plan %theplan; }\n```\nThis should be the first thing you call in your test script. It declares your testing plan, how many there will be, if any of them should be allowed to fail, and so on.\nTypical usage is just:\n```\nuse Test;\nBEGIN { plan tests => 23 }\n```\n\nThis function is the reason for `Test`'s existence. It's the basic function that handles printing \"`ok`\" or \"`not ok`\", along with the current test number. (That's what `Test::Harness` wants to see.)\nIn its most basic usage, `ok(...)` simply takes a single scalar expression. If its value is true, the test passes; if false, the test fails.\n\nIf `PERL_TEST_DIFF` environment variable is set, it will be used as a command for comparing unexpected multiline results. If you have GNU diff installed, you might want to set `PERL_TEST_DIFF` to `diff -u`. If you don't have a suitable program, you might install the `Text::Diff` module and then set `PERL_TEST_DIFF` to be `perl -MText::Diff -e 'print diff(@ARGV)'`. If `PERL_TEST_DIFF` isn't set but the `Algorithm::Diff` module is available, then it will be used to show the differences in multiline results.",
+    "acquired_at": "2026-11-14T15:14:18Z"
+   },
+   {
+    "title": "set status according to condition",
+    "url": "https://manpages.org/test/1",
+    "description": "",
+    "snippet": "*Test* evaluates the expression *expr*. If the value is true the exit status is null; otherwise the exit status is non-null. If there are no arguments the exit status is non-null.\nThe following primitives are used to construct *expr*.\n\n*Test* is a dubious way to check for specific character strings: it uses a process to do what an *[rc](/rc)*(1) match or switch statement can do. The first example is not only inefficient but wrong, because *test* understands the purported string **-c** as an option.\n- if (test $1 '=' \"-c\") echo OK# wrong!\nA better way is\n- if (~ $1 -c) echo OK\nTest whether is in the current directory.\n- **test -f abc -o -d abc**",
+    "acquired_at": "2026-06-01T19:22:20Z"
+   }
+  ],
+  "usage": {
+   "sku": "search.pro",
+   "amount": 1,
+   "credits": 1,
+   "paid": false,
+   "credits_remaining": 99636,
+   "cost": {
+    "amount": 0.004,
+    "amount_decimal": "0.004",
+    "currency": "usd"
+   },
+   "balance": {
+    "amount": 398.544,
+    "amount_decimal": "398.544",
+    "currency": "usd"
+   }
+  }
+ }
+}

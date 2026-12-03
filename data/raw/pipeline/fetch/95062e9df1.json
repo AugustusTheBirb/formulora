@@ -1,0 +1,30 @@
+{
+ "url": "https://health.ec.europa.eu/document/download/36a9fce8-f8bd-4584-9209-8df7e467a657_en?filename=sccs2022_q_053.pdf",
+ "resp": {
+  "url": "https://health.ec.europa.eu/document/download/36a9fce8-f8bd-4584-9209-8df7e467a657_en?filename=sccs2022_q_053.pdf",
+  "content": "\nEUROPEAN COMMISSION\nDirectorate-General for Internal Market, Industry, Entrepreneurship and SMEs\nDir F: Ecosystems I: Chemicals, food, Retail\nUnit F2: Bioeconomy, Chemicals & Cosmetics\nSCIENTIFIC COMMITTEE ON CONSUMER SAFETY (SCCS)\nRequest for a scientific Opinion: Request for a scientific Opinion on the safety of p-\ncymene (CAS No. 99-87-6, EC No. 202-796-7)\n1. Background\np-Cymene (CAS No. 99-87-6, EC No. 202-796-7), with chemical name \u20184-propan-2-\nylbenzaldehyde\u2019, is a naturally occurring monoterpene hydrocarbon that is widely present in\nnumerous Natural Complex Substances (NCS) used in cosmetic and fragrance applications. It is\nreported in the CosIng database under the INCI name p-Cymene and is associated with functions\nsuch as perfuming and skin conditioning.\np-Cymene is not currently regulated under the EU Cosmetics Regulation. It is a naturally\noccurring constituent of numerous essential oils and botanical extracts used in both leave-on and\nrinse-off cosmetic products. It is present at significant concentrations in certain NCS, including\nthyme, oregano and cumin oils, and occurs at lower levels in a variety of other plant-derived\ningredients. Consequently, p-cymene is widely distributed across fragrance mixtures and\ncosmetic formulations containing natural ingredients. Beyond its use in cosmetics, p-cymene is\nalso present in household products and occurs naturally in foods, herbs and spices, resulting in\nwidespread consumer exposure from both cosmetic and non-cosmetic sources. Given its\noccurrence in a broad range of botanical species, dietary exposure to p-cymene is common and\nwell established.\nThe European Risk Assessment Committee (RAC) of ECHA issued in October 2025 an opinion1\nrecommending among others a classification for p-cymene as \u2018Reprotoxic of Category 1B\n(H360Fd)\u2019.  Following the RAC opinion, the European Commission may propose a\nclassification for p-cymene as a \u2018Repr.1B\u2019 (CLP Regulation Annex VI entry).\nAccording to Article 15(2) of the Cosmetics Regulation, \u2018The use in cosmetic products of\nsubstances classified as CMR substances, of category 1A or 1B under Part 3 of Annex VI to\nRegulation (EC) No 1272/2008 shall be prohibited.\u2019 In view of this, regulatory measures must\nbe adopted by the Commission services of the classification as CMR 1A or 1B of the\nsubstance(s) concerned in Part 3 of Annex VI to Regulation (EC) No 1272/2008.\n1\n The RAC Opinion was adopted on 28 November 2024 and published on 27 October 2025.\nhttps://echa.europa.eu/documents/10162/baff3189-726b-820e-aa9a-e90ca11a6650  \n\nIn May 2026, the EU cosmetics industry informed the Commission services that they do not\nwish to defend under Article 15(2) of the Cosmetics Regulation the safety of p-cymene (CAS\nNo. 99-87-6, EC No. 202-796-7) as an ingredient used in cosmetic products as such, but\nsubmitted a dossier to defend the safe use of p-cymene as a constituent in NCS2\n when used up to\nthe maximum concentrations provided in the dossier. The Commission, therefore, requests the\nSCCS to carry out a safety assessment on this ingredient in view of the information provided.\n2. Terms of reference\n1. In light of the data provided and taking under consideration the possible classification as\n\u2018Repr.1B\u2019 under Regulation (EC) No 1272/2008 (CLP Regulation), does the SCCS consider\np-cymene safe, when present as a constituent of natural complex substances that are used in\ncosmetic products, according to the concentrations provided in the table below?\nProduct category\nMaximum intended use level\n(w/w %)\nAll products except products intended for children\nbelow 10 years\nDeodorants 0.057\nFragrance products 0.3\nLeave-on body products (except deodorants and fragrance\nproducts)\n0.08\nLeave-on hair products 0.04\nLeave-on face products (except lip products) 0.051\nLip products 0.024\nRinse-off products 0.08\nOral care products 0.022\nProducts intended for children below 10 years\nFragrance products 0.00005\n2\n There are examples in Annex II of the Cosmetic Products Regulation, where substances are banned, except for their \u2018normal\ncontent in natural essences\u2019.  \n\nProduct category\nMaximum intended use level\n(w/w %)\nLeave-on products (except fragrance products) 0.0003\nRinse-off products 0.005\nOral care products 0.0008\n2. Alternatively, what is according to the SCCS, the maximum concentration considered safe\nfor use of p-cymene as a constituent of natural complex substances that are used in cosmetic\nproducts?\n3. Does the SCCS have any further scientific concerns regarding the use of p-cymene as a\nconstituent of natural complex substances that are used in cosmetic products?\n3. Deadline\n9 months.\n4. Supporting documents\nSafety dossier on p-cymene as a constituent of natural complex substances.\n\u2794 The SCCS approved this mandate by written procedure on 29 July 2026.\n\u2794 The table of concentrations was added in question 1 by mandating DG GROW, in\nagreement with the SCCS, on 31 July 2026. ",
+  "description": "",
+  "published_at": "2026-07-31T07:41:01Z",
+  "image": null,
+  "favicon": "https://health.ec.europa.eu/favicon.ico",
+  "truncated": false,
+  "total_chars": 4916,
+  "usage": {
+   "sku": "fetch",
+   "amount": 1,
+   "credits": 1,
+   "paid": false,
+   "credits_remaining": 99536,
+   "cost": {
+    "amount": 0.004,
+    "amount_decimal": "0.004",
+    "currency": "usd"
+   },
+   "balance": {
+    "amount": 398.144,
+    "amount_decimal": "398.144",
+    "currency": "usd"
+   }
+  }
+ }
+}
