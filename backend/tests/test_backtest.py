@@ -106,3 +106,15 @@ def test_atp_rule_rate_uses_exemptions_as_misses():
     m = LeadModel.from_history(evs, as_of=date(2021, 1, 1))
     assert m.atp_rule_rate(False)[1:] == (1, 2)
     assert m.atp_rule_rate(True)[1:] == (0, 1)
+
+
+def test_semi_markov_rac_is_point_in_time():
+    """RAC -> ATP waits: an ATP adopted after as_of is invisible (the case is censored at as_of instead)."""
+    from app.forecast import LeadModel
+    evs = [{"route": "cmr_art15", "outcome": "annex_ii_ban", "status": "applied",
+            "stages": {"rac_opinion": "2020-01-01", "clp_atp_adopted": "2021-01-01", "clp_atp_applies": "2022-08-01",
+                       "ban_applies": "2022-08-01"}}]
+    m = LeadModel.from_history(evs, as_of=date(2020, 7, 1))
+    assert m.atp_apply_lags == [] and len(m.rac_atp_obs) == 1 and m.rac_atp_obs[0][1] is False
+    m2 = LeadModel.from_history(evs, as_of=date(2021, 6, 1))
+    assert m2.rac_atp_obs[0][1] is True and len(m2.atp_apply_lags) == 1

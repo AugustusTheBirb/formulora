@@ -178,3 +178,47 @@ def align_rate(train: list[dict], o: date, flag: bool, prior=(4.0, 1.0), prior_f
         hit = x["ban"] is not None and abs((x["ban"] - ap).days) <= 45
         a += hit; b += not hit
     return a / (a + b)
+
+
+def semi_markov_rac(vis: dict, o: date, train: list[dict], h: int, a: float, base_h: float,
+                    min_risk: int = 5) -> float | None:
+    """CMR substance with a RAC opinion but no CLP ATP yet: ban = ATP applicability date, so
+    P(ban in (o, o+h]) = a * P(L1 + L2 in (e, e+h] | L1 > e), with L1 = RAC -> ATP adoption (Kaplan-Meier,
+    censored for RAC opinions still waiting at o) and L2 = ATP adoption -> applicability (known at adoption).
+    Both are learned from every CMR case visible at o, not only from resolved bans. None = not applicable."""
+    from .forecast import known_stages
+    d = vis.get("rac_opinion")
+    if d is None or any(k in vis for k in ("clp_atp_adopted", "clp_atp_published", "clp_atp_applies")):
+        return None
+    e = max(0.0, months_between(d, o))
+    obs, l2 = [], []
+    for x in train:
+        if x["route"] != "cmr_art15":
+            continue
+        kv = known_stages(x["st"], o)
+        r, ad, ap = kv.get("rac_opinion"), kv.get("clp_atp_adopted"), kv.get("clp_atp_applies")
+        if ad and ap and ap > ad:
+            l2.append(months_between(ad, ap))
+        if r is None:
+            continue
+        if ad:
+            if ad > r:
+                obs.append((months_between(r, ad), True))
+        else:
+            obs.append((max(0.0, months_between(r, o)), False))
+    at_risk = sum(1 for t, _ in obs if t > e)
+    if at_risk < min_risk or len(l2) < 3:
+        return None
+    ts, ss = km_survival(obs)
+    se = _S(ts, ss, e)
+    if se <= 1e-9:
+        return None
+    p, prev = 0.0, 1.0
+    for t, s in zip(ts, ss):
+        mass, prev = prev - s, s
+        if t <= e:
+            continue
+        p += mass / se * sum(1 for x in l2 if t + x <= e + h) / len(l2)
+    tail = (ss[-1] if ss else 1.0) / se          # mass beyond the longest observed wait: fall back
+    w = at_risk / (at_risk + 5.0)
+    return w * (a * p + tail * base_h) + (1 - w) * base_h

@@ -131,6 +131,24 @@ def candidates(train, test_rows, h, km_train=None):
                        for r in test_rows]
     out["struct"] = [hazard.km_probs(r["vis"], r["o"], r["route"], r["stg"], [], r["base"], _a(r),
                                      hs=(h,), resid=0.5)[h] for r in test_rows]
+    sm = []
+    for r, ps in zip(test_rows, out["struct"]):
+        v = hazard.semi_markov_rac(r["vis"], r["o"], km_train, h, _a(r), r["base"][h])
+        sm.append(ps if v is None else v)
+    out["struct+sm"] = sm
+    # shipped variant: semi-Markov for 12/24 months, stage model at 36 months, cumulative probs kept monotone
+    if h < 36:
+        out["ship"] = []
+        for r, ps in zip(test_rows, out["baseline"]):
+            v = hazard.semi_markov_rac(r["vis"], r["o"], km_train, h, _a(r), r["base"][h])
+            out["ship"].append(ps if v is None else v)
+    else:
+        ship = []
+        for r, ps in zip(test_rows, out["baseline"]):
+            v = hazard.semi_markov_rac(r["vis"], r["o"], km_train, 24, _a(r), r["base"][24])
+            ship.append(ps if v is None else max(ps, v))
+        out["ship"] = ship
+    out["struct+sm/2"] = [0.5 * a + 0.5 * b for a, b in zip(sm, out["struct"])]
     out["struct_noflag"] = [hazard.km_probs(r["vis"], r["o"], r["route"], r["stg"], [], r["base"],
                                             hazard.align_rate(km_train, r["o"], False), hs=(h,), resid=0.5)[h]
                             for r in test_rows]
