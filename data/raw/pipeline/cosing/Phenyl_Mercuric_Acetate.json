@@ -1,0 +1,143 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Phenyl Mercuric Acetate",
+ "responseTime": 73,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "81f7ad27-e7c5-4e3e-ba3d-f173929a8e42",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 37.405132,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "PHENYL MERCURIC ACETATE"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [
+     "phenylmercuric acetate"
+    ],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Phenylmercury acetate"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Phenyl Mercuric Acetate is the metallo-organic compound that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "9E99C9F868857D510345A685863D9437"
+    ],
+    "cosmeticRestriction": [
+     "V/17"
+    ],
+    "ecNo": [
+     "200-532-5"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "41682"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "PHENYL MERCURIC ACETATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "62-38-4"
+    ],
+    "substanceId": [
+     "36527"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PRESERVATIVE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:32:51.121+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:32:51.098+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "81f7ad27-e7c5-4e3e-ba3d-f173929a8e42. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

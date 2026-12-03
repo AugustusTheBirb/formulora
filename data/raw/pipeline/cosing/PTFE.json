@@ -1,0 +1,137 @@
+{
+ "apiVersion": "2.160",
+ "terms": "PTFE",
+ "responseTime": 77,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "baaa403b-c373-4dbf-8c89-ea60f430f8d2",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 15.815932,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "PTFE"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [
+     "Politefum; Polytef [USAN]"
+    ],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Ethene, tetrafluoro-, homopolymer"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "1A2F247E35A7F20AEC94CB7C06A0B782"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "PTFE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "9002-84-0"
+    ],
+    "substanceId": [
+     "79028"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BULKING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:36:55.638+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:36:55.615+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "baaa403b-c373-4dbf-8c89-ea60f430f8d2. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,479 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Lithium Carbonate",
+ "responseTime": 85,
+ "totalResults": 4,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "f2528327-2a4f-48b9-9e9e-4dede254b8a1",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 29.934666,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "LITHIUM/POTASSIUM/TITANIUM OXIDES"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Lithium/Potassium/Titanium Oxides is the product obtained by the calcination of lithium carbonate, potassium carbonate, and titanium dioxide"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "3099E69E089C139C1436466CC81E56F5"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "LITHIUM/POTASSIUM/TITANIUM OXIDES"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "217187-88-7"
+    ],
+    "substanceId": [
+     "87335"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BULKING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:09:29.452+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:09:29.428+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "f2528327-2a4f-48b9-9e9e-4dede254b8a1. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "f1311bc9-20da-4890-9f2b-4e10e9f4abcf",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 29.5295,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "LITHIUM/POTASSIUM/IRON/TITANIUM OXIDES"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Lithium/Potassium/Iron/Titanium Oxides is the product obtained by the calcination of lithium carbonate, potassium carbonate and titanium dioxide"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "B890AB03A9A0DAC22C5EC7EFA517757B"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "LITHIUM/POTASSIUM/IRON/TITANIUM OXIDES"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "-"
+    ],
+    "substanceId": [
+     "87334"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BULKING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:26:46.288+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:26:46.262+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "f1311bc9-20da-4890-9f2b-4e10e9f4abcf. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "56f5d54a-5f79-448c-931e-e55a3eea9e8e",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 27.414845,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "PIGMENT GREEN 50"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Pigment Green 50 is an inorganic pigment consisting chiefly of cobalt carbonate and lithium carbonate."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "e989cfc0-b3f0-42bf-b0bc-39d625254240"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "PIGMENT GREEN 50"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "68186-85-6"
+    ],
+    "substanceId": [
+     "105233"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "56f5d54a-5f79-448c-931e-e55a3eea9e8e"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "COLORANT"
+    ],
+    "esDA_IngestDate": [
+     "2024-08-26T13:00:27.962+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2024-08-26T13:00:27.923+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "56f5d54a-5f79-448c-931e-e55a3eea9e8e. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "4e8fcded-53df-46aa-a2a5-6b138e1dda12",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 18.967003,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "LITHIUM CARBONATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "08631A5AA51B109EF2622E3CF6C74E3A"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "209-062-5"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "LITHIUM CARBONATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "554-13-2"
+    ],
+    "substanceId": [
+     "85904"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BUFFERING",
+     "HAIR WAVING OR STRAIGHTENING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T13:19:33.498+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T13:19:33.469+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "4e8fcded-53df-46aa-a2a5-6b138e1dda12. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

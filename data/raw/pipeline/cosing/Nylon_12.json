@@ -1,0 +1,481 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Nylon-12",
+ "responseTime": 70,
+ "totalResults": 4,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "15ee0595-4ee9-4331-8caf-d615dd30394b",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 24.74133,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "NYLON-12 FLUORESCENT BRIGHTENER 230 SALT"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Reaction product of Nylon-12 with an aromatic sulfonic acid"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "D0649D8F5F78641219AE69B3350F99D8"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "NYLON-12 FLUORESCENT BRIGHTENER 230 SALT"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "367952-88-3"
+    ],
+    "substanceId": [
+     "84393"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "OPACIFYING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:25:31.723+0200"
+    ],
+    "currentVersion": [
+     "2"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:25:31.690+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "15ee0595-4ee9-4331-8caf-d615dd30394b. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "d0ca0c78-2257-441a-adb3-1b13dffe5daf",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 23.914574,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "NYLON-6/12"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Azacyclotridecan-2-one, polymer with hexahydro-2H-azepin-2-one"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Nylon-6/12 is a polyamide formed by the reaction of caprolactam and dodecyllactam."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "055153EACAC38F5B8366E5E6F381340A"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "NYLON-6/12"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "25191-04-2"
+    ],
+    "substanceId": [
+     "92618"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ABSORBENT",
+     "BULKING",
+     "OPACIFYING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:50:52.910+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:50:52.886+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "d0ca0c78-2257-441a-adb3-1b13dffe5daf. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "1571192b-7aeb-4b34-a01c-331a537548b7",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 17.815067,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "NYLON-12"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Azacyclotridecan-2-one, homopolymer"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "BBF5E552696DE590AB165AFA75D79DC8"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "NYLON-12"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "25038-74-8"
+    ],
+    "substanceId": [
+     "35565"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BULKING",
+     "OPACIFYING",
+     "VISCOSITY CONTROLLING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:27:16.636+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:27:16.602+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "1571192b-7aeb-4b34-a01c-331a537548b7. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "0e23c169-79dd-4905-aadf-aa11ef838039",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 13.455484,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "NYLON-12/6/66 COPOLYMER"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "6-Aminohexanoic acid, 12-aminododecanoic acid, 1,6-hexanedioic acid, 1,6-hexanediamine copolymer"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "6755224E4D0C4F88319A468B368697D5"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "NYLON-12/6/66 COPOLYMER"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "35566"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "FILM FORMING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:06:06.144+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:06:06.120+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "0e23c169-79dd-4905-aadf-aa11ef838039. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

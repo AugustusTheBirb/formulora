@@ -1,0 +1,137 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Potassium Bromide",
+ "responseTime": 69,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "pt",
+  "probability": 0.9999830827810388
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "855d1586-9e95-435d-882b-01028d6601dc",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 16.07534,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "POTASSIUM BROMIDE"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Potassium bromide"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "78B4275B9496528B2B27830F8C2E1CA0"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "231-830-3"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "POTASSIUM BROMIDE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "7758-02-3"
+    ],
+    "substanceId": [
+     "59031"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [
+     "Kalii bromidum"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "VISCOSITY CONTROLLING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:08:14.338+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:08:14.305+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "855d1586-9e95-435d-882b-01028d6601dc. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,140 @@
+{
+ "apiVersion": "2.160",
+ "terms": "BHA",
+ "responseTime": 86,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "ga",
+  "probability": 0.99999905705083
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "03166186-9312-4f20-94ca-59bb276a185f",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 15.815932,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "BHA"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [
+     "butylated hydroxyanisole"
+    ],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Tert-butyl-4-methoxyphenol"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "BHA is a mixture of isomers of tertiary butyl-substituted 4-methoxyphenols. It consists chiefly of 3-t-butyl-4-hydroxyanisole with lesser amounts of 2-t-butyl-4-hydroxyanisole. It conforms generally to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "B6FA5CC7DC80A0ADEB51C45F74922287"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "246-563-8"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "BHA"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "25013-16-5"
+    ],
+    "substanceId": [
+     "32184"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ANTIOXIDANT",
+     "FRAGRANCE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:35:25.912+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:35:25.882+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "03166186-9312-4f20-94ca-59bb276a185f. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

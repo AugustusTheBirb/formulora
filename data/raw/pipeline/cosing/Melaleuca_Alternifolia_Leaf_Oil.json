@@ -1,0 +1,252 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Melaleuca Alternifolia Leaf Oil",
+ "responseTime": 84,
+ "totalResults": 2,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "ro",
+  "probability": 0.9999943166061569
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "84f86747-471d-42ec-8b56-3ba90bac671f",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 41.959816,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "Melaleuca Alternifolia Leaf Oil"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_00c.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_160.pdf"
+    ],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [],
+    "sccsOpinion": [
+     "Opinion on Tea Tree Oil",
+     "Opinion on Tea Tree Oil"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Melaleuca Alternifolia Leaf Oil is the oil distilled from the leaves of the Melaleuca alternifolia."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "e8c38292-49e3-46d7-ad5b-0444d18a986f"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-/ -"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "MELALEUCA ALTERNIFOLIA LEAF OIL"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "8022-72-8/ 68647-73-4"
+    ],
+    "substanceId": [
+     "102660"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "84f86747-471d-42ec-8b56-3ba90bac671f"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ANTIOXIDANT",
+     "FRAGRANCE",
+     "SKIN PROTECTING",
+     "PERFUMING",
+     "SKIN CONDITIONING - MISCELLANEOUS"
+    ],
+    "esDA_IngestDate": [
+     "2024-08-13T12:08:01.227+0200"
+    ],
+    "currentVersion": [],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2024-08-13T12:08:01.137+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": []
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "84f86747-471d-42ec-8b56-3ba90bac671f. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "fa9322e0-f5d1-4536-8299-3174eb7e2a72",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 36.840836,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "MELALEUCA ALTERNIFOLIA FLOWER/LEAF/STEM OIL"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Melaleuca Alternifolia (Tea Tree) Flower/Leaf/Stem Oil is the volatile oil obtained from the flowers, leaves, and stems of Melaleuca alternifolia, Myrtaceae."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "83C58366ECBDD4E32258909BB82F07BB"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "285-377-1"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "MELALEUCA ALTERNIFOLIA FLOWER/LEAF/STEM OIL"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "85085-48-9 (generic)"
+    ],
+    "substanceId": [
+     "96664"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "fa9322e0-f5d1-4536-8299-3174eb7e2a72"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "FRAGRANCE",
+     "FLAVOURING",
+     "PERFUMING",
+     "SKIN CONDITIONING - MISCELLANEOUS"
+    ],
+    "esDA_IngestDate": [
+     "2024-08-19T16:12:50.337+0200"
+    ],
+    "currentVersion": [],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2024-08-19T16:12:50.186+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [
+     "Melaleuca Alternifolia (Tea Tree) Flower/Leaf/Stem Oil"
+    ],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "fa9322e0-f5d1-4536-8299-3174eb7e2a72. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

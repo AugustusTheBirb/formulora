@@ -1,0 +1,262 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Cyclopentasiloxane",
+ "responseTime": 77,
+ "totalResults": 2,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "f984e05e-87de-42a1-9a41-52da195db367",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 20.342255,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "CYCLOPENTASILOXANE"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_029.pdf",
+     "https://ec.europa.eu/health/sites/health/files/scientific_committees/consumer_safety/docs/sccs_o_174.pdf"
+    ],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "es_SortDate": [
+     "2026-09-09T12:34:35.440+0200"
+    ],
+    "chemicalName": [
+     "Decamethylcyclopentasiloxane"
+    ],
+    "sccsOpinion": [
+     "Opinion on Cyclomethicone: D4 and D5",
+     "OPINION ON decamethylcyclopentasiloxane (cyclopentasiloxane, D5) in cosmetic products"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Cyclopentasiloxane is the cyclic dimethyl polysiloxane that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "867EDE820D74FA6617A6D938E4291314"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "208-764-9"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "CYCLOPENTASILOXANE"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "541-02-6"
+    ],
+    "substanceId": [
+     "75413"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "f984e05e-87de-42a1-9a41-52da195db367"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING - EMOLLIENT",
+     "HAIR CONDITIONING",
+     "SKIN CONDITIONING",
+     "SOLVENT"
+    ],
+    "esDA_IngestDate": [
+     "2026-09-09T12:34:35.491+0200"
+    ],
+    "esST_otherRestriction": [
+     "Please consider whether the Commission Regulation (EU) 2024/1328 (i.e., REACH Restrictions) is applicable.\nCOMMISSION REGULATION (EU) 2024/1328.\n1. Shall not be placed on the market\n(a) as a substance on its own;\n(b) as a constituent of other substances; or\n(c) in mixtures;\nin a concentration equal to or greater than 0,1 % by weight of the respective substance after 6 June 2026.\n[...]\n3. By way of derogation:\n(a) for D4 and D5 in wash-off cosmetic products, paragraph 1, point (c), shall apply after 31 January 2020.\nFor the purposes of this point, \u201cwash-off cosmetic products\u201d means cosmetic products as defined in Article 2(1), point (a), of Regulation (EC) No 1223/2009 of the European Parliament and of the Council (*1) that, under normal conditions of use, are washed off with water after application;\n(b) for all cosmetic products other than the ones mentioned in paragraph 3(a), paragraph 1 shall apply after 6 June 2027."
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-09-09T12:34:35.483+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "f984e05e-87de-42a1-9a41-52da195db367. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "30594f77-7c5d-4b39-88a7-fa3d1fbc1ce0",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 13.424584,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "TRIFLUOROPROPYL CYCLOPENTASILOXANE"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Cyclotepentasiloxane, 2,4,6,8-tetramethyl-2,4,6,8-tetrakis(3,3,3-trifluoropropyl)-"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "C49B168582A4A88D68526FC7E9406B97"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "TRIFLUOROPROPYL CYCLOPENTASILOXANE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "59831"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "HAIR CONDITIONING",
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:03:19.552+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:03:19.522+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "30594f77-7c5d-4b39-88a7-fa3d1fbc1ce0. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,303 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Benzophenone-2",
+ "responseTime": 85,
+ "totalResults": 2,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "8c32cf7d-2e9e-4fe4-ad4f-07aa4ed6fbf2",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 26.055294,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "BENZOPHENONE-2"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "2,2',4,4'-Tetrahydroxybenzophenone"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Benzophenone-2 is a benzophenone derivative that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "A8C751BA8CAE57E045D4D2DCA86FDEB7"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "205-028-9"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "BENZOPHENONE-2"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "131-55-5"
+    ],
+    "substanceId": [
+     "74472"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "FRAGRANCE",
+     "LIGHT STABILIZER",
+     "UV ABSORBER"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:41:12.585+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:41:12.561+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "8c32cf7d-2e9e-4fe4-ad4f-07aa4ed6fbf2. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "d78af994-d374-4379-98a9-a7b38669b2ed",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 7.024591,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "Benzophenone-4; Benzophenone-5"
+    ],
+    "otherRestrictions": [
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "as a constituent of other substances, or in mixtures, in concentrations equal to, or greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be placed on the market, or used, as substance or in mixtures in concentrations equal to ot greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be used as propellant in aerosols for any use. Aerosols dispenser containing the substance as propellant shall not be placed on the market",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>"
+    ],
+    "note": [],
+    "refNo": [
+     "22"
+    ],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/docshtml/sccp_out57_en.htm"
+    ],
+    "innName": [
+     "Sulisobenzone"
+    ],
+    "other": [],
+    "itemType": [
+     "substance"
+    ],
+    "es_SortDate": [
+     "2009-12-22T00:00:00.000+0100"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [
+     "Opinion on 2-Hydroxy-4-methoxybenzophenone-5-sulphonic acid"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "5B05DAD83CCCE6C02AE3D08EECCA8556"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "223-772-2 / -"
+    ],
+    "maximumConcentration": [
+     "5%(as acid)"
+    ],
+    "identifiedIngredient": [
+     "32143",
+     "32144"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid (Benzophenone-5) and its sodium salt / Sulisobenzone"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "4065-45-6 / 6628-37-1"
+    ],
+    "substanceId": [
+     "28827"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [
+     "VI"
+    ],
+    "productTypeBodyParts": [],
+    "publicationDate": [
+     "2009-12-22T00:00:00.000+0100"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_IngestDate": [
+     "2023-05-10T16:13:27.119+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-10T16:13:27.092+0200"
+    ],
+    "refNo_digit": [
+     "22"
+    ],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EC) 2009/1223"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "d78af994-d374-4379-98a9-a7b38669b2ed. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

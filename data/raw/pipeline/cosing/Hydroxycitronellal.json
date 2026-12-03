@@ -1,0 +1,700 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Hydroxycitronellal",
+ "responseTime": 101,
+ "totalResults": 5,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "cy",
+  "probability": 0.9999985009200172
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "1282d3f9-0f30-4f82-a66f-fda74e446493",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 13.907563,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "HYDROXYCITRONELLAL"
+    ],
+    "otherRestrictions": [
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "as a constituent of other substances, or in mixtures, in concentrations equal to, or greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be placed on the market, or used, as substance or in mixtures in concentrations equal to ot greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be used as propellant in aerosols for any use. Aerosols dispenser containing the substance as propellant shall not be placed on the market",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>"
+    ],
+    "note": [],
+    "refNo": [
+     "72"
+    ],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/documents/out218_en.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/documents/out98_en.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/docshtml/sccp_out88_en.htm",
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/docshtml/sccp_out137_en.htm",
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/documents/out150_en.pdf"
+    ],
+    "innName": [],
+    "other": [
+     "(a) (b) The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: \u2014 0,001 % in leave-on products \u2014 0,01 % in rinse-off products"
+    ],
+    "itemType": [
+     "substance"
+    ],
+    "es_SortDate": [
+     "2013-04-25T00:00:00.000+0200"
+    ],
+    "chemicalName": [
+     "7-Hydroxycitronellal"
+    ],
+    "sccsOpinion": [
+     "Opinion concerning Essential Oils",
+     "Opinion concerning Fragrance Allergy in Consumers - A Review of the Problem -\r\nAnalysis of the need for appropriate Consumer Information and Identification of Consumer Allergens",
+     "Opinion concerning the Interim Position on Fragrance Allergy",
+     "Memorandum on the SCCNFP Opinion concerning Fragrance Allergy",
+     "An Initial List of Perfumery Materials which must not form part of Cosmetic products except subject to the restrictions and conditions laid down"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "802D247DCDBC7DD68F932B881EE22577"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "203-518-7"
+    ],
+    "maximumConcentration": [
+     "(b) 1,0 %"
+    ],
+    "identifiedIngredient": [
+     "34491"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "Hydroxycitronellal"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "107-75-5"
+    ],
+    "substanceId": [
+     "91016"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [
+     "III"
+    ],
+    "productTypeBodyParts": [
+     "(a) Oral products\r\n(b) Other products"
+    ],
+    "publicationDate": [
+     "2013-04-25T00:00:00.000+0200"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_IngestDate": [
+     "2023-05-10T16:25:25.886+0200"
+    ],
+    "currentVersion": [
+     "2"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-10T16:25:25.857+0200"
+    ],
+    "refNo_digit": [
+     "72"
+    ],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EC) 2013/344"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "1282d3f9-0f30-4f82-a66f-fda74e446493. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "a76b947a-0f02-4baa-bd0f-c98706fde6b4",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 13.907563,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "HYDROXYCITRONELLAL"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "7-Hydroxycitronellal"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "614975801ED1943F60A0C61E9876AC28"
+    ],
+    "cosmeticRestriction": [
+     "III/72"
+    ],
+    "ecNo": [
+     "203-518-7"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "80823",
+     "91016"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "HYDROXYCITRONELLAL"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "107-75-5"
+    ],
+    "substanceId": [
+     "34491"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PERFUMING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T12:58:33.560+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T12:58:33.533+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "a76b947a-0f02-4baa-bd0f-c98706fde6b4. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "40f395db-13d0-4c51-a3c5-99a0bfab2bcf",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 11.210369,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "HYDROXYCITRONELLAL DIMETHYL ACETAL"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "8,8-Dimethoxy-2,6-dimethyloctan-2-ol"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "D80CAE9986E8548084FD63E732BDB1EF"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "205-510-9"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "HYDROXYCITRONELLAL DIMETHYL ACETAL"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "141-92-4"
+    ],
+    "substanceId": [
+     "40274"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PERFUMING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:35:40.592+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:35:40.566+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "40f395db-13d0-4c51-a3c5-99a0bfab2bcf. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "341c2283-15aa-47ba-b3be-f9ce7b6a51d8",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 11.210369,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "HYDROXYCITRONELLAL METHYL ANTHRANILATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Methyl 2-((7-hydroxy-3,7-dimethyloctylidene) amino)benzoate"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "C22EBFD03F83910755988D9746D851B6"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "201-908-1"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "HYDROXYCITRONELLAL METHYL ANTHRANILATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "89-43-0"
+    ],
+    "substanceId": [
+     "40276"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PERFUMING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:35:14.432+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:35:14.406+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "341c2283-15aa-47ba-b3be-f9ce7b6a51d8. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "8ba5be6d-fdf4-4040-8d01-e3e683409f82",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 10.2444935,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "HYDROXYCITRONELLAL-INDOLE SCHIFF BASE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "8-(1H-Indolyl)-2,6-dimethyloct-7-en-2-ol"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "7B61BD173EA4AB75926D8EECF735F017"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "271-284-3"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "HYDROXYCITRONELLAL-INDOLE SCHIFF BASE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "68527-79-7"
+    ],
+    "substanceId": [
+     "40275"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PERFUMING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:35:11.641+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:35:11.612+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "8ba5be6d-fdf4-4040-8d01-e3e683409f82. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

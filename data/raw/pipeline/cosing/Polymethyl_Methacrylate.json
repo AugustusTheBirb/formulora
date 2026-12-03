@@ -1,0 +1,478 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Polymethyl Methacrylate",
+ "responseTime": 88,
+ "totalResults": 4,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "bfb78dd4-dbd6-44cb-8487-6a746bf18e60",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 27.631115,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "Methacryloyl PMMA"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Methacryloyl PMMA is Polymethyl Methacrylate (PMMA) capped with a methacrylate group."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "0ff85c92-ff12-4291-b760-e8fe73fa1685"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "METHACRYLOYL PMMA"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "122525-04-6"
+    ],
+    "substanceId": [
+     "106777"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "bfb78dd4-dbd6-44cb-8487-6a746bf18e60"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "NOT REPORTED"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-05-28T10:01:39.159+0200"
+    ],
+    "esDA_IngestDate": [
+     "2026-05-28T10:01:39.159+0200"
+    ],
+    "currentVersion": [],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-05-28T10:01:39.136+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "bfb78dd4-dbd6-44cb-8487-6a746bf18e60. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "222930bf-7130-473b-9c33-939d7100c214",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 27.4959,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "Polymethyl Methacrylate"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "es_SortDate": [
+     "2026-09-24T09:15:34.586+0200"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Polymethyl Methacrylate is the polymer of methyl methacrylate that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "941efcec-2573-4024-96b3-e28c039196f0"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "POLYMETHYL METHACRYLATE"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "9011-14-7"
+    ],
+    "substanceId": [
+     "107031"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "222930bf-7130-473b-9c33-939d7100c214"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BULKING",
+     "FILM FORMING"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-09-24T09:15:34.630+0200"
+    ],
+    "esDA_IngestDate": [
+     "2026-09-24T09:15:34.630+0200"
+    ],
+    "esST_otherRestriction": [],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-09-24T09:15:34.625+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "222930bf-7130-473b-9c33-939d7100c214. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "37ec316d-e273-493f-b1bf-220544e9eaa5",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 18.920897,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "POLYMETHYL METHACRYLATE"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "2-Propenoic acid, 2-methyl-, methyl ester, homopolymer"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "2423FD84D00B522C7F4A963748605F96"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "POLYMETHYL METHACRYLATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "9011-14-7"
+    ],
+    "substanceId": [
+     "79016"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "FILM FORMING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:29:16.449+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:29:16.422+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "37ec316d-e273-493f-b1bf-220544e9eaa5. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "b0e2ebbd-0d1b-4a21-9eac-4bdd483526f2",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 14.319975,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "BIS-PMMA/POLYBUTYL ACRYLATE COPOLYMER"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Bis-PMMA/Polybutyl Acrylate Copolymer is a nitroxide-endcapped triblock copolymer of Butyl Acrylate and Methyl Methacrylate. It is prepared by nitroxide-mediated controlled radical polymerization, wherein a difunctional initiator is used to first prepare a center block of Polybutyl Acrylate followed by further reaction with Methyl Methacrylate to form Polymethyl Methacrylate blocks on both ends of the Polybutyl Acrylate. It is chain terminated with ethyl phosphinate as shown in the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "2A5CC8C184EBDAAC4AD76FE6E194E1B8"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "630-433-6"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "BIS-PMMA/POLYBUTYL ACRYLATE COPOLYMER"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "25852-37-3"
+    ],
+    "substanceId": [
+     "99596"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "VISCOSITY CONTROLLING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-23T08:04:17.081+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-23T08:04:17.056+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "b0e2ebbd-0d1b-4a21-9eac-4bdd483526f2. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

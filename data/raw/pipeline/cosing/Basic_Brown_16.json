@@ -1,0 +1,143 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Basic Brown 16",
+ "responseTime": 66,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.9999975380848201
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "905552df-3fb8-4ef7-95fb-c6a97ae64427",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 23.471233,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "BASIC BROWN 16"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/documents/out_198.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_142.pdf"
+    ],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "[8-[(p-Aminophenyl)azo]-7-hydroxy-2-naphthyl]trimethylammonium chloride"
+    ],
+    "sccsOpinion": [
+     "Opinion concerning Basic Brown 16",
+     "Opinion on Basic Brown 16"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "(CI 12250)"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "86A1D043DF9486AAD86C489B8F8E09C9"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "247-640-9"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "BASIC BROWN 16"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "26381-41-9"
+    ],
+    "substanceId": [
+     "32070"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "HAIR DYEING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:03:10.741+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:03:10.711+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "905552df-3fb8-4ef7-95fb-c6a97ae64427. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

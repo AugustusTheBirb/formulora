@@ -1,0 +1,507 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Triphenyl Phosphate",
+ "responseTime": 71,
+ "totalResults": 4,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.9999919178423947
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "65155a49-cb8a-4d12-a564-c68a2f1b4daa",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 28.13837,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "TRIPHENYL PHOSPHATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Phosphoric acid, triphenyl ester"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Triphenyl Phosphate is the organic compound that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "FE80BF1B1540580D08D77651E86F0809"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "204-112-2"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "TRIPHENYL PHOSPHATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "115-86-6"
+    ],
+    "substanceId": [
+     "59879"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PLASTICISER"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:25:43.405+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:25:43.377+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "65155a49-cb8a-4d12-a564-c68a2f1b4daa. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "f3b91d8e-d1cb-4eaf-b875-109441acf21d",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 17.994379,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [],
+    "refNo": [
+     "1767"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "substance"
+    ],
+    "other": [],
+    "innName": [],
+    "es_SortDate": [
+     "2026-04-28T00:00:00.000+0200"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "6773afc7-1eaa-4c0e-8b2a-3dadb2205bab"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "204-112-2"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "Triphenyl Phosphate"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "115-86-6"
+    ],
+    "substanceId": [
+     "106931"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "f3b91d8e-d1cb-4eaf-b875-109441acf21d"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [
+     "II"
+    ],
+    "publicationDate": [
+     "2026-04-28T00:00:00.000+0200"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_FirstIngestDate": [
+     "2026-05-06T11:24:38.537+0200"
+    ],
+    "esDA_IngestDate": [
+     "2026-05-06T11:24:38.537+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-05-06T11:24:08.484+0200"
+    ],
+    "refNo_digit": [
+     "1767"
+    ],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EU) 2026/909"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "f3b91d8e-d1cb-4eaf-b875-109441acf21d. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "93913a28-39b0-4611-a7e6-da5d2600c2dc",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 17.994379,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [],
+    "refNo": [
+     "1767"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "substance"
+    ],
+    "other": [],
+    "innName": [],
+    "es_SortDate": [
+     "2026-04-28T00:00:00.000+0200"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "6773afc7-1eaa-4c0e-8b2a-3dadb2205bab"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "204-112-2"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "Triphenyl Phosphate"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "115-86-6"
+    ],
+    "substanceId": [
+     "106931"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "93913a28-39b0-4611-a7e6-da5d2600c2dc"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [
+     "II"
+    ],
+    "publicationDate": [
+     "2026-04-28T00:00:00.000+0200"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_FirstIngestDate": [
+     "2026-05-06T11:24:39.689+0200"
+    ],
+    "esDA_IngestDate": [
+     "2026-05-06T11:24:39.689+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-05-06T11:24:39.658+0200"
+    ],
+    "refNo_digit": [
+     "1767"
+    ],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EU) 2026/909"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "93913a28-39b0-4611-a7e6-da5d2600c2dc. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "e6916232-c74f-468a-bb0c-6721d994bd08",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 17.994379,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [],
+    "refNo": [
+     "1767"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "substance"
+    ],
+    "other": [],
+    "innName": [],
+    "es_SortDate": [
+     "2026-04-28T00:00:00.000+0200"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "6773afc7-1eaa-4c0e-8b2a-3dadb2205bab"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "204-112-2"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "Triphenyl Phosphate"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "115-86-6"
+    ],
+    "substanceId": [
+     "106931"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "e6916232-c74f-468a-bb0c-6721d994bd08"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [
+     "II"
+    ],
+    "publicationDate": [
+     "2026-04-28T00:00:00.000+0200"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_FirstIngestDate": [
+     "2026-05-06T11:24:50.574+0200"
+    ],
+    "esDA_IngestDate": [
+     "2026-05-06T11:24:50.574+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-05-06T11:24:20.518+0200"
+    ],
+    "refNo_digit": [
+     "1767"
+    ],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EU) 2026/909"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "e6916232-c74f-468a-bb0c-6721d994bd08. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

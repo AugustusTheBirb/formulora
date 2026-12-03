@@ -1,0 +1,474 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Retinyl Acetate",
+ "responseTime": 1123,
+ "totalResults": 4,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "a741d95c-0a23-485a-91eb-0e0c946cea7a",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 27.427578,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "RETINYL ACETATE"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [
+     "https://ec.europa.eu/health/sites/health/files/scientific_committees/consumer_safety/docs/sccs_o_199.pdf"
+    ],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [
+     "Retinyl acetate"
+    ],
+    "sccsOpinion": [
+     "OPINION ON Vitamin A (Retinol, Retinyl Acetate, Retinyl Palmitate)"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Retinyl Acetate is the ester of Retinol and acetic acid."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "11E5E375E1C450C8B600CC0F2B626724"
+    ],
+    "cosmeticRestriction": [
+     "III/376"
+    ],
+    "ecNo": [
+     "204-844-2"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "104250"
+    ],
+    "inciName": [
+     "RETINYL ACETATE"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "127-47-9"
+    ],
+    "substanceId": [
+     "37480"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "a741d95c-0a23-485a-91eb-0e0c946cea7a"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING - MISCELLANEOUS"
+    ],
+    "esDA_IngestDate": [
+     "2025-03-11T09:14:50.183+0100"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2025-03-11T09:14:50.175+0100"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "a741d95c-0a23-485a-91eb-0e0c946cea7a. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "866eb2fc-1089-4f71-b064-4e6f52f1c42c",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 12.679269,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "RETINYL METHOXY PEG-22 ACETATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "C9EE7AD8540235A7F3D1803233B9B831"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "RETINYL METHOXY PEG-22 ACETATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "-"
+    ],
+    "substanceId": [
+     "86784"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T15:32:48.981+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T15:32:48.954+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "866eb2fc-1089-4f71-b064-4e6f52f1c42c. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "86896d58-f20f-4c8e-9339-627e0d850838",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 10.227084,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "DEFINED CELL CULTURE MEDIA 6"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Defined Cell Culture Media 6 is a cell culture phase consisting of: 1,4-diaminobutane HCl, adenine sulfate salt, Adenosine Phosphate, Alanine, Ammonium Molybdate, Ammonium Vanadate, Arginine HCl, Ascorbic Acid, Asparagine, Aspartic Acid, Biotin, Calcium Chloride, Choline Chloride, Copper Sulfate, Cyanocobalamin, Cysteine HC, cystine HCl, deoxyribose, Disodium Adenosine Phosphate, Disodium Adenosine Triphosphate, Ferrous Sulfate, Folic Acid, Glucose, Glutamic Acid, Glutamine, Glutathione, Glycine, Guanine, Histidine HCl, Inositol, Isoleucine, Leucine, Linoleic Acid, Linolenic Acid, Lysine HCl, Magnesium Chloride, Manganese Chloride, Methionine, Niacinamide, Oleic Acid, Palmitic Acid , palmitoleic acid, Pantothenic Acid, Phenylalanine, Potassium Chloride, Proline, Pyridoxal 5-Phosphate, Pyridoxine HCl, Pyruvic Acid, Retinyl Acetate, Riboflavin, Ribose , Serine, Sodium Acetate, Sodium Chloride, sodium selenite, Sodium Tocopheryl Phosphate, Stannous Chloride, Stearic Acid, Thioctic Acid, Threonine, thyamine HCl, Thymidine, Thymine, Tryptophan, Tyrosine, Uracil, Valine, xanthine sodium salt, and Zinc Acetate."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "A4A6C6DE2484DF847402CF7C3D90E34E"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "DEFINED CELL CULTURE MEDIA 6"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "89690"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:39:55.177+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:39:55.149+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "86896d58-f20f-4c8e-9339-627e0d850838. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "0485209c-ed15-4827-a986-6f097b9b358b",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 8.063451,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "DEFINED CELL CULTURE MEDIA 5"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Defined Cell Culture Media 5 is a cell culture phase consisting of: 1,4-diaminobutane HCl, adenine sulfate salt, Alanine (q.v.), Ammonium Molybdate(q.v.), Ammonium Vanadate(q.v.), Arginine HCl(q.v.), Ascorbic Acid(q.v.), Asparagine(q.v.), Aspartic Acid(q.v.), Biotin(q.v.), Calcium Chloride(q.v.), Choline Chloride(q.v.), Copper Sulfate(q.v.), Cyanocobalamin(q.v.), cysteine HCl, cystine HCl, deoxyribose, Disodium Adenosine Phosphate(q.v.), Disodium Adenosine Triphosphate(q.v.), Ferrous Sulfate(q.v.), Folic Acid(q.v.), Glucose(q.v.), Glutamic Acid(q.v.), Glutamine(q.v.), Glutathione(q.v.), Glycine(q.v.), Guanine(q.v.), Histidine HCl(q.v.), Inositol(q.v.), Isoleucine(q.v.), Lactose(q.v.), Leucine(q.v.), Linoleic Acid(q.v.), Linolenic Acid(q.v.), Lysine HCl(q.v.), Magnesium Chloride(q.v.), Manganese Chloride(q.v.), Methionine(q.v.), Niacinamide(q.v.), Oleic Acid(q.v.), Orotic Acid(q.v.), Palmitic Acid(q.v.), palmitoleic acid, Pantothenic Acid(q.v.), Phenylalanine(q.v.), Potassium Chloride(q.v.), Proline(q.v.), Pyridoxal 5-Phosphate(q.v.), Pyridoxine HCl(q.v.), Pyruvic Acid (q.v.), Retinyl Acetate(q.v.), Riboflavin(q.v.), Ribose(q.v.), Serine(q.v.), Sodium Acetate(q.v.), Sodium Chloride(q.v.), sodium selenite, Sodium Tocopheryl Phosphate(q.v.), Stannous Chloride(q.v.), Stearic Acid(q.v.), Thioctic Acid(q.v.), Threonine(q.v.), thyamine HCl, Thymidine(q.v.), Thymine(q.v.), Tryptophan(q.v.), Tyrosine(q.v.), Uracil(q.v.), Valine(q.v.), xanthine sodium salt, and Zinc Acetate(q.v.)."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "FF366D7FF00731D0602345154F911A8C"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "DEFINED CELL CULTURE MEDIA 5"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "89689"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:34:42.228+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:34:42.205+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "0485209c-ed15-4827-a986-6f097b9b358b. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

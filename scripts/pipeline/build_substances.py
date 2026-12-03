@@ -110,7 +110,7 @@ sub("butylated-hydroxyanisole", "tert-Butyl-4-methoxyphenol (BHA)", ["BHA"], ["2
      st("ban_applies", "2028-02-01", "Estimate: restriction to 0.07%, banned in oral care and inhalable products, 12 months after entry into force.", "tbt_reply_cn",
         "BHA is restricted to a maximum concentration of 0.07% in leave-on and rinse-off products and may not be used in oral care products or products that may lead to exposure of the end-user’s lungs by inhalation.")],
     synonyms=["Butylated Hydroxyanisole", "E320"], route="sccs_art31", demo=True,
-    notes="Outcome is a restriction (new Annex III entry), not a ban."),
+    notes="Outcome is a restriction (new Annex III entry), not a ban. CAUTION: on labels 'BHA' is the INCI for butylated hydroxyanisole, but marketing copy uses BHA for beta-hydroxy acid (Salicylic Acid)."),
 sub("butylparaben", "Butyl 4-hydroxybenzoate", ["Butylparaben", "Sodium Butylparaben", "Potassium Butylparaben"],
     ["94-26-8"], ["202-318-7"], "Endocrine concern (children exposure)", "Preservative in creams, lotions, cleansers.",
     "restricted", "Annex V entry 12a (to become 12b)",
@@ -133,7 +133,7 @@ sub("thimerosal", "Thiomersal and phenylmercuric salts", ["Thimerosal", "Phenyl 
     [st("sccs_final", "2026-02-02", "SCCS/1686/25: mercury preservatives not safe at currently permitted levels.", "council_ix",
         "the preservatives that contain mercury and its compounds are not\nconsidered safe at the concentration levels currently permitted in cosmetic products."),
      IX_WTO(), IX_COUNCIL(), IX_SCCS_APPLIES()], synonyms=["Thiomersal", "Merthiolate"], route="sccs_art31"),
-sub("cannabidiol", "Cannabidiol (CBD)", ["Cannabidiol"], ["13956-29-1"], ["689-176-3"], "None (dose-limited, SCCS)",
+sub("cannabidiol", "Cannabidiol (CBD)", ["Cannabidiol", "Cannabidiol - Synthetically Produced", "Cannabidiol - Derived from Extract or Tincture or Resin of Cannabis"], ["13956-29-1"], ["689-176-3"], "None (dose-limited, SCCS)",
     "Skin-conditioning, anti-sebum and antioxidant in serums, balms, oils, toothpaste.", "allowed", None,
     [st("sccs_final", "2026-03-26", "SCCS/1685/25: safe up to 0.19%; THC impurity up to 2.5 ppm.", "council_ix",
         "that Cannabidiol is safe when used at concentrations of up to 0.19 % in dermal cosmetic products and oral cosmetic products"),
@@ -141,7 +141,7 @@ sub("cannabidiol", "Cannabidiol (CBD)", ["Cannabidiol"], ["13956-29-1"], ["689-1
      st("ban_applies", "2028-02-01", "Estimate: Annex III restriction 0.19% applies 12 months after entry into force.", "vyva_ix",
         "Cannabidiol (CBD) is to be allowed up to 0.19% in leave-on, rinse-off and oral care products, with THC as an impurity capped at 0.00025% (2.5 ppm).")],
     synonyms=["CBD"], route="sccs_art31", demo=True, notes="Restriction, not ban."),
-sub("hydroxyapatite-nano", "Hydroxyapatite (nano)", ["Hydroxyapatite (nano)"], ["1306-06-5", "12167-74-7"], [],
+sub("hydroxyapatite-nano", "Hydroxyapatite (nano)", ["Hydroxyapatite"], ["1306-06-5", "12167-74-7"], [],
     "Nanomaterial (SCCS conditions)", "Remineralising agent in toothpaste and mouthwash.", "restricted", "Annex III entry 372",
     [st("sccs_final", "2025-06-26", "SCCS/1677/25: safe up to 29.5% toothpaste / 10% mouthwash for specified rod-shaped particles.", "council_ix",
         "that Hydroxyapatite (nano) is safe when used at concentrations of up to 29.5 % in toothpaste, and up to 10 % in mouthwash."),
@@ -167,7 +167,7 @@ sub("triphenyl-phosphate", "Triphenyl phosphate", ["Triphenyl Phosphate"], ["115
      st("ban_applies", "2027-01-01", "Annex II ban: no placing on the market from 1 Jan 2027; no making available from 1 Jul 2028.", "complife909",
         "The measure **bans the use of Triphenyl Phosphate in cosmetic products**, with a prohibition on placing non-compliant products on the market from **January 1, 2027**"),
      R909_SELLTHRU()], synonyms=["TPHP", "TPP"], route="sccs_art31", demo=True),
-sub("aluminium-compounds", "Aluminium-containing ingredients", ["Aluminum Chlorohydrate", "Aluminum Zirconium Tetrachlorohydrex GLY", "Alum"],
+sub("aluminium-compounds", "Aluminium-containing ingredients", ["Aluminum Chlorohydrate", "Aluminum Zirconium Tetrachlorohydrex GLY", "Potassium Alum"],
     [], [], "Systemic aluminium exposure (SCCS)", "Antiperspirants, toothpaste, lipsticks, eye shadows.", "restricted",
     "Annex III new entry (aluminium as Al)",
     [R909_PUB(), R909_APPLIES(), R909_SELLTHRU()], route="sccs_art31",
@@ -184,7 +184,7 @@ sub("acetylated-vetiver-oil", "Acetylated vetiver oil", ["Vetiveryl Acetate"], [
     [R909_PUB(), R909_APPLIES(), R909_SELLTHRU()], synonyms=["AVO"], route="sccs_art31",
     notes="Limits 0.05–0.9% by product type; must be stabilised with 1% alpha-tocopherol."),
 # ======================= 24th ATP draft (WTO Nov 2025) + exemption requests =======================
-sub("tea-tree-oil", "Melaleuca alternifolia leaf oil (tea tree oil)", ["Melaleuca Alternifolia (Tea Tree) Leaf Oil"],
+sub("tea-tree-oil", "Melaleuca alternifolia leaf oil (tea tree oil)", ["Melaleuca Alternifolia Leaf Oil", "Melaleuca Alternifolia (Tea Tree) Leaf Oil"],
     ["68647-73-4", "85085-48-9"], ["285-377-1"], "Repr. 1B (H360Fd) proposed in draft 24th ATP",
     "Anti-blemish and anti-dandruff products, shampoos, face washes, spot treatments.", "allowed", None,
     [st("rac_opinion", "2024-02-01", "RAC recommended Repr. 1B.", "cc_tto",
@@ -204,6 +204,25 @@ sub("heliotropine", "Piperonal (heliotropin)", ["Heliotropine"], ["120-57-0"], [
      ATP24_PENDING()],
     synonyms=["Heliotropin", "Piperonal"], route="cmr_art15", demo=True,
     notes="Exemption requested only for adult fine fragrance; banned in all other product types once Omnibus adopted."),
+# ======================= more 24th ATP draft substances (cosmetic INCI listed in CosIng) =======================
+sub("sodium-edtmp", "Sodium / potassium EDTMP", ["Sodium EDTMP", "Potassium EDTMP"], ["22036-77-7", "34274-30-1"], [],
+    "Carc. 1B proposed in draft 24th ATP", "Phosphonate chelating agent in soaps, shampoos and bath products.", "allowed", None,
+    [st("clp_atp_draft_notified", "2025-11-27", "Draft 24th ATP lists Sodium/Potassium EDTMP as Carc. 1B.", "cc_atp24",
+        "Sodium EDTMP (CAS No. 22036-77-7) – Carc. 1B"), ATP24_PENDING()],
+    synonyms=["Ethylenediamine tetra(methylene phosphonic acid) sodium salt"], route="cmr_art15", demo=True),
+sub("potassium-borate", "Potassium borate", ["Potassium Borate"], ["1332-77-0"], [], "Repr. 1B proposed in draft 24th ATP",
+    "Buffer/pH adjuster in cleansers and eye products.", "allowed", None,
+    [st("clp_atp_draft_notified", "2025-11-27", "Draft 24th ATP lists potassium borate as Repr. 1B.", "cc_atp24",
+        "Potassium Borate (CAS No. 1332-77-0) – Repr. 1B"), ATP24_PENDING()], route="cmr_art15"),
+sub("lithium-carbonate", "Lithium salts (carbonate, chloride, hydroxide)", ["Lithium Carbonate"], ["554-13-2", "7447-41-8", "1310-65-2"],
+    ["209-062-5", "231-212-3", "215-183-4"], "Repr. 1A (H360FD), Lact. proposed in draft 24th ATP",
+    "Minor: pH adjuster / mineral ingredient; lithium hydroxide in some depilatories and cosmetics.", "allowed", None,
+    [st("clp_atp_draft_notified", "2025-11-27", "Draft 24th ATP lists lithium carbonate/chloride/hydroxide as Repr. 1A.", "cc_atp24",
+        "Lithium Carbonate (CAS No. 554-13-2) – Repr. 1A, Lact."), ATP24_PENDING()], route="cmr_art15"),
+sub("potassium-bromide", "Sodium / potassium / calcium bromide", ["Potassium Bromide"], ["7758-02-3", "7647-15-6", "7789-41-5"], ["231-830-3"],
+    "Repr. 1B (H360FD), Lact., STOT RE 1 proposed in draft 24th ATP", "Minor: salt in some bath and spa products.", "allowed", None,
+    [st("clp_atp_draft_notified", "2025-11-27", "Draft 24th ATP lists bromide salts as Repr. 1B.", "cc_atp24",
+        "Potassium Bromide (CAS No. 7758-02-3) – Repr. 1B, Lact., STOT SE 3, STOT RE 1"), ATP24_PENDING()], route="cmr_art15"),
 # ======================= RAC opinions not yet in an ATP =======================
 sub("acetophenone", "Acetophenone", ["Acetophenone"], ["98-86-2"], ["202-708-7"], "Repr. 1B (H360FD) — RAC opinion",
     "Fragrance ingredient; constituent of essential oils and absolutes.", "allowed", None,
@@ -235,13 +254,13 @@ sub("cyclamen-aldehyde", "Cyclamen aldehyde", ["Cyclamen Aldehyde"], ["103-95-7"
      st("sccs_mandate", "2026-06-08", "SCCS mandate on exemption request (0.4% fine fragrance, 0.2% body lotion).", "obelis_cyclamen",
         "The SCCS adopted this mandate by written procedure on **8 June 2026**, and its scientific opinion is expected within **nine months**.")],
     route="cmr_art15", demo=True),
-sub("bourgeonal", "3-(4-tert-Butylphenyl)propionaldehyde (bourgeonal)", ["Bourgeonal"], ["18127-01-0"], ["242-016-2"],
+sub("bourgeonal", "3-(4-tert-Butylphenyl)propionaldehyde (bourgeonal)", [], ["18127-01-0"], ["242-016-2"],
     "Repr. 1B (H360Fd) — RAC opinion", "Lily-of-the-valley fragrance note (Lilial-like).", "allowed", None,
     [st("rac_opinion", "2024-11-28", "RAC adopted Repr. 1B (same metabolite as Lilial).", "askcerto_lilial",
         "RAC adopted an opinion on 28 November 2024 on a proposal to classify them as toxic for reproduction (Repr. 1B)."),
      st("no_defence", "2026-11-10", "No cosmetics defence dossier: expected outright ban.", "scs_formulate",
         "No cosmetics defence")],
-    route="cmr_art15", demo=False, notes="No exemption requested => full Annex II ban once classified."),
+    route="cmr_art15", demo=False, synonyms=["Bourgeonal", "p-tert-butyldihydrocinnamaldehyde"], notes="No exemption requested => full Annex II ban once classified. No CosIng INCI entry: appears only inside 'Parfum'."),
 sub("acetyl-hexamethyl-tetralin", "AHTN (Tonalide)", ["Acetyl Hexamethyl Tetralin"], ["1506-02-1", "21145-77-7"], ["216-133-4", "244-240-6"],
     "Repr. 1B (H360Df) — RAC opinion March 2026", "Polycyclic musk in perfumes, detergents-scented body care, lotions.",
     "restricted", "Annex III entry 182",
@@ -263,7 +282,7 @@ sub("aminomethyl-propanol", "2-Amino-2-methylpropanol (AMP)", ["Aminomethyl Prop
         "The RAC opinion dated December 4, 2025, and published on January 7, 2026, formalizes Austria’s original proposal"),
      ], synonyms=["AMP", "AMP-95"], route="cmr_art15", demo=True,
     notes="Very common neutraliser for carbomer/acrylates gels; total ban most likely (complifegroup)."),
-sub("l-carvone", "l-Carvone and spearmint oil", ["Carvone", "Mentha Viridis (Spearmint) Leaf Oil"], ["6485-40-1", "8008-79-5"], ["229-352-5"],
+sub("l-carvone", "l-Carvone and spearmint oil", ["Carvone", "Mentha Viridis Leaf Oil", "Mentha Viridis (Spearmint) Leaf Oil"], ["6485-40-1", "8008-79-5"], ["229-352-5"],
     "Repr. 2 — RAC opinion June 2026", "Mint flavour/fragrance in toothpaste, mouthwash, lip balm, chewing-gum-flavoured products.", "allowed", None,
     [st("rac_opinion", "2026-06-05", "RAC-77 adopted Repr. 2 for l-carvone (and spearmint oil).", "ifra_nov",
         "ECHA has published the opinion of its Committee for Risk Assessment proposing a classification of l-carvone as toxic for reproduction, category 2"),
@@ -302,12 +321,12 @@ sub("alpha-terpineol", "alpha-Terpineol / terpineol", ["Terpineol"], ["98-55-5",
     [st("clh_intention", "2026-10-27", "France registered intention to submit CLH dossier for reproductive toxicity by 31 Dec 2026.", "ifra_nov",
         "On 27 October 2026, France announced on the Registry of Intentions of the European Chemicals Agency (ECHA) that it intends to submit, by 31 December 2026, a harmonized classification and labelling (CLH) dossier")],
     route="cmr_art15"),
-sub("geraniol", "Geraniol and nerol", ["Geraniol", "Nerol"], ["106-24-1", "106-25-2"], ["203-377-1", "203-378-7"],
+sub("geraniol", "Geraniol and nerol", ["Geraniol"], ["106-24-1", "106-25-2"], ["203-377-1", "203-378-7"],
     "CLH intention (Denmark), dossier due Dec 2027", "Rose-scented fragrance allergen in perfumes, lotions, insect repellents.",
     "restricted", "Annex III (labelled allergen)",
     [st("clh_intention", "2026-11-24", "Danish CLH dossiers postponed to 31 Dec 2027.", "ifra_nov",
         "The Danish authorities have postponed the submission of the CLH dossiers for geraniol, nerol and the mixture of both by one year.")],
-    route="cmr_art15", demo=True, notes="Early-stage; hazard class of the planned dossier not stated in source."),
+    route="cmr_art15", demo=True, synonyms=["Nerol (CAS 106-25-2)"], notes="Early-stage; hazard class of the planned dossier not stated in source."),
 sub("methylparaben", "Methyl 4-hydroxybenzoate", ["Methylparaben", "Sodium Methylparaben"], ["99-76-3"], ["202-785-7"],
     "Repr. + ED HH/ENV — ANSES evaluation; CLH planned 2027", "Most common paraben preservative.", "restricted", "Annex V entry 12",
     [st("clh_intention", "2026-04-01", "ANSES substance evaluation concluded reprotoxicity and ED concerns; CLH proposal planned for 2027.", "greenchem_mp",
@@ -411,7 +430,19 @@ sub("retinol", "Vitamin A (retinol and esters)", ["Retinol", "Retinyl Palmitate"
     route="sccs_art31", demo=True, notes="Already restricted; the remaining date is the end of sell-through."),
 ]
 
+def tag_status(subs, as_of="2026-12-03"):
+    for x in subs:
+        for s in x["pipeline"]:
+            if s["date"] <= as_of:
+                s["status"] = "occurred"
+            elif "estimate" in s["detail"].lower():
+                s["status"] = "estimated"
+            else:
+                s["status"] = "scheduled"
+        x["pipeline"].sort(key=lambda s: s["date"])
+
 def main():
+    tag_status(SUBS)
     out = {
         "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
         "as_of": "2026-12-03",
@@ -435,6 +466,7 @@ def main():
             "reach_rac_opinion": "RAC opinion on REACH restriction",
             "reach_seac_opinion": "SEAC opinion on REACH restriction",
             "reach_restriction_adopted": "REACH Annex XVII amendment adopted",
+            "_step_status": "each step has status: occurred (date <= as_of) | scheduled (legally fixed future date) | estimated (projection, see detail)",
             "ban_applies": "Ban/restriction applies (placing on market or making available; see detail). Dates marked ESTIMATE in detail are projections.",
         },
         "substances": SUBS,

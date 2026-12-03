@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:14:20+00:00",
+ "generated_at": "2026-12-03T12:18:49+00:00",
  "as_of": "2026-12-03",
  "stage_vocabulary": {
   "clh_intention": "Member State registered intention to propose harmonised classification (ECHA Registry of intentions)",
@@ -21,6 +21,7 @@
   "reach_rac_opinion": "RAC opinion on REACH restriction",
   "reach_seac_opinion": "SEAC opinion on REACH restriction",
   "reach_restriction_adopted": "REACH Annex XVII amendment adopted",
+  "_step_status": "each step has status: occurred (date <= as_of) | scheduled (legally fixed future date) | estimated (projection, see detail)",
   "ban_applies": "Ban/restriction applies (placing on market or making available; see detail). Dates marked ESTIMATE in detail are projections."
  },
  "substances": [
@@ -54,6 +55,7 @@
      "detail": "Classified CMR by Delegated Regulation (EU) 2025/1222 (23rd ATP), published 20 June 2025.",
      "source_url": "https://deemedconsulting.com/insights/2026-10-05-eu-draft-cosmetics-cmr-regulation-g-tbt-n-eu-1219",
      "quote": "Delegated Regulation (EU) 2025/1222, published in the Official Journal on 20 June 2025. The notification says that delegated regulation applies from 1 February 2027.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -62,6 +64,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -70,6 +73,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -78,6 +82,7 @@
      "detail": "Annex II ban with no sell-through, same date as the 23rd ATP.",
      "source_url": "https://news.ceway.eu/october-montly-roundup",
      "quote": "For cosmetics, the most relevant is tetrahydrofurfuryl methacrylate, a monomer used in UV gel nail systems",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -86,7 +91,21 @@
      "detail": "23rd ATP classification becomes mandatory.",
      "source_url": "https://deemedconsulting.com/insights/2026-10-05-eu-draft-cosmetics-cmr-regulation-g-tbt-n-eu-1219",
      "quote": "The notification says that delegated regulation applies from 1 February 2027.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Tetrahydrofurfuryl Methacrylate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "2455-24-5"
+     ],
+     "functions": [
+      "FILM FORMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/87154"
     }
    ]
   },
@@ -115,6 +134,7 @@
      "detail": "Classified CMR by Delegated Regulation (EU) 2025/1222 (23rd ATP), published 20 June 2025.",
      "source_url": "https://deemedconsulting.com/insights/2026-10-05-eu-draft-cosmetics-cmr-regulation-g-tbt-n-eu-1219",
      "quote": "Delegated Regulation (EU) 2025/1222, published in the Official Journal on 20 June 2025. The notification says that delegated regulation applies from 1 February 2027.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -123,6 +143,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -131,6 +152,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -139,9 +161,11 @@
      "detail": "CMR-linked Annex II bans apply from the date the 23rd ATP classifications apply (no sell-through).",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "should apply from the same date as those classifications, which is 1 February 2027.",
+     "status": "scheduled",
      "quote_verified": true
     }
-   ]
+   ],
+   "inci_check": []
   },
   {
    "id": "nitrous-oxide",
@@ -170,6 +194,7 @@
      "detail": "Classified CMR by Delegated Regulation (EU) 2025/1222 (23rd ATP), published 20 June 2025.",
      "source_url": "https://deemedconsulting.com/insights/2026-10-05-eu-draft-cosmetics-cmr-regulation-g-tbt-n-eu-1219",
      "quote": "Delegated Regulation (EU) 2025/1222, published in the Official Journal on 20 June 2025. The notification says that delegated regulation applies from 1 February 2027.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -178,6 +203,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -186,6 +212,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -194,7 +221,22 @@
      "detail": "CMR-linked Annex II bans apply from the date the 23rd ATP classifications apply (no sell-through).",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "should apply from the same date as those classifications, which is 1 February 2027.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Nitrous Oxide",
+     "in_cosing": true,
+     "cosing_cas": [
+      "10024-97-2"
+     ],
+     "functions": [
+      "PROPELLANT",
+      "FRAGRANCE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35509"
     }
    ]
   },
@@ -223,6 +265,7 @@
      "detail": "Classified CMR by Delegated Regulation (EU) 2025/1222 (23rd ATP), published 20 June 2025.",
      "source_url": "https://deemedconsulting.com/insights/2026-10-05-eu-draft-cosmetics-cmr-regulation-g-tbt-n-eu-1219",
      "quote": "Delegated Regulation (EU) 2025/1222, published in the Official Journal on 20 June 2025. The notification says that delegated regulation applies from 1 February 2027.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -231,6 +274,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -239,6 +283,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -247,9 +292,11 @@
      "detail": "CMR-linked Annex II bans apply from the date the 23rd ATP classifications apply (no sell-through).",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "should apply from the same date as those classifications, which is 1 February 2027.",
+     "status": "scheduled",
      "quote_verified": true
     }
-   ]
+   ],
+   "inci_check": []
   },
   {
    "id": "benzophenone-1",
@@ -281,6 +328,7 @@
      "detail": "SCCS final opinion SCCS/1672/24: not safe as a light stabiliser.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "that Benzophenone-1 is not safe when used as a light stabiliser in cosmetic products.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -289,6 +337,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -297,6 +346,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -305,7 +355,22 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Benzophenone-1",
+     "in_cosing": true,
+     "cosing_cas": [
+      "131-56-6"
+     ],
+     "functions": [
+      "LIGHT STABILIZER",
+      "UV ABSORBER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32137"
     }
    ]
   },
@@ -338,6 +403,7 @@
      "detail": "SCCS/1679/25 (corrigendum 26 Mar 2026): cannot conclude on safety; genotoxicity not excluded.",
      "source_url": "https://health.ec.europa.eu/document/download/abb0eaac-a20b-43b1-8226-fb73d7167c6c_en?filename=sccs_o_301.pdf",
      "quote": "the SCCS cannot conclude on the safety of Benzophenone-2 because genotoxicity potential cannot be excluded.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -346,6 +412,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -354,6 +421,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -362,7 +430,23 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Benzophenone-2",
+     "in_cosing": true,
+     "cosing_cas": [
+      "131-55-5"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "LIGHT STABILIZER",
+      "UV ABSORBER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74472"
     }
    ]
   },
@@ -396,6 +480,7 @@
      "detail": "SCCS/1684/25: not safe in non-oxidative hair dyes (mutagenicity).",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "that it does not consider the use of Basic Brown 16 to be safe when used as an ingredient in non- oxidative hair dye formulations",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -404,6 +489,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -412,6 +498,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -420,7 +507,21 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Basic Brown 16",
+     "in_cosing": true,
+     "cosing_cas": [
+      "26381-41-9"
+     ],
+     "functions": [
+      "HAIR DYEING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32070"
     }
    ]
   },
@@ -454,6 +555,7 @@
      "detail": "SCCS/1683/25: not safe in non-oxidative hair dyes (genotoxicity).",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "that it does not consider the use of Basic Blue 99 safe when used as an ingredient in non-oxidative hair dye formulations because the collective evidence indicates a potential for genotoxicity.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -462,6 +564,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -470,6 +573,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -478,7 +582,22 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Basic Blue 99",
+     "in_cosing": true,
+     "cosing_cas": [
+      "68123-13-7"
+     ],
+     "functions": [
+      "HAIR CONDITIONING",
+      "HAIR DYEING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32069"
     }
    ]
   },
@@ -513,6 +632,7 @@
      "detail": "SCCS/1680/25: no safe conditions of use could be established.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "the SCCS was not able to establish, on the basis\nof the scientific information assessed, conditions of use under which those substances\ncould be considered safe in cosmetic products.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -521,6 +641,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -529,6 +650,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -537,7 +659,38 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Isopropyl Cloprostenate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "157283-66-4"
+     ],
+     "functions": [
+      "HAIR CONDITIONING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/85696"
+    },
+    {
+     "inci": "Ethyl Tafluprostamide",
+     "in_cosing": true,
+     "cosing_cas": [],
+     "functions": [
+      "HAIR CONDITIONING",
+      "NAIL CONDITIONING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/92948"
+    },
+    {
+     "inci": "Methylamido Dihydro Noralfaprostal",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
     }
    ]
   },
@@ -563,7 +716,7 @@
    "annex_entry": null,
    "route": "sccs_art31",
    "demo_priority": true,
-   "notes": "Outcome is a restriction (new Annex III entry), not a ban.",
+   "notes": "Outcome is a restriction (new Annex III entry), not a ban. CAUTION: on labels 'BHA' is the INCI for butylated hydroxyanisole, but marketing copy uses BHA for beta-hydroxy acid (Salicylic Acid).",
    "pipeline": [
     {
      "stage": "sccs_final",
@@ -571,6 +724,7 @@
      "detail": "SCCS/1682/25: safe up to 0.07% in leave-on and rinse-off products.",
      "source_url": "https://cirs-group.com/en/cosmetics/sccs-issued-final-opinion-on-butylated-hydroxyanisole-bha",
      "quote": "Based on the risk assessment, the SCCS considers the use of BHA in leave-on and rinse-off cosmetic products up to a concentration of 0.07% as safe.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -579,6 +733,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -587,6 +742,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -595,7 +751,22 @@
      "detail": "Estimate: restriction to 0.07%, banned in oral care and inhalable products, 12 months after entry into force.",
      "source_url": "https://technical-barriers-trade.ec.europa.eu/en/notification/comment/eu%201219%20-%20eu%20reply%20to%20comments%20from%20china%2017-11-2026-en-b5d532baf9804f1014f4f97991f9d8f9.pdf",
      "quote": "BHA is restricted to a maximum concentration of 0.07% in leave-on and rinse-off products and may not be used in oral care products or products that may lead to exposure of the end-user’s lungs by inhalation.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "BHA",
+     "in_cosing": true,
+     "cosing_cas": [
+      "25013-16-5"
+     ],
+     "functions": [
+      "ANTIOXIDANT",
+      "FRAGRANCE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32184"
     }
    ]
   },
@@ -628,6 +799,7 @@
      "detail": "SCCS/1674/25: safe for children only at 0.14% rinse-off / 0.002% leave-on / 0.092% oral.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "concluding that Butylparaben can be considered safe for children of all age groups and product types included in the assessment",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -636,6 +808,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -644,6 +817,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -652,7 +826,44 @@
      "detail": "Estimate: new entry 12b with child-product limits and spray ban, 12 months after entry into force.",
      "source_url": "https://ceway.eu/news/eu-bans-16-new-cosmetic-ingredients-under-omnibus-act-ix-and-omnibus-act-3",
      "quote": "banned in any sprayable product that could expose the lungs",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Butylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "94-26-8"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/31734"
+    },
+    {
+     "inci": "Sodium Butylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "36457-20-2"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37746"
+    },
+    {
+     "inci": "Potassium Butylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "38566-94-8"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36938"
     }
    ]
   },
@@ -685,6 +896,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -693,7 +905,44 @@
      "detail": "RAC-78 supports classification as an endocrine disruptor for the environment (Cat. 1).",
      "source_url": "https://chemtrust.org/tfa_resorcinol_edc_pmt",
      "quote": "At its last meeting in September 2026, RAC adopted their scientific opinion supporting the proposal.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Propylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "94-13-3"
+     ],
+     "functions": [
+      "PRESERVATIVE",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37312"
+    },
+    {
+     "inci": "Sodium Propylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "35285-69-9"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38044"
+    },
+    {
+     "inci": "Potassium Propylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "84930-16-5"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37019"
     }
    ]
   },
@@ -729,6 +978,7 @@
      "detail": "SCCS/1686/25: mercury preservatives not safe at currently permitted levels.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "the preservatives that contain mercury and its compounds are not\nconsidered safe at the concentration levels currently permitted in cosmetic products.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -737,6 +987,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -745,6 +996,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -753,7 +1005,43 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Thimerosal",
+     "in_cosing": true,
+     "cosing_cas": [
+      "54-64-8"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38582"
+    },
+    {
+     "inci": "Phenyl Mercuric Acetate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "62-38-4"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36527"
+    },
+    {
+     "inci": "Phenyl Mercuric Benzoate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "94-43-9"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36528"
     }
    ]
   },
@@ -761,7 +1049,9 @@
    "id": "cannabidiol",
    "name": "Cannabidiol (CBD)",
    "inci_names": [
-    "Cannabidiol"
+    "Cannabidiol",
+    "Cannabidiol - Synthetically Produced",
+    "Cannabidiol - Derived from Extract or Tincture or Resin of Cannabis"
    ],
    "synonyms": [
     "CBD"
@@ -786,6 +1076,7 @@
      "detail": "SCCS/1685/25: safe up to 0.19%; THC impurity up to 2.5 ppm.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "that Cannabidiol is safe when used at concentrations of up to 0.19 % in dermal cosmetic products and oral cosmetic products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -794,6 +1085,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -802,6 +1094,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -810,7 +1103,45 @@
      "detail": "Estimate: Annex III restriction 0.19% applies 12 months after entry into force.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "Cannabidiol (CBD) is to be allowed up to 0.19% in leave-on, rinse-off and oral care products, with THC as an impurity capped at 0.00025% (2.5 ppm).",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Cannabidiol",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
+    },
+    {
+     "inci": "Cannabidiol - Synthetically Produced",
+     "in_cosing": true,
+     "cosing_cas": [
+      "13956-29-1"
+     ],
+     "functions": [
+      "ANTIOXIDANT",
+      "ANTI-SEBUM",
+      "SKIN CONDITIONING",
+      "SKIN PROTECTING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/93486"
+    },
+    {
+     "inci": "Cannabidiol - Derived from Extract or Tincture or Resin of Cannabis",
+     "in_cosing": true,
+     "cosing_cas": [
+      "13956-29-1"
+     ],
+     "functions": [
+      "ANTIOXIDANT",
+      "ANTI-SEBUM",
+      "SKIN CONDITIONING",
+      "SKIN PROTECTING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/96287"
     }
    ]
   },
@@ -818,7 +1149,7 @@
    "id": "hydroxyapatite-nano",
    "name": "Hydroxyapatite (nano)",
    "inci_names": [
-    "Hydroxyapatite (nano)"
+    "Hydroxyapatite"
    ],
    "synonyms": [],
    "cas": [
@@ -840,6 +1171,7 @@
      "detail": "SCCS/1677/25: safe up to 29.5% toothpaste / 10% mouthwash for specified rod-shaped particles.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "that Hydroxyapatite (nano) is safe when used at concentrations of up to 29.5 % in toothpaste, and up to 10 % in mouthwash.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -848,6 +1180,7 @@
      "detail": "Draft 'Omnibus Act IX on CMRs / Omnibus Act 3 on ingredients' notified to the WTO as G/TBT/N/EU/1219.",
      "source_url": "https://coslaw.eu/omnibus-act-ix-new-ingredients-banned-in-the-eu-from-1-february-2027",
      "quote": "On 8 July 2026, the European Commission notified the WTO of an amendment to its Cosmetics Regulation, referred to as **Omnibus Act IX on CMRs, and Omnibus Act 3 on Ingredients**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -856,6 +1189,7 @@
      "detail": "Draft regulation, already endorsed by the Standing Committee on Cosmetic Products, transmitted to the Council for scrutiny (Council doc 13462/26); adoption expected around end-2026/early 2027.",
      "source_url": "https://data.consilium.europa.eu/doc/document/ST-13462-2026-INIT/en/pdf",
      "quote": "The measures provided for in this Regulation are in accordance with the opinions of the Standing Committee on Cosmetic Products",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -864,7 +1198,24 @@
      "detail": "Estimate: non-CMR changes apply 12 months after entry into force for placing on the market (24 months for making available); date assumes entry into force ~Feb 2027.",
      "source_url": "https://vyva.world/en/insights/omnibus-ix-cosmetics-new-bans-2027",
      "quote": "For the other changes, the annex of the WTO draft provides that non-compliant products may no longer be placed on the market 12 months after entry into force and no longer be made available 24 months after entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Hydroxyapatite",
+     "in_cosing": true,
+     "cosing_cas": [
+      "1306-06-5"
+     ],
+     "functions": [
+      "ABRASIVE",
+      "BULKING",
+      "ORAL CARE",
+      "SKIN CONDITIONING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34479"
     }
    ]
   },
@@ -895,6 +1246,7 @@
      "detail": "SCCS: safe up to the maximum concentrations submitted by industry.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "The SCCS concluded in its opinion of 26 October 2023 (2 ) that Benzyl Salicylate is safe for use in cosmetic products up to the maximum concentrations provided in the submissions by industry.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -903,6 +1255,7 @@
      "detail": "Commission Regulation (EU) 2026/909 (Omnibus 2 on ingredients) adopted; in force 18 May 2026.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "COMMISSION REGULATION (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -911,6 +1264,7 @@
      "detail": "Non-compliant products may no longer be placed on the EU market (making available banned from 1 July 2028).",
      "source_url": "https://vyva.world/en/insights/regulation-2026-909-citral-benzyl-salicylate-2027",
      "quote": "From 1 January 2027, cosmetic products may no longer be placed on the market if they exceed the new maximum concentrations for Citral, Benzyl Salicylate, aluminium-containing ingredients, water-soluble zinc salts and acetylated vetiver oil, or the 10 ppm limit for di-n-hexyl phthalate in DHHB.",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -919,7 +1273,22 @@
      "detail": "End of sell-through: non-compliant products may no longer be made available.",
      "source_url": "https://complir.io/resources/guides/cosmetics-compliance-guide",
      "quote": "From **1 July 2028**, they may not be made available at all.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Benzyl Salicylate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "118-58-1"
+     ],
+     "functions": [
+      "PERFUMING",
+      "LIGHT STABILIZER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32159"
     }
    ]
   },
@@ -952,6 +1321,7 @@
      "detail": "Commission Regulation (EU) 2026/909 (Omnibus 2 on ingredients) adopted; in force 18 May 2026.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "COMMISSION REGULATION (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -960,6 +1330,7 @@
      "detail": "Non-compliant products may no longer be placed on the EU market (making available banned from 1 July 2028).",
      "source_url": "https://vyva.world/en/insights/regulation-2026-909-citral-benzyl-salicylate-2027",
      "quote": "From 1 January 2027, cosmetic products may no longer be placed on the market if they exceed the new maximum concentrations for Citral, Benzyl Salicylate, aluminium-containing ingredients, water-soluble zinc salts and acetylated vetiver oil, or the 10 ppm limit for di-n-hexyl phthalate in DHHB.",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -968,7 +1339,23 @@
      "detail": "End of sell-through for geranial/neral (1 July 2028 for citral).",
      "source_url": "https://complifegroup.com/2026/06/16/omnibus-2-on-cosmetic-ingredients-triphenyl-phosphate-banned-and-new-restrictions-introduced",
      "quote": "while the placing on the market ban remains **January 1, 2027**, the deadline for making products available on the market is extended to **August 1, 2028.**",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Citral",
+     "in_cosing": true,
+     "cosing_cas": [
+      "5392-40-5"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING",
+      "FLAVOURING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32857"
     }
    ]
   },
@@ -1002,6 +1389,7 @@
      "detail": "Commission Regulation (EU) 2026/909 (Omnibus 2 on ingredients) adopted; in force 18 May 2026.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "COMMISSION REGULATION (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1010,6 +1398,7 @@
      "detail": "Annex II ban: no placing on the market from 1 Jan 2027; no making available from 1 Jul 2028.",
      "source_url": "https://complifegroup.com/2026/06/16/omnibus-2-on-cosmetic-ingredients-triphenyl-phosphate-banned-and-new-restrictions-introduced",
      "quote": "The measure **bans the use of Triphenyl Phosphate in cosmetic products**, with a prohibition on placing non-compliant products on the market from **January 1, 2027**",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -1018,7 +1407,21 @@
      "detail": "End of sell-through: non-compliant products may no longer be made available.",
      "source_url": "https://complir.io/resources/guides/cosmetics-compliance-guide",
      "quote": "From **1 July 2028**, they may not be made available at all.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Triphenyl Phosphate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "115-86-6"
+     ],
+     "functions": [
+      "PLASTICISER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59879"
     }
    ]
   },
@@ -1028,7 +1431,7 @@
    "inci_names": [
     "Aluminum Chlorohydrate",
     "Aluminum Zirconium Tetrachlorohydrex GLY",
-    "Alum"
+    "Potassium Alum"
    ],
    "synonyms": [],
    "cas": [],
@@ -1047,6 +1450,7 @@
      "detail": "Commission Regulation (EU) 2026/909 (Omnibus 2 on ingredients) adopted; in force 18 May 2026.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "COMMISSION REGULATION (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1055,6 +1459,7 @@
      "detail": "Non-compliant products may no longer be placed on the EU market (making available banned from 1 July 2028).",
      "source_url": "https://vyva.world/en/insights/regulation-2026-909-citral-benzyl-salicylate-2027",
      "quote": "From 1 January 2027, cosmetic products may no longer be placed on the market if they exceed the new maximum concentrations for Citral, Benzyl Salicylate, aluminium-containing ingredients, water-soluble zinc salts and acetylated vetiver oil, or the 10 ppm limit for di-n-hexyl phthalate in DHHB.",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -1063,7 +1468,47 @@
      "detail": "End of sell-through: non-compliant products may no longer be made available.",
      "source_url": "https://complir.io/resources/guides/cosmetics-compliance-guide",
      "quote": "From **1 July 2028**, they may not be made available at all.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Aluminum Chlorohydrate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "12042-91-0"
+     ],
+     "functions": [
+      "ANTIPERSPIRANT",
+      "ASTRINGENT",
+      "DEODORANT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/31452"
+    },
+    {
+     "inci": "Aluminum Zirconium Tetrachlorohydrex GLY",
+     "in_cosing": true,
+     "cosing_cas": [
+      "134910-86-4"
+     ],
+     "functions": [
+      "ANTIPERSPIRANT",
+      "ASTRINGENT",
+      "DEODORANT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/31820"
+    },
+    {
+     "inci": "Potassium Alum",
+     "in_cosing": true,
+     "cosing_cas": [
+      "10043-67-1 / 7784-24-9"
+     ],
+     "functions": [
+      "ASTRINGENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79432"
     }
    ]
   },
@@ -1096,6 +1541,7 @@
      "detail": "Commission Regulation (EU) 2026/909 (Omnibus 2 on ingredients) adopted; in force 18 May 2026.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "COMMISSION REGULATION (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1104,6 +1550,7 @@
      "detail": "DHHB must contain ≤10 ppm di-n-hexyl phthalate (DnHexP).",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "From 1 January 2027 cosmetic products containing ‘Benzoic acid, 2-[4-(diethylamino)-2-hydroxybenzoyl]-, hexyl ester’ and not complying with the conditions shall not be placed on the Union market.",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -1112,7 +1559,23 @@
      "detail": "End of sell-through: non-compliant products may no longer be made available.",
      "source_url": "https://complir.io/resources/guides/cosmetics-compliance-guide",
      "quote": "From **1 July 2028**, they may not be made available at all.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "302776-68-7"
+     ],
+     "functions": [
+      "LIGHT STABILIZER",
+      "UV ABSORBER",
+      "UV FILTER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38990"
     }
    ]
   },
@@ -1145,6 +1608,7 @@
      "detail": "Commission Regulation (EU) 2026/909 (Omnibus 2 on ingredients) adopted; in force 18 May 2026.",
      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/909/oj/eng/pdf",
      "quote": "COMMISSION REGULATION (EU) 2026/909 of 27 April 2026 amending Regulation (EC) No 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1153,6 +1617,7 @@
      "detail": "Non-compliant products may no longer be placed on the EU market (making available banned from 1 July 2028).",
      "source_url": "https://vyva.world/en/insights/regulation-2026-909-citral-benzyl-salicylate-2027",
      "quote": "From 1 January 2027, cosmetic products may no longer be placed on the market if they exceed the new maximum concentrations for Citral, Benzyl Salicylate, aluminium-containing ingredients, water-soluble zinc salts and acetylated vetiver oil, or the 10 ppm limit for di-n-hexyl phthalate in DHHB.",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -1161,7 +1626,21 @@
      "detail": "End of sell-through: non-compliant products may no longer be made available.",
      "source_url": "https://complir.io/resources/guides/cosmetics-compliance-guide",
      "quote": "From **1 July 2028**, they may not be made available at all.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Vetiveryl Acetate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "117-98-6 / 62563-80-8"
+     ],
+     "functions": [
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/41524"
     }
    ]
   },
@@ -1169,6 +1648,7 @@
    "id": "tea-tree-oil",
    "name": "Melaleuca alternifolia leaf oil (tea tree oil)",
    "inci_names": [
+    "Melaleuca Alternifolia Leaf Oil",
     "Melaleuca Alternifolia (Tea Tree) Leaf Oil"
    ],
    "synonyms": [
@@ -1196,6 +1676,7 @@
      "detail": "RAC recommended Repr. 1B.",
      "source_url": "https://criticalcatalyst.com/sccs-publishes-final-scientific-opinion-on-tea-tree-oil",
      "quote": "This assessment addresses the European Chemicals Agency (ECHA) Risk Assessment Committee (RAC) opinion classifying Tea Tree Oil as a **category 1B reproductive toxicant**.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1204,6 +1685,7 @@
      "detail": "SCCS (exemption request under Art. 15(2)): safe only in 4 defended uses — 2% shampoo, 1% shower gel, 1% face wash, 0.1% face cream.",
      "source_url": "https://health.ec.europa.eu/publications/sccs-scientific-opinion-tea-tree-oil-casec-no-68647-73-4-285-377-1_en",
      "quote": "The SCCS considers the use of Tea Tree Oil (TTO) as an anti-seborrheic and anti-microbial agent safe in four defended product types",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1212,6 +1694,7 @@
      "detail": "Draft 24th ATP to CLP (G/TBT/N/EU/1172) notified to the WTO with a new CMR classification.",
      "source_url": "https://coslaw.eu/eu-introduces-new-cmr-classifications-under-the-24th-atp-to-the-clp-regulation",
      "quote": "On 27 November 2025, the European Commission notified the World Trade Organization (WTO) of a draft amendment to Annex VI of",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1220,7 +1703,32 @@
      "detail": "ESTIMATE (not yet published as of Dec 2026): 24th ATP adoption expected ~Q1 2027; applies 18 months after entry into force (~2028), Omnibus ban within 15 months of classification.",
      "source_url": "https://candle-shack.co.uk/blogs/all-blogs/eu-chemical-strategy-for-sustainability-october-2026-update",
      "quote": "None of the affected ingredients have been officially published yet.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Melaleuca Alternifolia Leaf Oil",
+     "in_cosing": true,
+     "cosing_cas": [
+      "8022-72-8/ 68647-73-4"
+     ],
+     "functions": [
+      "ANTIOXIDANT",
+      "FRAGRANCE",
+      "SKIN PROTECTING",
+      "PERFUMING",
+      "SKIN CONDITIONING - MISCELLANEOUS"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/102660"
+    },
+    {
+     "inci": "Melaleuca Alternifolia (Tea Tree) Leaf Oil",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
     }
    ]
   },
@@ -1254,6 +1762,7 @@
      "detail": "RAC-69 adopted Repr. 1B and Skin Sens. 1B.",
      "source_url": "https://news.ceway.eu/october-montly-roundup",
      "quote": "Two fragrance ingredients facing classification as **Reproductive Toxicity Category 1B** now have SCCS final opinions that define safe conditions of use.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1262,6 +1771,7 @@
      "detail": "Draft 24th ATP to CLP (G/TBT/N/EU/1172) notified to the WTO with a new CMR classification.",
      "source_url": "https://coslaw.eu/eu-introduces-new-cmr-classifications-under-the-24th-atp-to-the-clp-regulation",
      "quote": "On 27 November 2025, the European Commission notified the World Trade Organization (WTO) of a draft amendment to Annex VI of",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1270,6 +1780,7 @@
      "detail": "SCCS/1688/26: safe only up to 1.8% in fine fragrances for adults; other uses not defended.",
      "source_url": "https://health.ec.europa.eu/publications/sccs-opinion-safety-heliotropin-used-cosmetic-products-cas-no-120-57-0-ec-no-204-409-7_en",
      "quote": "the SCCS considers Heliotropin safe when used up to the maximum concentration of 1.8% only in fine fragrances for adults.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1278,7 +1789,256 @@
      "detail": "ESTIMATE (not yet published as of Dec 2026): 24th ATP adoption expected ~Q1 2027; applies 18 months after entry into force (~2028), Omnibus ban within 15 months of classification.",
      "source_url": "https://candle-shack.co.uk/blogs/all-blogs/eu-chemical-strategy-for-sustainability-october-2026-update",
      "quote": "None of the affected ingredients have been officially published yet.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Heliotropine",
+     "in_cosing": true,
+     "cosing_cas": [
+      "120-57-0"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34245"
+    }
+   ]
+  },
+  {
+   "id": "sodium-edtmp",
+   "name": "Sodium / potassium EDTMP",
+   "inci_names": [
+    "Sodium EDTMP",
+    "Potassium EDTMP"
+   ],
+   "synonyms": [
+    "Ethylenediamine tetra(methylene phosphonic acid) sodium salt"
+   ],
+   "cas": [
+    "22036-77-7",
+    "34274-30-1"
+   ],
+   "ec": [],
+   "hazard_class": "Carc. 1B proposed in draft 24th ATP",
+   "cosmetic_uses": "Phosphonate chelating agent in soaps, shampoos and bath products.",
+   "current_eu_status": "allowed",
+   "annex_entry": null,
+   "route": "cmr_art15",
+   "demo_priority": true,
+   "notes": null,
+   "pipeline": [
+    {
+     "stage": "clp_atp_draft_notified",
+     "date": "2025-11-27",
+     "detail": "Draft 24th ATP lists Sodium/Potassium EDTMP as Carc. 1B.",
+     "source_url": "https://criticalcatalyst.com/european-union-notifies-wto-of-the-draft-24th-atp-to-clp-regulation-impact-of-new-cmr-substances-on-cosmetics",
+     "quote": "Sodium EDTMP (CAS No. 22036-77-7) – Carc. 1B",
+     "status": "occurred",
+     "quote_verified": true
+    },
+    {
+     "stage": "clp_atp_adopted",
+     "date": "2027-03-01",
+     "detail": "ESTIMATE (not yet published as of Dec 2026): 24th ATP adoption expected ~Q1 2027; applies 18 months after entry into force (~2028), Omnibus ban within 15 months of classification.",
+     "source_url": "https://candle-shack.co.uk/blogs/all-blogs/eu-chemical-strategy-for-sustainability-october-2026-update",
+     "quote": "None of the affected ingredients have been officially published yet.",
+     "status": "estimated",
+     "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Sodium EDTMP",
+     "in_cosing": true,
+     "cosing_cas": [
+      "22036-77-7"
+     ],
+     "functions": [
+      "CHELATING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37864"
+    },
+    {
+     "inci": "Potassium EDTMP",
+     "in_cosing": true,
+     "cosing_cas": [
+      "34274-30-1"
+     ],
+     "functions": [
+      "CHELATING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36972"
+    }
+   ]
+  },
+  {
+   "id": "potassium-borate",
+   "name": "Potassium borate",
+   "inci_names": [
+    "Potassium Borate"
+   ],
+   "synonyms": [],
+   "cas": [
+    "1332-77-0"
+   ],
+   "ec": [],
+   "hazard_class": "Repr. 1B proposed in draft 24th ATP",
+   "cosmetic_uses": "Buffer/pH adjuster in cleansers and eye products.",
+   "current_eu_status": "allowed",
+   "annex_entry": null,
+   "route": "cmr_art15",
+   "demo_priority": false,
+   "notes": null,
+   "pipeline": [
+    {
+     "stage": "clp_atp_draft_notified",
+     "date": "2025-11-27",
+     "detail": "Draft 24th ATP lists potassium borate as Repr. 1B.",
+     "source_url": "https://criticalcatalyst.com/european-union-notifies-wto-of-the-draft-24th-atp-to-clp-regulation-impact-of-new-cmr-substances-on-cosmetics",
+     "quote": "Potassium Borate (CAS No. 1332-77-0) – Repr. 1B",
+     "status": "occurred",
+     "quote_verified": true
+    },
+    {
+     "stage": "clp_atp_adopted",
+     "date": "2027-03-01",
+     "detail": "ESTIMATE (not yet published as of Dec 2026): 24th ATP adoption expected ~Q1 2027; applies 18 months after entry into force (~2028), Omnibus ban within 15 months of classification.",
+     "source_url": "https://candle-shack.co.uk/blogs/all-blogs/eu-chemical-strategy-for-sustainability-october-2026-update",
+     "quote": "None of the affected ingredients have been officially published yet.",
+     "status": "estimated",
+     "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Potassium Borate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "1332-77-0"
+     ],
+     "functions": [
+      "BUFFERING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36937"
+    }
+   ]
+  },
+  {
+   "id": "lithium-carbonate",
+   "name": "Lithium salts (carbonate, chloride, hydroxide)",
+   "inci_names": [
+    "Lithium Carbonate"
+   ],
+   "synonyms": [],
+   "cas": [
+    "554-13-2",
+    "7447-41-8",
+    "1310-65-2"
+   ],
+   "ec": [
+    "209-062-5",
+    "231-212-3",
+    "215-183-4"
+   ],
+   "hazard_class": "Repr. 1A (H360FD), Lact. proposed in draft 24th ATP",
+   "cosmetic_uses": "Minor: pH adjuster / mineral ingredient; lithium hydroxide in some depilatories and cosmetics.",
+   "current_eu_status": "allowed",
+   "annex_entry": null,
+   "route": "cmr_art15",
+   "demo_priority": false,
+   "notes": null,
+   "pipeline": [
+    {
+     "stage": "clp_atp_draft_notified",
+     "date": "2025-11-27",
+     "detail": "Draft 24th ATP lists lithium carbonate/chloride/hydroxide as Repr. 1A.",
+     "source_url": "https://criticalcatalyst.com/european-union-notifies-wto-of-the-draft-24th-atp-to-clp-regulation-impact-of-new-cmr-substances-on-cosmetics",
+     "quote": "Lithium Carbonate (CAS No. 554-13-2) – Repr. 1A, Lact.",
+     "status": "occurred",
+     "quote_verified": true
+    },
+    {
+     "stage": "clp_atp_adopted",
+     "date": "2027-03-01",
+     "detail": "ESTIMATE (not yet published as of Dec 2026): 24th ATP adoption expected ~Q1 2027; applies 18 months after entry into force (~2028), Omnibus ban within 15 months of classification.",
+     "source_url": "https://candle-shack.co.uk/blogs/all-blogs/eu-chemical-strategy-for-sustainability-october-2026-update",
+     "quote": "None of the affected ingredients have been officially published yet.",
+     "status": "estimated",
+     "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Lithium Carbonate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "554-13-2"
+     ],
+     "functions": [
+      "BUFFERING",
+      "HAIR WAVING OR STRAIGHTENING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/85904"
+    }
+   ]
+  },
+  {
+   "id": "potassium-bromide",
+   "name": "Sodium / potassium / calcium bromide",
+   "inci_names": [
+    "Potassium Bromide"
+   ],
+   "synonyms": [],
+   "cas": [
+    "7758-02-3",
+    "7647-15-6",
+    "7789-41-5"
+   ],
+   "ec": [
+    "231-830-3"
+   ],
+   "hazard_class": "Repr. 1B (H360FD), Lact., STOT RE 1 proposed in draft 24th ATP",
+   "cosmetic_uses": "Minor: salt in some bath and spa products.",
+   "current_eu_status": "allowed",
+   "annex_entry": null,
+   "route": "cmr_art15",
+   "demo_priority": false,
+   "notes": null,
+   "pipeline": [
+    {
+     "stage": "clp_atp_draft_notified",
+     "date": "2025-11-27",
+     "detail": "Draft 24th ATP lists bromide salts as Repr. 1B.",
+     "source_url": "https://criticalcatalyst.com/european-union-notifies-wto-of-the-draft-24th-atp-to-clp-regulation-impact-of-new-cmr-substances-on-cosmetics",
+     "quote": "Potassium Bromide (CAS No. 7758-02-3) – Repr. 1B, Lact., STOT SE 3, STOT RE 1",
+     "status": "occurred",
+     "quote_verified": true
+    },
+    {
+     "stage": "clp_atp_adopted",
+     "date": "2027-03-01",
+     "detail": "ESTIMATE (not yet published as of Dec 2026): 24th ATP adoption expected ~Q1 2027; applies 18 months after entry into force (~2028), Omnibus ban within 15 months of classification.",
+     "source_url": "https://candle-shack.co.uk/blogs/all-blogs/eu-chemical-strategy-for-sustainability-october-2026-update",
+     "quote": "None of the affected ingredients have been officially published yet.",
+     "status": "estimated",
+     "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Potassium Bromide",
+     "in_cosing": true,
+     "cosing_cas": [
+      "7758-02-3"
+     ],
+     "functions": [
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59031"
     }
    ]
   },
@@ -1309,6 +2069,7 @@
      "detail": "RAC recommended Repr. 1B.",
      "source_url": "http://cirs-group.com/en/cosmetics/eu-sccs-issued-final-opinion-on-acetophenone",
      "quote": "In March 2025, the European Risk Assessment Committee (RAC) of ECHA issued an opinion recommending classification of Acetophenone as 'Reprotoxic Category 1B (H360FD)'.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1317,6 +2078,7 @@
      "detail": "SCCS preliminary: safe up to 100 ppm as NCS constituent.",
      "source_url": "https://news.ceway.eu/june-monthly-roundup",
      "quote": "**Acetophenone:** Preliminary opinion (4 May 2026) concludes it is safe up to 100 ppm (0.01%) as a constituent of Natural Complex Substances",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1325,7 +2087,22 @@
      "detail": "SCCS/1689/26 final: safe up to 100 ppm (0.01%) in finished products.",
      "source_url": "http://cirs-group.com/en/cosmetics/eu-sccs-issued-final-opinion-on-acetophenone",
      "quote": "the SCCS considers Acetophenone safe when present up to a maximum concentration of **100 ppm (0.01%)** in cosmetic products for adults and children from age 3 years",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Acetophenone",
+     "in_cosing": true,
+     "cosing_cas": [
+      "98-86-2"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74153"
     }
    ]
   },
@@ -1358,6 +2135,7 @@
      "detail": "RAC opinion Repr. 1B (published 27 Oct 2025).",
      "source_url": "https://health.ec.europa.eu/document/download/36a9fce8-f8bd-4584-9209-8df7e467a657_en?filename=sccs2022_q_053.pdf",
      "quote": "The RAC Opinion was adopted on 28 November 2024 and published on 27 October 2025.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1366,7 +2144,21 @@
      "detail": "SCCS mandated to assess safety as a constituent of natural complex substances (exemption request).",
      "source_url": "https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-mandates_en",
      "quote": "Safety of p-cymene (CAS No. 99-87-6, EC No. 202-796-7)",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "p-Cymene",
+     "in_cosing": true,
+     "cosing_cas": [
+      "99-87-6"
+     ],
+     "functions": [
+      "FRAGRANCE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77193"
     }
    ]
   },
@@ -1399,6 +2191,7 @@
      "detail": "RAC adopted Repr. 1B for seven fragrance ingredients incl. cuminaldehyde.",
      "source_url": "https://complifegroup.com/2026/09/22/sccs-safety-review-p-cymene-cuminaldehyde-ncs-limits",
      "quote": "The SCCS mandates follow **ECHA Risk Assessment Committee (RAC) opinions** **recommending the classification of p-Cymene and Cuminaldehyde as** **Reprotoxic Category 1B**",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1407,7 +2200,21 @@
      "detail": "SCCS mandate on safety as an NCS constituent.",
      "source_url": "https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-mandates_en",
      "quote": "Safety of cuminaldehyde (CAS No. 122-03-2, EC No. 204-527-4)",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Cuminaldehyde",
+     "in_cosing": true,
+     "cosing_cas": [
+      "122-03-2"
+     ],
+     "functions": [
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/39410"
     }
    ]
   },
@@ -1438,6 +2245,7 @@
      "detail": "RAC recommended Repr. 1B (opinion published Oct 2025).",
      "source_url": "https://specialchem.com/cosmetics/news/ec-requests-sccs-for-scientific-opinion-on-the-safety-of-cyclamen-aldehyde",
      "quote": "The European Risk Assessment Committee (RAC) of ECHA issued an opinion in October 2025 recommending that Cyclamen Aldehyde be classified as Reprotoxic Category 1B (H360Fd).",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1446,17 +2254,32 @@
      "detail": "SCCS mandate on exemption request (0.4% fine fragrance, 0.2% body lotion).",
      "source_url": "https://obelis.tr/en/sccs-mandated-to-assess-the-safety-of-cyclamen-aldehyde-in-cosmetic-products",
      "quote": "The SCCS adopted this mandate by written procedure on **8 June 2026**, and its scientific opinion is expected within **nine months**.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Cyclamen Aldehyde",
+     "in_cosing": true,
+     "cosing_cas": [
+      "103-95-7"
+     ],
+     "functions": [
+      "FRAGRANCE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75400"
     }
    ]
   },
   {
    "id": "bourgeonal",
    "name": "3-(4-tert-Butylphenyl)propionaldehyde (bourgeonal)",
-   "inci_names": [
-    "Bourgeonal"
+   "inci_names": [],
+   "synonyms": [
+    "Bourgeonal",
+    "p-tert-butyldihydrocinnamaldehyde"
    ],
-   "synonyms": [],
    "cas": [
     "18127-01-0"
    ],
@@ -1469,7 +2292,7 @@
    "annex_entry": null,
    "route": "cmr_art15",
    "demo_priority": false,
-   "notes": "No exemption requested => full Annex II ban once classified.",
+   "notes": "No exemption requested => full Annex II ban once classified. No CosIng INCI entry: appears only inside 'Parfum'.",
    "pipeline": [
     {
      "stage": "rac_opinion",
@@ -1477,6 +2300,7 @@
      "detail": "RAC adopted Repr. 1B (same metabolite as Lilial).",
      "source_url": "https://askcerto.com/ingredients/butylphenyl-methylpropional",
      "quote": "RAC adopted an opinion on 28 November 2024 on a proposal to classify them as toxic for reproduction (Repr. 1B).",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1485,9 +2309,11 @@
      "detail": "No cosmetics defence dossier: expected outright ban.",
      "source_url": "https://scsformulate.co.uk/wp-content/uploads/sites/13/2026/11/IN01_Emma-Meredith-SCS-Formulate-Inform-10.11.26.pdf",
      "quote": "No cosmetics defence",
+     "status": "occurred",
      "quote_verified": true
     }
-   ]
+   ],
+   "inci_check": []
   },
   {
    "id": "acetyl-hexamethyl-tetralin",
@@ -1522,6 +2348,7 @@
      "detail": "CLH proposal consultation March–May 2025.",
      "source_url": "https://cosmeticsalliance.ca/wp-content/uploads/2026/04/IL1235-20-04-2026-Tonalide-ECHA-RAC-Opinion-as-Repr-1B-adopted.pdf",
      "quote": "IFRA supported the submission of extensive comments on the CLH proposal during the public consultation held between March and May 2025 opposing this classification.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1530,7 +2357,22 @@
      "detail": "RAC-76 adopted Repr. 1B.",
      "source_url": "https://cosmeticsalliance.ca/wp-content/uploads/2026/04/IL1235-20-04-2026-Tonalide-ECHA-RAC-Opinion-as-Repr-1B-adopted.pdf",
      "quote": "adopted its Opinion at the 76th Plenary meeting held in March 2026 to classify Tonalide",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Acetyl Hexamethyl Tetralin",
+     "in_cosing": true,
+     "cosing_cas": [
+      "21145-77-7/ 1506-02-1"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/31581"
     }
    ]
   },
@@ -1565,6 +2407,7 @@
      "detail": "France submitted a CLH proposal including Repr. 1B.",
      "source_url": "https://criticalcatalyst.com/hexamethylindanopyran-may-soon-be-banned-from-cosmetic-products",
      "quote": "On January 2025, the European Chemicals Agency (ECHA) received a proposal from France for a new harmonised classification and labelling for Hexamethylindanopyran",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1573,7 +2416,22 @@
      "detail": "RAC concluded Repr. 1B.",
      "source_url": "https://criticalcatalyst.com/hexamethylindanopyran-may-soon-be-banned-from-cosmetic-products",
      "quote": "concluded that Hexamethylindanopyran shall be classified for Reprotoxicity, as Repr. 1B.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Hexamethylindanopyran",
+     "in_cosing": true,
+     "cosing_cas": [
+      "1222-05-5"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56371"
     }
    ]
   },
@@ -1607,7 +2465,21 @@
      "detail": "RAC opinion (published 7 Jan 2026) confirming Austria's Repr. 1B proposal.",
      "source_url": "https://advancionsciences.com/wp-content/uploads/2024/12/AMP-RAC-Opinion-Statement-EXTERNAL-FINAL-EN-011426.pdf",
      "quote": "The RAC opinion dated December 4, 2025, and published on January 7, 2026, formalizes Austria’s original proposal",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Aminomethyl Propanol",
+     "in_cosing": true,
+     "cosing_cas": [
+      "124-68-5"
+     ],
+     "functions": [
+      "BUFFERING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74367"
     }
    ]
   },
@@ -1616,6 +2488,7 @@
    "name": "l-Carvone and spearmint oil",
    "inci_names": [
     "Carvone",
+    "Mentha Viridis Leaf Oil",
     "Mentha Viridis (Spearmint) Leaf Oil"
    ],
    "synonyms": [
@@ -1643,6 +2516,7 @@
      "detail": "RAC-77 adopted Repr. 2 for l-carvone (and spearmint oil).",
      "source_url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-ingredient-defense-updates-november-2026",
      "quote": "ECHA has published the opinion of its Committee for Risk Assessment proposing a classification of l-carvone as toxic for reproduction, category 2",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1651,7 +2525,43 @@
      "detail": "Industry preparing an SCCS dossier under Art. 15(1) to keep the ingredients.",
      "source_url": "https://ifrafragrance.org/latest-updates/ifra-news/echa-rac-adopts-repr-2-classifications-for-l-carvone-and-spearmint-oil",
      "quote": "Industry is preparing a Scientific Committee on Consumer Safety (SCCS) dossier for submission to the European Commission under Article 15.1 of the Cosmetic Products Regulation in order to maintain the use of these two ingredients in cosmetic products.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Carvone",
+     "in_cosing": true,
+     "cosing_cas": [
+      "6485-40-1 / 99-49-0 / 2244-16-8"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING",
+      "FLAVOURING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74838"
+    },
+    {
+     "inci": "Mentha Viridis Leaf Oil",
+     "in_cosing": true,
+     "cosing_cas": [
+      "84696-51-5 / 8008-79-5"
+     ],
+     "functions": [
+      "ASTRINGENT",
+      "FRAGRANCE",
+      "SKIN CONDITIONING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57942"
+    },
+    {
+     "inci": "Mentha Viridis (Spearmint) Leaf Oil",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
     }
    ]
   },
@@ -1687,7 +2597,49 @@
      "detail": "RAC-78 concluded reproductive-toxicity classification warranted for all eight rosin substances.",
      "source_url": "https://h4rconsortium.com/media/gffctqln/20261012_h4r_harrpa_pca_joint_communication_following_rac-plenary.pdf",
      "quote": "The RAC concluded for all eight substances that harmonized classification as toxic to reproduction is warranted",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Colophonium",
+     "in_cosing": true,
+     "cosing_cas": [
+      "8050-09-7"
+     ],
+     "functions": [
+      "BINDING",
+      "DEPILATORY",
+      "FILM FORMING",
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33012"
+    },
+    {
+     "inci": "Glyceryl Rosinate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "65997-13-9 / 8050-31-5"
+     ],
+     "functions": [
+      "FILM FORMING",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34100"
+    },
+    {
+     "inci": "Hydrogenated Rosin",
+     "in_cosing": true,
+     "cosing_cas": [
+      "65997-06-0"
+     ],
+     "functions": [
+      "FILM FORMING",
+      "VISCOSITY CONTROLLING",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34383"
     }
    ]
   },
@@ -1718,7 +2670,24 @@
      "detail": "RAC-77 adopted ED HH 1 — first CLP endocrine-disruptor classification.",
      "source_url": "https://reachlaw.fi/resorcinol-what-the-new-endocrine-disruptor-classification-means-for-companies",
      "quote": "At the June 2026 RAC-77 meeting, RAC adopted a harmonised CLH opinion classifying resorcinol (1,3-benzenediol) as an **endocrine disruptor for human health — Category 1 (ED HH 1; EUH380)**.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Resorcinol",
+     "in_cosing": true,
+     "cosing_cas": [
+      "108-46-3"
+     ],
+     "functions": [
+      "ANTIOXIDANT",
+      "DENATURANT",
+      "HAIR DYEING",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79461"
     }
    ]
   },
@@ -1754,7 +2723,23 @@
      "detail": "ECHA consultation 28 Sep–27 Nov 2026 on grouped Repr. 1B proposal for dimethylaminobenzoates.",
      "source_url": "https://useforesight.io/news/eu-clh-consultation-uv-absorbing-benzoates-reproductive-toxicity",
      "quote": "ECHA is consulting from 28 September to 27 November 2026 on Spain's proposed reproductive-toxicity classification for three dimethylaminobenzoates.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Ethylhexyl Dimethyl PABA",
+     "in_cosing": true,
+     "cosing_cas": [
+      "21245-02-3"
+     ],
+     "functions": [
+      "LIGHT STABILIZER",
+      "UV ABSORBER",
+      "UV FILTER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33875"
     }
    ]
   },
@@ -1785,6 +2770,7 @@
      "detail": "CLH consultation closed; ECHA published response to comments.",
      "source_url": "https://coslaw.eu/ingredients-in-the-spotlight-sodium-fluoride",
      "quote": "On 10 February 2026, the **European Chemicals Agency (**",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1793,7 +2779,22 @@
      "detail": "Legal deadline for RAC opinion.",
      "source_url": "https://coslaw.eu/ingredients-in-the-spotlight-sodium-fluoride",
      "quote": "has until **4 April 2027** to adopt and publish its final opinion on the proposed classification.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Sodium Fluoride",
+     "in_cosing": true,
+     "cosing_cas": [
+      "7681-49-4"
+     ],
+     "functions": [
+      "ANTIPLAQUE",
+      "ORAL CARE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37869"
     }
    ]
   },
@@ -1826,7 +2827,22 @@
      "detail": "France registered intention to submit CLH dossier for reproductive toxicity by 31 Dec 2026.",
      "source_url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-ingredient-defense-updates-november-2026",
      "quote": "On 27 October 2026, France announced on the Registry of Intentions of the European Chemicals Agency (ECHA) that it intends to submit, by 31 December 2026, a harmonized classification and labelling (CLH) dossier",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Terpineol",
+     "in_cosing": true,
+     "cosing_cas": [
+      "8000-41-7"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80711"
     }
    ]
   },
@@ -1834,10 +2850,11 @@
    "id": "geraniol",
    "name": "Geraniol and nerol",
    "inci_names": [
-    "Geraniol",
-    "Nerol"
+    "Geraniol"
    ],
-   "synonyms": [],
+   "synonyms": [
+    "Nerol (CAS 106-25-2)"
+   ],
    "cas": [
     "106-24-1",
     "106-25-2"
@@ -1860,7 +2877,22 @@
      "detail": "Danish CLH dossiers postponed to 31 Dec 2027.",
      "source_url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-ingredient-defense-updates-november-2026",
      "quote": "The Danish authorities have postponed the submission of the CLH dossiers for geraniol, nerol and the mixture of both by one year.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Geraniol",
+     "in_cosing": true,
+     "cosing_cas": [
+      "106-24-1"
+     ],
+     "functions": [
+      "TONIC",
+      "PERFUMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33991"
     }
    ]
   },
@@ -1892,7 +2924,33 @@
      "detail": "ANSES substance evaluation concluded reprotoxicity and ED concerns; CLH proposal planned for 2027.",
      "source_url": "https://greenchemfinder.com/methylparaben-endocrine-disruptor-cosmetics",
      "quote": "France/ANSES intends to submit a CLH proposal for methylparaben in 2027.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Methylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "99-76-3"
+     ],
+     "functions": [
+      "FRAGRANCE",
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35342"
+    },
+    {
+     "inci": "Sodium Methylparaben",
+     "in_cosing": true,
+     "cosing_cas": [
+      "5026-62-0"
+     ],
+     "functions": [
+      "PRESERVATIVE"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37968"
     }
    ]
   },
@@ -1921,9 +2979,11 @@
      "detail": "Norway notified intention to propose Repr. 1B.",
      "source_url": "https://tdma.info/news/tmp-classification-proposal-norway",
      "quote": "Norway has indicated its plan to propose the classification of TMP as toxic for reproduction Category 1B.",
+     "status": "occurred",
      "quote_verified": true
     }
-   ]
+   ],
+   "inci_check": []
   },
   {
    "id": "phytonadione-epoxide",
@@ -1954,6 +3014,7 @@
      "detail": "SCCS mandate after call for data May 2025–May 2026.",
      "source_url": "https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-mandates_en",
      "quote": "The safety of of Phytonadione Epoxide (Vitamin K1 oxide) (CAS No. 25486-55-9, EC No. 247-022-9)",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -1962,7 +3023,22 @@
      "detail": "SCCS/1690/26 preliminary: not safe up to 1%; no safe level derivable. Comments until 11 Jan 2027.",
      "source_url": "https://obelis.tr/en/sccs-phytonadione-epoxide-vitamin-k1-oxide-safety",
      "quote": "The SCCS concluded that Phytonadione Epoxide cannot be considered safe when used in cosmetic products at concentrations up to 1%.",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Phytonadione Epoxide",
+     "in_cosing": true,
+     "cosing_cas": [
+      "25486-55-9"
+     ],
+     "functions": [
+      "ASTRINGENT",
+      "SKIN PROTECTING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/82371"
     }
    ]
   },
@@ -1993,7 +3069,23 @@
      "detail": "SCCS mandate on safety in hair straightening; preliminary text in preparation (Nov 2026).",
      "source_url": "https://health.ec.europa.eu/document/download/e0edf522-605a-4b16-a1f4-57c766292452_en?filename=sccs2022_miwg_103.pdf",
      "quote": "Glyoxylic acid: the plan is to have the preliminary text ready by the next meeting",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Glyoxylic Acid",
+     "in_cosing": true,
+     "cosing_cas": [
+      "298-12-4"
+     ],
+     "functions": [
+      "ANTISTATIC",
+      "BUFFERING",
+      "HAIR WAVING OR STRAIGHTENING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34158"
     }
    ]
   },
@@ -2024,6 +3116,7 @@
      "detail": "Repr. 2 CLH intention withdrawn.",
      "source_url": "https://cosmetosafe.com/a-new-set-of-echa-signals-for-rd",
      "quote": "The proposed harmonised classification Repr. 2, H361d for hydroxycitronellal has been put on hold, and the intention withdrawn.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2032,7 +3125,19 @@
      "detail": "SCCS mandate on use in cosmetic products (QRA2 sensitisation limits).",
      "source_url": "https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-mandates_en",
      "quote": "Hydroxycitronellal (CAS No. 107-75-5, EC No. 203-518-7) when used in cosmetic products",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Hydroxycitronellal",
+     "in_cosing": true,
+     "cosing_cas": [
+      "107-75-5"
+     ],
+     "functions": [],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/91016"
     }
    ]
   },
@@ -2068,7 +3173,29 @@
      "detail": "New SCCS mandate on TiO2 safety (nano and non-nano).",
      "source_url": "https://health.ec.europa.eu/scientific-committees/scientific-committee-consumer-safety-sccs/sccs-mandates_en",
      "quote": "Safety of Titanium Dioxide (TiO2) (nano and non nano)",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Titanium Dioxide",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
+    },
+    {
+     "inci": "CI 77891",
+     "in_cosing": true,
+     "cosing_cas": [
+      "13463-67-7"
+     ],
+     "functions": [
+      "COLORANT",
+      "COLORANT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/97171"
     }
    ]
   },
@@ -2099,6 +3226,7 @@
      "detail": "France's REACH restriction dossier formally submitted.",
      "source_url": "https://taobe.consulting/uv-filter-octocrylene-reach-restriction",
      "quote": "The French dossier was formally submitted in July 2025",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2107,6 +3235,7 @@
      "detail": "RAC supports restriction.",
      "source_url": "https://cehtra.com/post/european-restriction-proposal-for-octocrylene-cas-6197-30-4",
      "quote": "Following a comprehensive assessment completed on 4 June 2026, ECHA's Committee for Risk Assessment (RAC) confirmed most of the risk findings presented in the French restriction dossier",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2115,6 +3244,7 @@
      "detail": "SEAC final opinion; both opinions sent to Commission (ECHA, 30 Oct 2026).",
      "source_url": "https://bisafe.si/en/octocrylene-cosmetics-manufacturers",
      "quote": "On 30 October 2026, ECHA announced that its Committee for Risk Assessment (RAC) and Committee for Socio-Economic Analysis (SEAC) support the proposed restriction on octocrylene.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2123,7 +3253,23 @@
      "detail": "ESTIMATE: ban on finished cosmetics ≥0.001% applies 24 months after entry into force; Commission decision not expected before 2027.",
      "source_url": "https://taobe.consulting/uv-filter-octocrylene-reach-restriction",
      "quote": "The measure, if adopted, should become applicable 24 months after its entry into force.",
+     "status": "estimated",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Octocrylene",
+     "in_cosing": true,
+     "cosing_cas": [
+      "6197-30-4"
+     ],
+     "functions": [
+      "LIGHT STABILIZER",
+      "UV ABSORBER",
+      "UV FILTER"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35585"
     }
    ]
   },
@@ -2157,6 +3303,7 @@
      "detail": "Commission Regulation (EU) 2024/1328 extended entry 70 to leave-on cosmetics.",
      "source_url": "https://compliance-planner.com/en/insights/silicone-d4-d5-d6-regulation",
      "quote": "Commission Regulation (EU) 2024/1328, published 16 May 2024",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2165,7 +3312,37 @@
      "detail": "Leave-on cosmetics with ≥0.1% D5 can no longer be placed on the market.",
      "source_url": "https://rawsource.com/cyclopentasiloxane-d5-safety-eu-restriction",
      "quote": "leave-on cosmetics with ≥0.1% D5 cannot be placed on the EU market after 6 June 2027.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Cyclopentasiloxane",
+     "in_cosing": true,
+     "cosing_cas": [
+      "541-02-6"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - EMOLLIENT",
+      "HAIR CONDITIONING",
+      "SKIN CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75413"
+    },
+    {
+     "inci": "Cyclomethicone",
+     "in_cosing": true,
+     "cosing_cas": [
+      "69430-24-6 / 556-67-2 / 541-02-6 / 540-97-6"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - EMOLLIENT",
+      "HAIR CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33101"
     }
    ]
   },
@@ -2199,6 +3376,7 @@
      "detail": "Reg. (EU) 2024/1328.",
      "source_url": "https://compliance-planner.com/en/insights/silicone-d4-d5-d6-regulation",
      "quote": "Commission Regulation (EU) 2024/1328, published 16 May 2024",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2207,7 +3385,36 @@
      "detail": "Leave-on cosmetics ≥0.1% D4 banned from placing on the market.",
      "source_url": "https://checkedsource.com/en/guides/eu-cosmetics-banned-substances",
      "quote": "D6 in any cosmetic product, and D4 and D5 in leave-on cosmetic products (REACH entry 70).",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Cyclotetrasiloxane",
+     "in_cosing": true,
+     "cosing_cas": [
+      "556-67-2 / 293-51-6"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - EMOLLIENT",
+      "HAIR CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33104"
+    },
+    {
+     "inci": "Cyclomethicone",
+     "in_cosing": true,
+     "cosing_cas": [
+      "69430-24-6 / 556-67-2 / 541-02-6 / 540-97-6"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - EMOLLIENT",
+      "HAIR CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33101"
     }
    ]
   },
@@ -2241,6 +3448,7 @@
      "detail": "Reg. (EU) 2024/1328 added D6.",
      "source_url": "https://compliance-planner.com/en/insights/silicone-d4-d5-d6-regulation",
      "quote": "Commission Regulation (EU) 2024/1328, published 16 May 2024",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2249,7 +3457,36 @@
      "detail": "All cosmetics ≥0.1% D6 banned from placing on the market.",
      "source_url": "https://checkedsource.com/en/guides/eu-cosmetics-banned-substances",
      "quote": "D6 in any cosmetic product, and D4 and D5 in leave-on cosmetic products (REACH entry 70).",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Cyclohexasiloxane",
+     "in_cosing": true,
+     "cosing_cas": [
+      "540-97-6"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - EMOLLIENT",
+      "HAIR CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75406"
+    },
+    {
+     "inci": "Cyclomethicone",
+     "in_cosing": true,
+     "cosing_cas": [
+      "69430-24-6 / 556-67-2 / 541-02-6 / 540-97-6"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - EMOLLIENT",
+      "HAIR CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33101"
     }
    ]
   },
@@ -2285,6 +3522,7 @@
      "detail": "Commission Regulation (EU) 2023/2055.",
      "source_url": "https://askcerto.com/regulations/eu-microplastics-restriction-cosmetics",
      "quote": "REACH Annex XVII entry 78, added by Regulation (EU) 2023/2055, phases out cosmetics containing synthetic polymer microparticles at 0.01 % by weight or more.",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2293,6 +3531,7 @@
      "detail": "Rinse-off products.",
      "source_url": "https://vyva.world/en/insights/microplastics-cosmetics-deadlines-2027",
      "quote": "From 17 October 2027, rinse-off products containing synthetic polymer microparticles may no longer be placed on the EU market",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -2301,6 +3540,7 @@
      "detail": "Leave-on products and encapsulated fragrances.",
      "source_url": "https://askcerto.com/regulations/eu-microplastics-restriction-cosmetics",
      "quote": "Rinse-off products follow from 17 October 2027, then leave-on products and encapsulated fragrances from 17 October 2029.",
+     "status": "scheduled",
      "quote_verified": true
     },
     {
@@ -2309,7 +3549,89 @@
      "detail": "Make-up, lip and nail products (labelling from 2031).",
      "source_url": "https://askcerto.com/regulations/eu-microplastics-restriction-cosmetics",
      "quote": "Make-up, lip and nail products follow from 17 October 2035",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Polyethylene",
+     "in_cosing": true,
+     "cosing_cas": [
+      "9002-88-4"
+     ],
+     "functions": [
+      "ABRASIVE",
+      "FILM FORMING",
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78649"
+    },
+    {
+     "inci": "Nylon-12",
+     "in_cosing": true,
+     "cosing_cas": [
+      "25038-74-8"
+     ],
+     "functions": [
+      "BULKING",
+      "OPACIFYING",
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35565"
+    },
+    {
+     "inci": "Nylon-6",
+     "in_cosing": true,
+     "cosing_cas": [
+      "25038-54-4"
+     ],
+     "functions": [
+      "BULKING",
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77531"
+    },
+    {
+     "inci": "Polymethyl Methacrylate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "9011-14-7"
+     ],
+     "functions": [
+      "BULKING",
+      "FILM FORMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/107031"
+    },
+    {
+     "inci": "Polyethylene Terephthalate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "25038-59-9"
+     ],
+     "functions": [
+      "FILM FORMING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36708"
+    },
+    {
+     "inci": "Acrylates Copolymer",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
+    },
+    {
+     "inci": "Polypropylene",
+     "in_cosing": true,
+     "cosing_cas": [
+      "9003-07-0"
+     ],
+     "functions": [
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36847"
     }
    ]
   },
@@ -2344,6 +3666,7 @@
      "detail": "RAC and SEAC opinions published, incl. cosmetics sector.",
      "source_url": "https://coslaw.eu/echa-committee-assessments-on-the-eu-wide-pfas-restriction",
      "quote": "In March 2026, the European Chemicals Agency’s (ECHA) committees published their opinions on the proposed EU-wide restriction of per- and polyfluoroalkyl substances (PFAS).",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2352,7 +3675,79 @@
      "detail": "SEAC final opinion; file moves to Commission for Annex XVII draft.",
      "source_url": "https://gtlaw.com/en/insights/2026/11/eu-wide-pfas-restrictions-move-forward-under-reach-potential-implications-for-manufacturers-and-downstream-users",
      "quote": "On Nov. 19, 2026, the European Chemicals Agency’s (ECHA) Committee for Socio-Economic Analysis (SEAC) adopted its final opinion on the restriction proposal addressing per- and polyfluoroalkyl substances (PFAS) as a group",
+     "status": "occurred",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "PTFE",
+     "in_cosing": true,
+     "cosing_cas": [
+      "9002-84-0"
+     ],
+     "functions": [
+      "BULKING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79028"
+    },
+    {
+     "inci": "Perfluorodecalin",
+     "in_cosing": true,
+     "cosing_cas": [
+      "306-94-5"
+     ],
+     "functions": [
+      "DETANGLING",
+      "SKIN CONDITIONING",
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36489"
+    },
+    {
+     "inci": "Polyperfluoromethylisopropyl Ether",
+     "in_cosing": true,
+     "cosing_cas": [
+      "69991-67-9"
+     ],
+     "functions": [
+      "SKIN CONDITIONING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58757"
+    },
+    {
+     "inci": "C9-15 Fluoroalcohol Phosphate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "223239-92-7"
+     ],
+     "functions": [
+      "SKIN CONDITIONING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55159"
+    },
+    {
+     "inci": "Perfluorohexane",
+     "in_cosing": true,
+     "cosing_cas": [
+      "355-42-0"
+     ],
+     "functions": [
+      "SOLVENT"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58991"
+    },
+    {
+     "inci": "Methyl Perfluorobutyl Ether",
+     "in_cosing": true,
+     "cosing_cas": [
+      "163702-07-6"
+     ],
+     "functions": [
+      "SOLVENT",
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58113"
     }
    ]
   },
@@ -2389,6 +3784,7 @@
      "detail": "Regulation (EU) 2024/996 restricts vitamin A to 0.3% RE (0.05% body lotion).",
      "source_url": "https://relay-x.com/en/ressources/retinol-regulation-2024-996-cosmetic-limits",
      "quote": "Regulation (EU) 2024/996 of 3 April 2024 adds retinol, retinyl acetate and retinyl palmitate to Annex III of Regulation (EC) 1223/2009",
+     "status": "occurred",
      "quote_verified": true
     },
     {
@@ -2397,7 +3793,43 @@
      "detail": "End of sell-through: non-compliant products can no longer be made available.",
      "source_url": "https://relay-x.com/en/ressources/retinol-regulation-2024-996-cosmetic-limits",
      "quote": "Products placed on the market must comply from 1 November 2025, and products made available from 1 May 2027.",
+     "status": "scheduled",
      "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Retinol",
+     "in_cosing": true,
+     "cosing_cas": [
+      "68-26-8 / 11103-57-4"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - MISCELLANEOUS"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37479"
+    },
+    {
+     "inci": "Retinyl Palmitate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "79-81-2"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - MISCELLANEOUS"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37482"
+    },
+    {
+     "inci": "Retinyl Acetate",
+     "in_cosing": true,
+     "cosing_cas": [
+      "127-47-9"
+     ],
+     "functions": [
+      "SKIN CONDITIONING - MISCELLANEOUS"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37480"
     }
    ]
   }

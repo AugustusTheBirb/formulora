@@ -1,0 +1,145 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Ethylhexyl Dimethyl PABA",
+ "responseTime": 79,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "cy",
+  "probability": 0.9999991670781145
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "e75c316f-fda2-436e-88a9-5687edf43dbe",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 33.32956,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "ETHYLHEXYL DIMETHYL PABA"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [
+     "padimate-O"
+    ],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "2-Ethylhexyl 4-(dimethylamino)benzoate"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Ethylhexyl Dimethyl PABA is the ester of 2-ethylhexyl alcohol and dimethyl p-aminobenzoic acid. It conforms generally to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "D851B18DA743C21C22E71ECED2ABD2F2"
+    ],
+    "cosmeticRestriction": [
+     "VI/21"
+    ],
+    "ecNo": [
+     "244-289-3"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "28826"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "ETHYLHEXYL DIMETHYL PABA"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "21245-02-3"
+    ],
+    "substanceId": [
+     "33875"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "LIGHT STABILIZER",
+     "UV ABSORBER",
+     "UV FILTER"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:58:32.485+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:58:32.456+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "e75c316f-fda2-436e-88a9-5687edf43dbe. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

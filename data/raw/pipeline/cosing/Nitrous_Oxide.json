@@ -1,0 +1,137 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Nitrous Oxide",
+ "responseTime": 75,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "3768f3b2-4d91-4ec9-867c-6f2e9bd4d728",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 27.893885,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "NITROUS OXIDE"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [
+     "nitrous oxide"
+    ],
+    "chemicalName": [
+     "Dinitrogen oxide"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Nitrous Oxide is the gas that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "7E85CB99CF9EA41516FA877B14AF55F6"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "233-032-0"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "NITROUS OXIDE"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "10024-97-2"
+    ],
+    "substanceId": [
+     "35509"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "3768f3b2-4d91-4ec9-867c-6f2e9bd4d728"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [
+     "nitrogenii oxidum"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PROPELLANT",
+     "FRAGRANCE"
+    ],
+    "esDA_IngestDate": [
+     "2024-09-11T11:42:07.929+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2024-09-11T11:42:05.225+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "3768f3b2-4d91-4ec9-867c-6f2e9bd4d728. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

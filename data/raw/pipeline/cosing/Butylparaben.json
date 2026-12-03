@@ -1,0 +1,661 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Butylparaben",
+ "responseTime": 76,
+ "totalResults": 4,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "726a4733-b4da-402c-afcc-c625edfb6ad0",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 22.63461,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "SODIUM BUTYLPARABEN"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_019.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_00d.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_074.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_138.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_041.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_132.pdf"
+    ],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Sodium butyl 4-hydroxybenzoate"
+    ],
+    "sccsOpinion": [
+     "Extended Opinion on the Safety Evaluation of Parabens",
+     "Opinion on Parabens, underarm cosmetics and breast cancer",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens updated request for a scientific opinion on 'propyl-and butylparaben'"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Sodium Butylparaben is the sodium salt of Butylparaben that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "37334E5AC95ECF3DC41E40A4CD3ECF43"
+    ],
+    "cosmeticRestriction": [
+     "V/12"
+    ],
+    "ecNo": [
+     "253-049-7"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "92923"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "SODIUM BUTYLPARABEN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "36457-20-2"
+    ],
+    "substanceId": [
+     "37746"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PRESERVATIVE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T13:08:21.625+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T13:08:21.586+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "726a4733-b4da-402c-afcc-c625edfb6ad0. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "4284495b-a1bd-4af2-b807-965051a735c1",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 22.63461,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "POTASSIUM BUTYLPARABEN"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_019.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_00d.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_074.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_138.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_041.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_132.pdf"
+    ],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Potassium butyl 4-oxidobenzoate"
+    ],
+    "sccsOpinion": [
+     "Extended Opinion on the Safety Evaluation of Parabens",
+     "Opinion on Parabens, underarm cosmetics and breast cancer",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens updated request for a scientific opinion on 'propyl-and butylparaben'"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Potassium Butylparaben is the potassium salt of Butylparaben that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "E8E1B86B6B9C3FB8A64A455E5985BB8C"
+    ],
+    "cosmeticRestriction": [
+     "V/12"
+    ],
+    "ecNo": [
+     "254-009-1"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "92923"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "POTASSIUM BUTYLPARABEN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "38566-94-8"
+    ],
+    "substanceId": [
+     "36938"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PRESERVATIVE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:36:32.118+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:36:32.095+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "4284495b-a1bd-4af2-b807-965051a735c1. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "178c2336-8c2c-4026-8064-a6f883211c92",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 16.890142,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "BUTYLPARABEN"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/docshtml/sccp_out59_en.htm",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_019.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_00d.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_074.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_138.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_041.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_132.pdf"
+    ],
+    "innName": [
+     "butylparaben"
+    ],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Butyl 4-hydroxybenzoate"
+    ],
+    "sccsOpinion": [
+     "Opinion concerning Restrictions on Materials listed in annex VI of Directive 76/768/EEC on Cosmetic Products",
+     "Extended Opinion on the Safety Evaluation of Parabens",
+     "Opinion on Parabens, underarm cosmetics and breast cancer",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens updated request for a scientific opinion on 'propyl-and butylparaben'"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Butylparaben is the ester of butyl alcohol and p-hydroxybenzoic acid. It conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "7909595D807D2B1CD8F97292936E5AF8"
+    ],
+    "cosmeticRestriction": [
+     "V/12a"
+    ],
+    "ecNo": [
+     "202-318-7"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "92923"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "BUTYLPARABEN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "94-26-8"
+    ],
+    "substanceId": [
+     "31734"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "FRAGRANCE",
+     "PRESERVATIVE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:38:08.783+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:38:08.760+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "178c2336-8c2c-4026-8064-a6f883211c92. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "5cd6c1e3-9cdd-46f5-af0a-443a85171ae2",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 11.04341,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "BUTYLPARABEN/PROPYLPARABEN/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN"
+    ],
+    "otherRestrictions": [
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "as a constituent of other substances, or in mixtures, in concentrations equal to, or greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be placed on the market, or used, as substance or in mixtures in concentrations equal to ot greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be used as propellant in aerosols for any use. Aerosols dispenser containing the substance as propellant shall not be placed on the market",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>"
+    ],
+    "note": [],
+    "refNo": [
+     "12 a"
+    ],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_019.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_00d.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_074.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_138.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_041.pdf",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_132.pdf",
+     "https://ec.europa.eu/health/sites/default/files/scientific_committees/consumer_safety/docs/sccs_o_243.pdf"
+    ],
+    "innName": [],
+    "other": [
+     "Not to be used in leave-on products designed for application on the nappy area of children under three years of age."
+    ],
+    "itemType": [
+     "substance"
+    ],
+    "es_SortDate": [
+     "2014-09-26T00:00:00.000+0200"
+    ],
+    "chemicalName": [
+     "Butyl 4-hydroxy\u00adbenzoate and its salts Propyl 4-hydroxy\u00adbenzoate and its salts (Butylparaben, propylparaben, sodium propylparaben, sodium butylparaben, potassium butylparaben, potassium propylparaben)"
+    ],
+    "sccsOpinion": [
+     "Extended Opinion on the Safety Evaluation of Parabens",
+     "Opinion on Parabens, underarm cosmetics and breast cancer",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens",
+     "Opinion on Parabens updated request for a scientific opinion on 'propyl-and butylparaben'",
+     "OPINION ON Propylparaben (PP)"
+    ],
+    "refNo_letter": [
+     " a"
+    ],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "689483B4F5D34456D070AC83B2EBEE2A"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "202-318-7/ 202-307-7/ 252-488-1/ 253-049-7/ 254-009-1/ 284-597-5"
+    ],
+    "maximumConcentration": [
+     "- 0,14% (as acid) for the sum of the individual concentrations\r\n\r\n- 0,8% (as acid) for mixtures of substances mentioned in entry 12 and 12a, here the sum of the individual concentrations of butyl and propylparaben and their salts does not exceed 0,14%"
+    ],
+    "identifiedIngredient": [
+     "31734",
+     "36938",
+     "37019",
+     "37312",
+     "37746",
+     "38044"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "Butyl 4-hydroxy\u00adbenzoate and its salts Propyl 4-hydroxy\u00adbenzoate and its salts"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "94-26-8/ 94-13-3/ 35285-69-9/ 36457-20-2/ 38566-94-8/ 84930-16-5"
+    ],
+    "substanceId": [
+     "92923"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [
+     "V"
+    ],
+    "productTypeBodyParts": [],
+    "publicationDate": [
+     "2014-09-26T00:00:00.000+0200"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "PRESERVATIVE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-10T16:26:14.394+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-10T16:26:14.366+0200"
+    ],
+    "refNo_digit": [
+     "12"
+    ],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [
+     "For leave-on products designed for children under three years of age: \"Do not use on the nappy area\""
+    ],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EC) 2014/1004"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "5cd6c1e3-9cdd-46f5-af0a-443a85171ae2. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

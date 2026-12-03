@@ -1,0 +1,787 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Sodium Fluoride",
+ "responseTime": 99,
+ "totalResults": 6,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "2b002647-fcf2-4ce1-9eb0-524f48d092a3",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 25.02059,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "CALCIUM PHOSPHATE CARBONATE CITRATE FLUORIDE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Calcium Phosphate Carbonate Citrate Fluoride is the product formed by the reaction of Disodium Phosphate, Sodium Carbonate, Sodium Fluoride, Calcium Chloride and Sodium Citrate."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "598967E6D94E721DAED198347213D7FF"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "CALCIUM PHOSPHATE CARBONATE CITRATE FLUORIDE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "99190"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ORAL CARE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-23T07:56:53.348+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-23T07:56:53.323+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "2b002647-fcf2-4ce1-9eb0-524f48d092a3. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "b8b45b7c-e578-4bf9-aa0c-fc4baffce31e",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 20.259876,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "CALCIUM SODIUM FLUOROPHOSPHOSILICATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Calcium Sodium Fluorophosphosilicate is the inorganic compound consisting of calcium chloride, calcium fluoride and oxides of silicon, calcium, sodium and phosphorous."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "7B8AB2025F8E90DA0233B00ED89710BD"
+    ],
+    "cosmeticRestriction": [
+     "III/30"
+    ],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "CALCIUM SODIUM FLUOROPHOSPHOSILICATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "96735"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ORAL CARE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:52:28.772+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:52:28.743+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "b8b45b7c-e578-4bf9-aa0c-fc4baffce31e. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "3ae2a908-ec02-4604-b68a-3d3d2f35ade8",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 19.290798,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "FLUOROHYDROXYAPATITE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Fluorohydroxyapatite is the inorganic compound synthesized by the neutralization of an aqueous suspension of Calcium Hydroxide with Sodium Fluoride and Phosphoric Acid."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "2EDB75E6430E48A65C48608C9573D917"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "FLUOROHYDROXYAPATITE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "99675"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ORAL CARE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-23T08:02:27.337+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-23T08:02:27.308+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "3ae2a908-ec02-4604-b68a-3d3d2f35ade8. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "40984f18-0f57-4c1d-8a56-10c7d07641f8",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 15.437069,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "ZINC/STRONTIUM FLUORIDE HYDROXYAPATITE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Zinc/Strontium Fluoride Hydroxyapatite is the inorganic compound synthesized by the neutralization of an aqueous suspension of calcium hydroxide, zinc hydroxide, calcium carbonate, strontium carbonate with sodium fluorophosphate and phosphoric acid."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "03FBA8F08ABFC3F8FBBA3FE7F4954157"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "ZINC/STRONTIUM FLUORIDE HYDROXYAPATITE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "90984"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ANTIPLAQUE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:37:44.915+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:37:44.893+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "40984f18-0f57-4c1d-8a56-10c7d07641f8. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "5704d4dd-e4b1-499a-a5ba-5076e2c4917d",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 15.332238,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "SODIUM FLUORIDE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [
+     "sodium fluoride"
+    ],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Sodium fluoride"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "6399240B1F1DBA2F45A6D9D0381538B7"
+    ],
+    "cosmeticRestriction": [
+     "III/31"
+    ],
+    "ecNo": [
+     "231-667-8"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "41678",
+     "84300",
+     "87608"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "SODIUM FLUORIDE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "7681-49-4"
+    ],
+    "substanceId": [
+     "37869"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [
+     "natrii fluoridum"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "ANTIPLAQUE",
+     "ORAL CARE"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:56:41.422+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:56:41.392+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "5704d4dd-e4b1-499a-a5ba-5076e2c4917d. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "4d8e125d-b9b0-456c-afbc-edcc734c76aa",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 15.056778,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [],
+    "otherRestrictions": [
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "as a constituent of other substances, or in mixtures, in concentrations equal to, or greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be placed on the market, or used, as substance or in mixtures in concentrations equal to ot greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be used as propellant in aerosols for any use. Aerosols dispenser containing the substance as propellant shall not be placed on the market",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>"
+    ],
+    "note": [],
+    "refNo": [
+     "31"
+    ],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/documents/out219_en.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_024.pdf",
+     "http://ec.europa.eu/health/ph_risk/committees/04_sccp/docs/sccp_o_169.pdf"
+    ],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "substance"
+    ],
+    "es_SortDate": [
+     "2013-04-25T00:00:00.000+0200"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [
+     "Opinion concerning the Safety of Fluorine Compounds in Oral Hygiene Products for Children under the Age of 6 years",
+     "Opinion on the Safety of Fluorine Compounds in Oral Hygiene Products for Children under the Age of 6 Years",
+     "Clarification on the Opinions SCCNFP/0653/03 and SCCP/0882/05 on the Safety of Fluorine Compounds in Oral Hygiene Products for Children under the Age of 6 Years"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "7E4B1E955353A034199477521E2426B3"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "231-667-8"
+    ],
+    "maximumConcentration": [
+     "0,15 % calculated as F. \r\nWhen mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
+    ],
+    "identifiedIngredient": [
+     "37869"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "Sodium fluoride"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "7681-49-4"
+    ],
+    "substanceId": [
+     "87608"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [
+     "III"
+    ],
+    "productTypeBodyParts": [
+     "Oral products"
+    ],
+    "publicationDate": [
+     "2013-04-25T00:00:00.000+0200"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_IngestDate": [
+     "2023-05-10T16:23:43.859+0200"
+    ],
+    "currentVersion": [
+     "2"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-10T16:23:43.836+0200"
+    ],
+    "refNo_digit": [
+     "31"
+    ],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [
+     "Contains sodium fluoride \r\nFor any toothpaste with compounds containing fluorine in a concentration of 0.1 to 0.15% calculated as F unless it is already labelled as contra-indicated for children (e.g. \"for adult use only\") the following labelling is obligatory:\r\n\"Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.\""
+    ],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EC) 2013/344"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "4d8e125d-b9b0-456c-afbc-edcc734c76aa. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

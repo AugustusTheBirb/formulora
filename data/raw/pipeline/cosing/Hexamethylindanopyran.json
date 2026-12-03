@@ -1,0 +1,140 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Hexamethylindanopyran",
+ "responseTime": 83,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "cy",
+  "probability": 0.9999978755512564
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "21a8da0c-d1e0-436c-831e-2d0d6e79bcad",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 21.094395,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "HEXAMETHYLINDANOPYRAN"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [
+     "1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylindeno(5,6-c)pyran; 1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethyl-cyclopenta-gamma-2-benzopyran; abbalide; galaxolide; HHCB; pearlide"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Hexamethylindanopyran is the organic compound that conforms to the formula"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "205BDE8462DBCE28E3BA677C760B1F94"
+    ],
+    "cosmeticRestriction": [
+     "III/336"
+    ],
+    "ecNo": [
+     "214-946-9"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "100409"
+    ],
+    "inciName": [
+     "HEXAMETHYLINDANOPYRAN"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "1222-05-5"
+    ],
+    "substanceId": [
+     "56371"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "21a8da0c-d1e0-436c-831e-2d0d6e79bcad"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "FRAGRANCE",
+     "PERFUMING"
+    ],
+    "esDA_FirstIngestDate": [
+     "2024-11-13T12:55:54.357+0100"
+    ],
+    "esDA_IngestDate": [
+     "2024-11-13T12:55:54.357+0100"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2024-11-13T12:55:54.285+0100"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "21a8da0c-d1e0-436c-831e-2d0d6e79bcad. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,589 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Retinyl Palmitate",
+ "responseTime": 81,
+ "totalResults": 5,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "6175d737-8107-4db2-9378-f4b3b3065120",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 28.956482,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "RETINYL PALMITATE/CARROT POLYPEPTIDE"
+    ],
+    "otherRestrictions": [
+     "ban substances that deplete the ozone layer"
+    ],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Retinyl Palmitate/Carrot Polypeptide is the reaction product of Retinyl Palmitate with the polypeptides derived from Daucus Carota Sativa (Carrot) Root Powder"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "FD2607DA261C0950AD094E765CFD41EB"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "-"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "RETINYL PALMITATE/CARROT POLYPEPTIDE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "-"
+    ],
+    "substanceId": [
+     "83216"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:40:11.107+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:40:11.074+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "6175d737-8107-4db2-9378-f4b3b3065120. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "c1eeff5a-b165-430b-838f-1e48289cf792",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 27.272297,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "RETINYL PALMITATE"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [
+     "https://ec.europa.eu/health/sites/health/files/scientific_committees/consumer_safety/docs/sccs_o_199.pdf"
+    ],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [
+     "Retinol, hexadecanoate"
+    ],
+    "sccsOpinion": [
+     "OPINION ON Vitamin A (Retinol, Retinyl Acetate, Retinyl Palmitate)"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Retinyl Palmitate is the ester of Retinol and palmitic acid."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "B524A97DAD4DB7E71AE67B2EC0156BD7"
+    ],
+    "cosmeticRestriction": [
+     "III/376"
+    ],
+    "ecNo": [
+     "201-228-5"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "104250"
+    ],
+    "inciName": [
+     "RETINYL PALMITATE"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "79-81-2"
+    ],
+    "substanceId": [
+     "37482"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "c1eeff5a-b165-430b-838f-1e48289cf792"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING - MISCELLANEOUS"
+    ],
+    "esDA_IngestDate": [
+     "2025-03-11T09:16:06.326+0100"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2025-03-11T09:16:06.319+0100"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "c1eeff5a-b165-430b-838f-1e48289cf792. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "42f94156-c2b6-4827-b9c0-482fa777a497",
+   "url": "urn:test",
+   "contentType": "application/octet-stream",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 25.903522,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "Lactobacillus/Niacinamide/Retinyl Palmitate/Rice Bran Ferment Filtrate"
+    ],
+    "refNo": [],
+    "otherRestrictions": [],
+    "note": [],
+    "sccsOpinionUrls": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "other": [],
+    "innName": [],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Lactobacillus/Niacinamide/Retinyl Palmitate/Rice Bran Ferment Filtrate is a filtrate of the product obtained by the fermentation of Oryza Sativa (Rice) Bran, Niacinamide, and Retinyl Palmitate by the microorganism, Lactobacillus."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "0084303b-57eb-4429-bc08-e9939393efdd"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "inciName": [
+     "LACTOBACILLUS/NIACINAMIDE/RETINYL PALMITATE/RICE BRAN FERMENT FILTRATE"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "106057"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "REFERENCE": [
+     "42f94156-c2b6-4827-b9c0-482fa777a497"
+    ],
+    "productTypeBodyParts": [],
+    "annexNo": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "application/octet-stream"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING - EMOLLIENT",
+     "SKIN CONDITIONING - HUMECTANT"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-06-17T18:14:05.086+0200"
+    ],
+    "esDA_IngestDate": [
+     "2026-06-17T18:14:05.086+0200"
+    ],
+    "currentVersion": [],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2026-06-17T18:14:05.064+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "42f94156-c2b6-4827-b9c0-482fa777a497. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "86896d58-f20f-4c8e-9339-627e0d850838",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 5.2904243,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "DEFINED CELL CULTURE MEDIA 6"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Defined Cell Culture Media 6 is a cell culture phase consisting of: 1,4-diaminobutane HCl, adenine sulfate salt, Adenosine Phosphate, Alanine, Ammonium Molybdate, Ammonium Vanadate, Arginine HCl, Ascorbic Acid, Asparagine, Aspartic Acid, Biotin, Calcium Chloride, Choline Chloride, Copper Sulfate, Cyanocobalamin, Cysteine HC, cystine HCl, deoxyribose, Disodium Adenosine Phosphate, Disodium Adenosine Triphosphate, Ferrous Sulfate, Folic Acid, Glucose, Glutamic Acid, Glutamine, Glutathione, Glycine, Guanine, Histidine HCl, Inositol, Isoleucine, Leucine, Linoleic Acid, Linolenic Acid, Lysine HCl, Magnesium Chloride, Manganese Chloride, Methionine, Niacinamide, Oleic Acid, Palmitic Acid , palmitoleic acid, Pantothenic Acid, Phenylalanine, Potassium Chloride, Proline, Pyridoxal 5-Phosphate, Pyridoxine HCl, Pyruvic Acid, Retinyl Acetate, Riboflavin, Ribose , Serine, Sodium Acetate, Sodium Chloride, sodium selenite, Sodium Tocopheryl Phosphate, Stannous Chloride, Stearic Acid, Thioctic Acid, Threonine, thyamine HCl, Thymidine, Thymine, Tryptophan, Tyrosine, Uracil, Valine, xanthine sodium salt, and Zinc Acetate."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "A4A6C6DE2484DF847402CF7C3D90E34E"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "DEFINED CELL CULTURE MEDIA 6"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "89690"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:39:55.177+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:39:55.149+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "86896d58-f20f-4c8e-9339-627e0d850838. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "0485209c-ed15-4827-a986-6f097b9b358b",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 4.1167803,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "DEFINED CELL CULTURE MEDIA 5"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Defined Cell Culture Media 5 is a cell culture phase consisting of: 1,4-diaminobutane HCl, adenine sulfate salt, Alanine (q.v.), Ammonium Molybdate(q.v.), Ammonium Vanadate(q.v.), Arginine HCl(q.v.), Ascorbic Acid(q.v.), Asparagine(q.v.), Aspartic Acid(q.v.), Biotin(q.v.), Calcium Chloride(q.v.), Choline Chloride(q.v.), Copper Sulfate(q.v.), Cyanocobalamin(q.v.), cysteine HCl, cystine HCl, deoxyribose, Disodium Adenosine Phosphate(q.v.), Disodium Adenosine Triphosphate(q.v.), Ferrous Sulfate(q.v.), Folic Acid(q.v.), Glucose(q.v.), Glutamic Acid(q.v.), Glutamine(q.v.), Glutathione(q.v.), Glycine(q.v.), Guanine(q.v.), Histidine HCl(q.v.), Inositol(q.v.), Isoleucine(q.v.), Lactose(q.v.), Leucine(q.v.), Linoleic Acid(q.v.), Linolenic Acid(q.v.), Lysine HCl(q.v.), Magnesium Chloride(q.v.), Manganese Chloride(q.v.), Methionine(q.v.), Niacinamide(q.v.), Oleic Acid(q.v.), Orotic Acid(q.v.), Palmitic Acid(q.v.), palmitoleic acid, Pantothenic Acid(q.v.), Phenylalanine(q.v.), Potassium Chloride(q.v.), Proline(q.v.), Pyridoxal 5-Phosphate(q.v.), Pyridoxine HCl(q.v.), Pyruvic Acid (q.v.), Retinyl Acetate(q.v.), Riboflavin(q.v.), Ribose(q.v.), Serine(q.v.), Sodium Acetate(q.v.), Sodium Chloride(q.v.), sodium selenite, Sodium Tocopheryl Phosphate(q.v.), Stannous Chloride(q.v.), Stearic Acid(q.v.), Thioctic Acid(q.v.), Threonine(q.v.), thyamine HCl, Thymidine(q.v.), Thymine(q.v.), Tryptophan(q.v.), Tyrosine(q.v.), Uracil(q.v.), Valine(q.v.), xanthine sodium salt, and Zinc Acetate(q.v.)."
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "FF366D7FF00731D0602345154F911A8C"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [],
+    "maximumConcentration": [],
+    "identifiedIngredient": [],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "DEFINED CELL CULTURE MEDIA 5"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [],
+    "substanceId": [
+     "89689"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "SKIN CONDITIONING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T16:34:42.228+0200"
+    ],
+    "currentVersion": [],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T16:34:42.205+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "0485209c-ed15-4827-a986-6f097b9b358b. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

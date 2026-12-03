@@ -1,0 +1,142 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+ "responseTime": 85,
+ "totalResults": 1,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "cy",
+  "probability": 0.9999965514920292
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "a348f543-552b-4aec-96b1-6ac8a2cf1644",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 57.003006,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Benzoic Acid, 2-[4-(Diethylamino)-2-Hydroxybenzoyl]-, Hexyl Ester"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Diethylamino Hydroxybenzoyl Hexyl Benzoate is the organic compound that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "5D42506D6C6396ED4224799B11E9041E"
+    ],
+    "cosmeticRestriction": [
+     "VI/28"
+    ],
+    "ecNo": [
+     "443-860-6"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "28833",
+     "82124"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "302776-68-7"
+    ],
+    "substanceId": [
+     "38990"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "LIGHT STABILIZER",
+     "UV ABSORBER",
+     "UV FILTER"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T14:21:07.482+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T14:21:07.368+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "a348f543-552b-4aec-96b1-6ac8a2cf1644. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,354 @@
+{
+ "apiVersion": "2.160",
+ "terms": "Potassium Borate",
+ "responseTime": 95,
+ "totalResults": 2,
+ "pageNumber": 1,
+ "pageSize": 10,
+ "sort": "relevance",
+ "queryLanguage": {
+  "language": "en",
+  "probability": 0.0
+ },
+ "bestBets": [],
+ "results": [
+  {
+   "apiVersion": "2.160",
+   "reference": "979d31b7-57f0-4c76-a95f-aa59013a2c61",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 26.870888,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [
+     "POTASSIUM BORATE"
+    ],
+    "otherRestrictions": [],
+    "note": [],
+    "refNo": [],
+    "sccsOpinionUrls": [
+     "http://ec.europa.eu/health/ph_risk/committees/sccp/docshtml/sccp_out40_en.htm",
+     "http://ec.europa.eu/health/scientific_committees/consumer_safety/docs/sccs_o_031.pdf"
+    ],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "ingredient"
+    ],
+    "chemicalName": [
+     "Dipotassium tetraborate"
+    ],
+    "sccsOpinion": [
+     "Opinion on Boric acid, Borates and Tetraborates",
+     "Opinion on Sodium Perborate and Perboric Acid"
+    ],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [
+     "Potassium Borate is the inorganic salt that conforms to the formula:"
+    ],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "C5F8046B634BA381F8BE7D1277FA8158"
+    ],
+    "cosmeticRestriction": [
+     "II/1396"
+    ],
+    "ecNo": [
+     "215-575-5"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "97717",
+     "97945"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "POTASSIUM BORATE"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "1332-77-0"
+    ],
+    "substanceId": [
+     "36937"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [],
+    "productTypeBodyParts": [],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [
+     "BUFFERING"
+    ],
+    "esDA_IngestDate": [
+     "2023-05-22T13:00:08.471+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-22T13:00:08.406+0200"
+    ],
+    "refNo_digit": [],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "979d31b7-57f0-4c76-a95f-aa59013a2c61. Available at: urn:test"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "551172b9-4dbf-4b2c-96a8-4bb613b2a7a0",
+   "url": "urn:test",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "Growth Cosmetic Ingredients and Substances",
+   "database": "GROWTH_COSING",
+   "summary": "",
+   "weight": 6.637779,
+   "content": "",
+   "accessRestriction": false,
+   "checksum": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "metadata": {
+    "nameOfCommonIngredientsGlossary": [],
+    "otherRestrictions": [
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "as a constituent of other substances, or in mixtures, in concentrations equal to, or greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be placed on the market, or used, as substance or in mixtures in concentrations equal to ot greater than 0.1% by weight",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "Shall not be used as propellant in aerosols for any use. Aerosols dispenser containing the substance as propellant shall not be placed on the market",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>",
+     "<empty>"
+    ],
+    "note": [],
+    "refNo": [
+     "1396"
+    ],
+    "sccsOpinionUrls": [],
+    "innName": [],
+    "other": [],
+    "itemType": [
+     "substance"
+    ],
+    "es_SortDate": [
+     "2019-12-13T00:00:00.000+0100"
+    ],
+    "chemicalName": [
+     "NA"
+    ],
+    "sccsOpinion": [],
+    "refNo_letter": [],
+    "language": [
+     "en"
+    ],
+    "chemicalDescription": [],
+    "esST_checksum": [
+     "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    ],
+    "reference": [
+     "3270AA57F2F87867A935A0AD119FE452"
+    ],
+    "cosmeticRestriction": [],
+    "ecNo": [
+     "234-541-0 [1]/ 234-541-0 [2]/ 233-829-3 [3]/ 268-109-8 [4]/ 603-184-6 [5]/ -[6]/ 215-566-6 [7]/ 215-540-4 [8]/ 235-541-3 [9]/ 237-560-2 [10]/ 215-540-4 [11]/ 215-540-4 [12]"
+    ],
+    "maximumConcentration": [],
+    "identifiedIngredient": [
+     "35181",
+     "35377",
+     "36529",
+     "36937",
+     "37742",
+     "38025",
+     "38754",
+     "38952",
+     "55180",
+     "59028",
+     "59078",
+     "59121",
+     "85162"
+    ],
+    "officialJournalPublication": [
+     "Y"
+    ],
+    "inciName": [
+     "Borates, tetraborates, octaborates and boric acid salts and esters, including:\r\nDisodium octaborate anhydrous [1]\r\nDisodium octaborate tetrahydrate [2]\r\n2-Aminoethanol, monoester with boric acid [3]\r\n2-Hydroxypropyl ammonium dihydrogen orthoborate [4]\r\nPotassium borate, boric acid potassium salt [5]\r\nTrioctyldodecyl borate [6]\r\nZinc borate [7]\r\nSodium borate, disodium tetraborate anhydrous; boric acid, sodium salt [8]\r\nTetraboron disodium heptaoxide, hydrate [9]\r\nOrthoboric acid, sodium salt [10]\r\nDisodium tetraborate decahydrate; borax decahydrate [11]\r\nDisodium tetraborate pentahydrate; borax pentahydrate [12]"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "casNo": [
+     "12008-41-2 [1]/ 12280-03-4 [2]/ 10377-81-8 [3]/ 68003-13-4 [4]/ 12712-38-8 [5]/  -[6]/ 1332-07-6 [7]/ 1330-43-4 [8]/  12267-73-1 [9]/  13840-56-7 [10]/ 1303-96-4 [11]/  12179-04-3 [12]"
+    ],
+    "substanceId": [
+     "97717"
+    ],
+    "DATASOURCE": [
+     "GROWTH_COSING"
+    ],
+    "annexNo": [
+     "II"
+    ],
+    "productTypeBodyParts": [],
+    "publicationDate": [
+     "2019-12-13T00:00:00.000+0100"
+    ],
+    "phEurName": [],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "otherRegulations": [],
+    "classificationInformation": [
+     "[]"
+    ],
+    "functionName": [],
+    "esDA_IngestDate": [
+     "2023-05-10T16:27:42.214+0200"
+    ],
+    "currentVersion": [
+     "1"
+    ],
+    "corporate-search-version": [
+     "102"
+    ],
+    "url": [
+     "urn:test"
+    ],
+    "esST_URL": [
+     "urn:test"
+    ],
+    "esDA_QueueDate": [
+     "2023-05-10T16:27:42.169+0200"
+    ],
+    "refNo_digit": [
+     "1396"
+    ],
+    "colour": [],
+    "datasource": [
+     "GROWTH_COSING"
+    ],
+    "wordingOfConditions": [],
+    "inciUsaName": [],
+    "relatedRegulations": [
+     "(EU) 2019/1966"
+    ],
+    "perfuming": [
+     "N"
+    ],
+    "status": [
+     "Active"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "551172b9-4dbf-4b2c-96a8-4bb613b2a7a0. Available at: urn:test"
+  }
+ ],
+ "warnings": []
+}
