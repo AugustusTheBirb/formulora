@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-03T00:00:00Z",
+  "_fixture": "FIXTURE DATA for backend development only. Dates approximate, quotes are placeholders (not verbatim). Replaced automatically by data/substances.json from branch data-pipeline.",
+  "substances": [
+    {"id": "trimethylbenzoyl-diphenylphosphine-oxide", "name": "Trimethylbenzoyl diphenylphosphine oxide", "inci_names": ["Trimethylbenzoyl Diphenylphosphine Oxide"], "synonyms": ["TPO", "Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide"],
+     "cas": ["75980-60-8"], "ec": ["278-355-8"], "hazard_class": "Repr. 1B (adopted)", "cosmetic_uses": "Photoinitiator in UV/gel nail polish", "current_eu_status": "banned", "annex_entry": "Annex II (fixture)",
+     "pipeline": [
+       {"stage": "rac_opinion", "date": "2021-09-17", "detail": "RAC agreed classification Repr. 1B.", "source_url": "https://echa.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "clp_atp_adopted", "date": "2023-08-29", "detail": "ATP 21 adopted.", "source_url": "https://eur-lex.europa.eu/eli/reg_del/2024/197/oj", "quote": "FIXTURE placeholder quote"},
+       {"stage": "omnibus_adopted", "date": "2025-05-07", "detail": "Omnibus VII adopted.", "source_url": "https://eur-lex.europa.eu/eli/reg/2025/877/oj", "quote": "FIXTURE placeholder quote"},
+       {"stage": "ban_applies", "date": "2025-09-01", "detail": "Ban applies.", "source_url": "https://eur-lex.europa.eu/eli/reg/2025/877/oj", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "fixture-pipeline-rac", "name": "Fixture ingredient (RAC opinion stage)", "inci_names": ["Fixture Rac Ester"], "synonyms": ["FRE-1"],
+     "cas": ["111-11-1"], "ec": [], "hazard_class": "Repr. 1B (proposed)", "cosmetic_uses": "Illustrative: emollient", "current_eu_status": "allowed", "annex_entry": null,
+     "pipeline": [
+       {"stage": "rac_opinion", "date": "2025-06-12", "detail": "RAC agreed Repr. 1B (fixture).", "source_url": "https://echa.europa.eu/", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "fixture-pipeline-atp", "name": "Fixture ingredient (ATP adopted stage)", "inci_names": ["Fixture Atp Glycol"], "synonyms": [],
+     "cas": ["222-22-2"], "ec": [], "hazard_class": "Carc. 1B (adopted)", "cosmetic_uses": "Illustrative: solvent", "current_eu_status": "allowed", "annex_entry": null,
+     "pipeline": [
+       {"stage": "rac_opinion", "date": "2023-12-01", "detail": "RAC agreed Carc. 1B (fixture).", "source_url": "https://echa.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "clp_atp_adopted", "date": "2025-08-20", "detail": "ATP adopted (fixture).", "source_url": "https://eur-lex.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "clp_atp_applies", "date": "2027-03-01", "detail": "Classification applies (fixture).", "source_url": "https://eur-lex.europa.eu/", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "fixture-pipeline-sccs", "name": "Fixture ingredient (SCCS opinion stage)", "inci_names": ["Fixture Sccs Salicylate"], "synonyms": [],
+     "cas": ["333-33-3"], "ec": [], "hazard_class": null, "cosmetic_uses": "Illustrative: UV filter", "current_eu_status": "restricted", "annex_entry": "Annex VI (fixture)",
+     "pipeline": [
+       {"stage": "sccs_opinion", "date": "2025-10-01", "detail": "SCCS final opinion: not safe above 0.5% (fixture).", "source_url": "https://health.ec.europa.eu/", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "fixture-pipeline-omnibus", "name": "Fixture ingredient (Omnibus adopted)", "inci_names": ["Fixture Omnibus Amine"], "synonyms": [],
+     "cas": ["444-44-4"], "ec": [], "hazard_class": "Muta. 1B (adopted)", "cosmetic_uses": "Illustrative: hair dye precursor", "current_eu_status": "allowed", "annex_entry": null,
+     "pipeline": [
+       {"stage": "rac_opinion", "date": "2023-03-01", "detail": "RAC opinion (fixture).", "source_url": "https://echa.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "omnibus_adopted", "date": "2026-10-01", "detail": "Omnibus adopted (fixture).", "source_url": "https://eur-lex.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "ban_applies", "date": "2027-05-01", "detail": "Ban applies (fixture).", "source_url": "https://eur-lex.europa.eu/", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "zinc-pyrithione", "name": "Zinc pyrithione", "inci_names": ["Zinc Pyrithione"], "synonyms": ["ZPT", "Pyrithione zinc"],
+     "cas": ["13463-41-7"], "ec": ["236-671-3"], "hazard_class": "Repr. 1B (adopted)", "cosmetic_uses": "Anti-dandruff shampoo", "current_eu_status": "banned", "annex_entry": "Annex II (fixture)",
+     "pipeline": [
+       {"stage": "rac_opinion", "date": "2018-09-20", "detail": "RAC opinion (fixture).", "source_url": "https://echa.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "ban_applies", "date": "2022-03-01", "detail": "Ban applies.", "source_url": "https://eur-lex.europa.eu/eli/reg/2021/1902/oj", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "retinol", "name": "Retinol", "inci_names": ["Retinol", "Retinyl Acetate", "Retinyl Palmitate"], "synonyms": ["Vitamin A"],
+     "cas": ["68-26-8", "127-47-9", "79-81-2"], "ec": [], "hazard_class": null, "cosmetic_uses": "Anti-ageing creams", "current_eu_status": "restricted", "annex_entry": "Annex III (fixture)",
+     "pipeline": [
+       {"stage": "sccs_opinion", "date": "2022-10-26", "detail": "SCCS final opinion (fixture).", "source_url": "https://health.ec.europa.eu/", "quote": "FIXTURE placeholder quote"},
+       {"stage": "omnibus_adopted", "date": "2024-04-03", "detail": "Reg 2024/996 adopted.", "source_url": "https://eur-lex.europa.eu/eli/reg/2024/996/oj", "quote": "FIXTURE placeholder quote"},
+       {"stage": "ban_applies", "date": "2025-11-01", "detail": "Restriction applies.", "source_url": "https://eur-lex.europa.eu/eli/reg/2024/996/oj", "quote": "FIXTURE placeholder quote"}]},
+    {"id": "titanium-dioxide", "name": "Titanium dioxide", "inci_names": ["Titanium Dioxide", "CI 77891"], "synonyms": ["TiO2"],
+     "cas": ["13463-67-7"], "ec": ["236-675-5"], "hazard_class": "Carc. 2 (inhalation; annulled by CJEU)", "cosmetic_uses": "White pigment, UV filter", "current_eu_status": "restricted", "annex_entry": "Annex IV/VI (fixture)",
+     "pipeline": []}
+  ]
+}

@@ -1,0 +1,105 @@
+"""Backtest: pretend it is `as_of`, forecast every historical substance using only what was
+knowable then, and score against what actually happened afterwards."""
+from __future__ import annotations
+
+from datetime import date
+
+from .forecast import (BAN_OUTCOMES, HORIZONS, LeadModel, add_months, forecast, known_stages,
+                       months_between, parse_date, stages_from_event)
+
+BINS = [(0.0, 0.1), (0.1, 0.3), (0.3, 0.5), (0.5, 0.7), (0.7, 0.9), (0.9, 1.0001)]
+
+
+def run_backtest(events: list[dict], as_of: date, today: date | None = None, threshold: float = 0.5) -> dict:
+    today = today or date.today()
+    # Model trained ONLY on events resolved by as_of, using only their stage dates <= as_of.
+    model = LeadModel.from_history(events, as_of=as_of)
+    rows = []
+    for ev in events:
+        st = stages_from_event(ev)
+        if not st:
+            continue
+        is_ban = (ev.get("outcome") or "").lower() in BAN_OUTCOMES
+        ban_d = st.get("ban_applies") if is_ban else None
+        if is_ban and ban_d is None:
+            continue
+        resolved = ban_d if is_ban else max(st.values())
+        if resolved <= as_of:
+            continue                                   # already resolved -> in training set, not a prediction
+        visible = known_stages(st, as_of)              # LEAKAGE GATE
+        fc = forecast(visible, as_of, model, route=ev.get("route"))
+        row = {"substance_id": ev.get("substance_id"), "name": ev.get("name"), "route": ev.get("route"),
+               "outcome": ev.get("outcome"), "act": ev.get("act"),
+               "actual_ban_date": ban_d.isoformat() if ban_d else None,
+               "visible_stages": {k: v.isoformat() for k, v in sorted(visible.items(), key=lambda x: x[1])},
+               "stage": fc["stage"], "p_ban_12m": fc["p_ban_12m"], "p_ban_24m": fc["p_ban_24m"],
+               "p_ban_36m": fc["p_ban_36m"], "expected_date": fc["expected_date"],
+               "interval_80": fc["interval_80"], "risk": fc["risk"], "method": fc["method"],
+               "reason": fc["reason"]}
+        for h in HORIZONS:
+            # history events are resolved (ban date fixed in an adopted act, or exemption), so the
+            # outcome at every horizon is determined even when as_of + h is after today.
+            row[f"actual_{h}m"] = bool(ban_d and as_of < ban_d <= add_months(as_of, h))
+        if ban_d and fc["expected_date"]:
+            exp = parse_date(fc["expected_date"])
+            row["date_error_months"] = round(months_between(ban_d, exp), 1)
+            lo, hi = (parse_date(x) for x in fc["interval_80"])
+            row["in_interval_80"] = bool(lo <= ban_d.replace(day=1) <= hi)
+        rows.append(row)
+
+    metrics = {}
+    for h in HORIZONS:
+        obs = [r for r in rows if r[f"actual_{h}m"] is not None]
+        if not obs:
+            metrics[f"{h}m"] = {"n": 0, "note": "horizon extends past today; not yet observable"}
+            continue
+        ps = [r[f"p_ban_{h}m"] for r in obs]
+        ys = [1.0 if r[f"actual_{h}m"] else 0.0 for r in obs]
+        n = len(obs)
+        brier = sum((p - y) ** 2 for p, y in zip(ps, ys)) / n
+        base = sum(ys) / n
+        brier_clim = sum((base - y) ** 2 for y in ys) / n
+        pos = [(p, y) for p, y in zip(ps, ys) if y == 1]
+        hits = sum(1 for p, y in pos if p >= threshold)
+        fa = sum(1 for p, y in zip(ps, ys) if y == 0 and p >= threshold)
+        calib = []
+        for lo, hi in BINS:
+            b = [(p, y) for p, y in zip(ps, ys) if lo <= p < hi]
+            if b:
+                calib.append({"bin": f"{lo:.1f}-{min(hi, 1):.1f}", "n": len(b),
+                              "mean_predicted": round(sum(p for p, _ in b) / len(b), 3),
+                              "observed_rate": round(sum(y for _, y in b) / len(b), 3)})
+        metrics[f"{h}m"] = {
+            "n": n, "n_banned": len(pos), "base_rate": round(base, 3),
+            "hits": hits, "misses": len(pos) - hits, "false_alarms": fa,
+            "hit_rate": round(hits / len(pos), 3) if pos else None,
+            "precision": round(hits / (hits + fa), 3) if (hits + fa) else None,
+            "brier": round(brier, 4), "brier_climatology": round(brier_clim, 4),
+            "brier_skill": round(1 - brier / brier_clim, 3) if brier_clim > 0 else None,
+            "calibration": calib}
+
+    banned = [r for r in rows if r.get("date_error_months") is not None]
+    date_acc = ({"n": len(banned),
+                 "median_abs_error_months": round(sorted(abs(r["date_error_months"]) for r in banned)[len(banned) // 2], 1),
+                 "coverage_80": round(sum(r["in_interval_80"] for r in banned) / len(banned), 3)} if banned else None)
+
+    headline = [r for r in rows if (r.get("act") and "Omnibus VIII" in r["act"]) or r["actual_ban_date"] == "2026-05-01"]
+    hl = None
+    if headline:
+        hl = {"case": "Omnibus VIII bans applying 1 May 2026",
+              "n": len(headline),
+              "flagged_likely_or_imminent": sum(r["risk"] in ("likely", "imminent") for r in headline),
+              "mean_p_ban_24m": round(sum(r["p_ban_24m"] for r in headline) / len(headline), 3),
+              "mean_p_ban_36m": round(sum(r["p_ban_36m"] for r in headline) / len(headline), 3),
+              "substances": [{k: r[k] for k in ("name", "stage", "p_ban_24m", "p_ban_36m", "expected_date",
+                                               "interval_80", "actual_ban_date")} for r in headline]}
+
+    return {"as_of": as_of.isoformat(), "evaluated_on": today.isoformat(), "threshold": threshold,
+            "model": {"trained_on": model.source, "n_training_events": model.n_events},
+            "n_predictions": len(rows), "metrics": metrics, "date_accuracy": date_acc, "headline": hl,
+            "predictions": sorted(rows, key=lambda r: -r["p_ban_24m"]),
+            "caveats": [
+                "history.json contains substances that were eventually regulated (plus known exemptions); "
+                "substances that stalled are under-represented, so precision is optimistic.",
+                "Lead times are fitted only on events resolved by as_of (short-lead bias when few are resolved).",
+                "Applies-dates count as known from the adoption date of the act that fixes them."]}
