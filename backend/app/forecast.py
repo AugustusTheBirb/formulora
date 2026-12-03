@@ -139,7 +139,11 @@ PRIOR_Q = {
 PRIOR_Q_STRENGTH = 4.0      # Beta prior pseudo-observations
 PRIOR_LEAD_STRENGTH = 3.0   # log-normal prior pseudo-observations
 EMPIRICAL_MIN_N = 10
-ROUTE_MIN_N = 3
+NO_PRECEDENT_Q = 0.30      # explicit low prior for routes with no resolved history (e.g. biocides)
+# Risk buckets: derived from probabilities only
+RISK_IMMINENT_P12 = 0.8    # or a legally fixed date
+RISK_LIKELY_P36 = 0.5
+RISK_WATCH_P36 = 0.1
 
 
 # ------------------------------------------------------------------ date helpers
@@ -298,6 +302,8 @@ class LeadModel:
         self.stats: dict[tuple[str, str], StageStats] = {}
         self.n_events = 0
         self.n_non_ban_events = 0
+        self.route_events: dict[str, int] = {}
+        self.route_non_bans: dict[str, int] = {}
         self.align_hits = 0     # ban_applies within ALIGN_TOL_DAYS of clp_atp_applies
         self.align_n = 0
         self.source = "priors"
@@ -330,6 +336,8 @@ class LeadModel:
                 m.align_n += 1
                 m.align_hits += abs((st["ban_applies"] - st["clp_atp_applies"]).days) <= ALIGN_TOL_DAYS
             route = ev.get("route") or infer_route(st)
+            m.route_events[route] = m.route_events.get(route, 0) + 1
+            m.route_non_bans[route] = m.route_non_bans.get(route, 0) + (0 if is_ban else 1)
             for s, d in st.items():
                 if s in NON_ANCHOR or (as_of is not None and d > as_of):
                     continue
@@ -402,13 +410,17 @@ class LeadModel:
         return m
 
     def _stats_for(self, route: str, stage: str) -> tuple[StageStats, str]:
+        """Route-specific statistics only: never pool other routes' cases into a claim about this one.
+        (lead_times.json without per-route keys is the one exception: its "*" entries are all we have.)"""
         ss = self.stats.get((route, stage))
-        if ss and (ss.bans + ss.non_bans) >= ROUTE_MIN_N:
+        if ss and (ss.bans + ss.non_bans) > 0:
             return ss, route
-        pooled = self.stats.get(("*", stage))
-        if pooled and (pooled.bans + pooled.non_bans) > 0:
-            return pooled, "all routes"
+        if self.source == "lead_times.json" and self.stats.get(("*", stage)):
+            return self.stats[("*", stage)], "all routes"
         return StageStats(), "prior"
+
+    def has_precedent(self, route: str) -> bool:
+        return self.route_events.get(route, 0) > 0 or self.source in ("lead_times.json", "priors")
 
     def params(self, route: str, stage: str) -> dict:
         key = (route, stage)
@@ -417,19 +429,21 @@ class LeadModel:
         ss, scope = self._stats_for(route, LEAD_CANON.get(stage, stage))
         stage = LEAD_CANON.get(stage, stage)
         a0 = PRIOR_Q.get(stage, 0.6) * PRIOR_Q_STRENGTH
-        # history.json may contain only realised bans (no stalled/exempted cases). Then outcome counts
-        # carry no information about P(ban) (pure selection), so q stays at the documented prior.
-        outcome_informative = self.n_non_ban_events > 0 or self.source == "lead_times.json"
-        if outcome_informative:
+        precedent = self.has_precedent(route)
+        # Outcome counts are informative only if this route's history contains non-ban outcomes
+        # (exemptions etc.); a history of realised bans alone is pure selection.
+        outcome_informative = self.route_non_bans.get(route, 0) > 0 or self.source == "lead_times.json"
+        if not precedent:
+            q = min(PRIOR_Q.get(stage, 0.6), NO_PRECEDENT_Q)
+        elif outcome_informative:
             q = (a0 + ss.bans) / (PRIOR_Q_STRENGTH + ss.bans + ss.non_bans)
         else:
             q = PRIOR_Q.get(stage, 0.6)
         dist = fit_lead(ss.leads, stage)
-        out = {"q": q, "dist": dist, "n_cases": len(ss.leads), "n_bans": ss.bans,
+        out = {"q": q, "dist": dist, "n_cases": len(ss.leads), "n_bans": ss.bans, "precedent": precedent,
                "n_non_bans": ss.non_bans, "scope": scope, "q_from_data": outcome_informative and (ss.bans + ss.non_bans) > 0}
         self._cache[key] = out
         return out
-
 
     def alignment(self) -> tuple[float, int]:
         """P(ban applies on the CLP applicability date), Beta(4,1)-smoothed (Art. 15 practice since 2019)."""
@@ -447,12 +461,13 @@ def _normal_scores(n: int) -> list[float]:
 HORIZONS = (12, 24, 36)
 
 
-def risk_bucket(p12: float, p24: float, p36: float, has_stage: bool) -> str:
-    if p12 >= 0.5:
+def risk_bucket(p12: float, p24: float, p36: float, legally_fixed: bool = False) -> str:
+    """Bucket from probabilities only (documented thresholds)."""
+    if legally_fixed or p12 >= RISK_IMMINENT_P12:
         return "imminent"
-    if p36 >= 0.5 or p24 >= 0.4:
+    if p36 >= RISK_LIKELY_P36:
         return "likely"
-    if has_stage:
+    if p36 >= RISK_WATCH_P36:
         return "watch"
     return "none"
 
@@ -485,7 +500,7 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
         return {**base, "stage": "ban_applies" if already else latest,
                 "stage_date": stages[latest].isoformat(), **ps,
                 "expected_date": ym(d), "expected_ban_date": ym(d), "interval_80": [ym(d), ym(d)],
-                "risk": "imminent" if ps["p_ban_12m"] >= 0.5 else "likely",
+                "risk": risk_bucket(0, 0, 0, legally_fixed=True),
                 "method": "legally_fixed", "in_force": already, "reason": reason,
                 "next_signal": "None needed: date is fixed. Reformulate and clear stock before it." if not already
                 else "Already in force: products must not be placed on the EU market."}
@@ -546,24 +561,32 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
 
     # explanation
     n = p["n_cases"]
-    if n:
+    if not p["precedent"]:
+        lead_txt = (f"no historical precedent for this route ({route}) in the history data, so an explicit "
+                    f"low prior is used (P(ban) {q:.0%}, median {PRIOR_LEAD.get(LEAD_CANON.get(s, s), (36,))[0]} months)")
+    elif n:
         smp = dist.samples
         lead_txt = (f"in {n} past case{'s' if n != 1 else ''} ({p['scope']}) the ban applied a median "
                     f"{_median(smp):.0f} months after the {STAGE_SHORT[s]} (range {min(smp):.0f}–{max(smp):.0f})")
     else:
         lead_txt = (f"no resolved historical cases yet, so a documented prior is used "
                     f"(median {PRIOR_LEAD.get(s, (36,))[0]} months from {STAGE_SHORT[s]} to ban)")
-    outcome_txt = (f"; {q:.0%} of substances at this stage ended in a ban/restriction" if p.get("q_from_data")
+    outcome_txt = ("" if not p["precedent"] else
+                   f"; {q:.0%} of substances at this stage ended in a ban/restriction" if p.get("q_from_data")
                    else f"; prior probability that this stage ends in a ban/restriction: {q:.0%}")
     overdue = (" It is already later than usual for this stage, which lowers confidence."
                if 1.0 - Fe < 0.2 and point is None else "")
     reason = (f"{STAGE_LABEL[s][0].upper()}{STAGE_LABEL[s][1:]} on {d_s.isoformat()}; {lead_txt}{outcome_txt}."
-              f"{point_txt} Expected around {ym(exp_d)} (80%: {ym(lo_d)} to {ym(hi_d)}).{overdue}{hazard_note}")
+              f"{point_txt} Expected around {ym(exp_d)} if it happens (80%: {ym(lo_d)} to {ym(hi_d)}); "
+              f"P(ban within 36 months) = {probs['p_ban_36m']:.0%}.{overdue}{hazard_note}")
+    risk = risk_bucket(probs["p_ban_12m"], probs["p_ban_24m"], probs["p_ban_36m"])
+    if not p["precedent"] and risk in ("likely", "imminent"):
+        risk = "watch"     # no precedent for this route: never more than watch
 
     return {**base, "stage": s, "stage_date": d_s.isoformat(), **probs,
             "p_ban_eventual": round(q_post, 4),
             "expected_date": ym(exp_d), "expected_ban_date": ym(exp_d), "interval_80": [ym(lo_d), ym(hi_d)],
-            "risk": risk_bucket(probs["p_ban_12m"], probs["p_ban_24m"], probs["p_ban_36m"], True),
+            "risk": risk, "precedent": p["precedent"],
             "method": dist.kind + ("+point_mass" if point else ""), "n_cases": n, "months_since_stage": round(e, 1),
             "point_date": point.isoformat() if point else None, "point_weight": round(w, 3) if point else None,
             "reason": reason, "next_signal": NEXT_SIGNAL.get(s, "")}

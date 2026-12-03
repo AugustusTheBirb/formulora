@@ -45,6 +45,27 @@ def score(rows: list[dict], threshold: float) -> dict:
     return metrics
 
 
+def _sample_bias(events: list[dict], rows: list[dict], m: dict) -> dict:
+    realised = [e for e in events if not str(e.get("status") or "").startswith("pending")]
+    n_ban = sum((e.get("outcome") or "").lower() in BAN_OUTCOMES for e in realised)
+    n_neg = len(realised) - n_ban
+    share = n_ban / len(realised) if realised else None
+    m24 = m.get("24m", {})
+    fa = [r for r in rows if not r["legally_fixed"] and r["p_ban_24m"] >= 0.5 and not r["actual_24m"]]
+    fa_timing = sum(r["outcome"] in BAN_OUTCOMES for r in fa)
+    return {"n_history_events": len(realised), "n_ending_in_ban": n_ban, "n_negatives": n_neg,
+            "share_ending_in_ban": round(share, 3) if share is not None else None,
+            "negatives_are": "Art. 15 exemptions (CMR kept with limits instead of banned)",
+            "n_predictions_with_negative_outcome": sum(r["outcome"] not in BAN_OUTCOMES for r in rows),
+            "precision_24m": m24.get("precision"), "false_alarms_24m": len(fa),
+            "false_alarms_24m_ban_came_later": fa_timing,
+            "note": (f"{share:.0%} of the historical sample ended in a ban, because the history was built from adopted "
+                     "acts: substances that entered the pipeline and then stalled, or got a 'safe' SCCS opinion without "
+                     "any measure, are mostly missing. Precision here is therefore an upper bound; in the live "
+                     "pipeline more signals will fizzle out than this sample suggests. "
+                     f"Of {len(fa)} false alarms at 24 months, {fa_timing} were timing errors (the ban came, after the horizon).") if share is not None else None}
+
+
 def run_backtest(events: list[dict], as_of: date, today: date | None = None, threshold: float = 0.5) -> dict:
     today = today or date.today()
     # Model trained ONLY on events resolved by as_of, using only their stage dates <= as_of.
@@ -112,6 +133,7 @@ def run_backtest(events: list[dict], as_of: date, today: date | None = None, thr
             "metrics_forecast_only": metrics_forecast,   # excludes cases whose ban date was already set in law
             "metrics": metrics, "date_accuracy": date_acc, "headline": hl,
             "predictions": sorted(rows, key=lambda r: -r["p_ban_24m"]),
+            "sample": _sample_bias(events, rows, metrics_forecast),
             "caveats": [
                 "history.json contains substances that were eventually regulated (plus known exemptions); "
                 "substances that stalled are under-represented, so precision is optimistic.",

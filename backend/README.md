@@ -27,7 +27,7 @@ Data resolution per file (first hit wins): `$BANWATCH_SUBSTANCES|HISTORY|LEAD_TI
 5. Point masses: (a) CMR route with a known CLP applicability date: the ban applies on that date with the empirical alignment rate (127/127 in history); (b) a draft measure (WTO/committee) proposing or implying an application date: kept with prior weight 0.7.
 6. Expected date and 80% interval = quantiles 0.5 / 0.1 / 0.9 of `L | L > e` (conditional on a ban happening).
 7. A date fixed in an adopted act (`ban_applies` after Omnibus adoption, or step status `scheduled`) is legally set: p = 1 from that date. `estimated` steps are never treated as facts.
-8. Risk: imminent (p12 ≥ .5), likely (p36 ≥ .5 or p24 ≥ .4), watch (any pipeline signal), none.
+8. Risk from probabilities only: imminent (legally fixed date, or p12 ≥ .8), likely (p36 ≥ .5), watch (p36 ≥ .1), else none. Statistics are never pooled across routes; a route with no resolved history (e.g. biocides) gets an explicit low prior (P(ban) ≤ .30), says "no historical precedent for this route", and is capped at watch.
 9. Every forecast carries a plain-English reason naming the stage, n past cases, median and range of lead time, and the next signal to watch.
 10. The optional LLM layer (`backend/llm`, other branch) may shift live forecasts (±1 logit, clipped to [0.02, 0.98]); the backtest never uses it.
 
@@ -58,7 +58,7 @@ then scored against what happened: hit rate/precision at threshold 0.5, Brier vs
 80%-interval coverage, per-substance hits and misses, and a headline block for Omnibus VIII (bans applying 1 May 2026).
 `metrics_forecast_only` excludes cases whose date was already set in law. `pending*` events are skipped (outcome not realised).
 Leakage tests (`tests/test_backtest.py`) mutate every stage not knowable on `as_of` and assert predictions are unchanged.
-Caveat: history contains mostly substances that *were* banned, so precision and base rates are optimistic.
+Caveat: history contains mostly substances that *were* banned (96%; the only negatives are 6 Art. 15 exemptions), so precision is an upper bound. The `sample` block of the response reports this and splits false alarms into timing errors vs wrong substances. Outcome rates `q` are learned from data only for routes that contain negatives; otherwise the prior is used.
 
 ## API
 

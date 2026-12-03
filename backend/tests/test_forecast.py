@@ -135,3 +135,22 @@ def test_new_vocabulary_stages():
     assert st == {"bpc_opinion": date(2025, 1, 1)}
     f = forecast(st, date(2026, 1, 1), LeadModel())
     assert f["stage"] == "bpc_opinion" and f["p_ban_36m"] > 0
+
+
+def test_risk_bucket_from_probabilities_only():
+    from app.forecast import risk_bucket
+    assert risk_bucket(0.0, 0.027, 0.58) == "likely"
+    assert risk_bucket(0.0, 0.09, 0.09) == "none"
+    assert risk_bucket(0.0, 0.05, 0.2) == "watch"
+    assert risk_bucket(0.79, 0.9, 0.95) == "likely"
+    assert risk_bucket(0.8, 0.9, 0.95) == "imminent"
+    assert risk_bucket(0, 0, 0, legally_fixed=True) == "imminent"
+
+
+def test_no_cross_route_pooling_and_no_precedent_cap():
+    m = LeadModel.from_history(hist(20))            # only cmr_art15 history
+    f = forecast({"bpc_opinion": date(2026, 2, 23)}, date(2026, 12, 3), m, route="biocides")
+    assert "no historical precedent" in f["reason"] and "past case" not in f["reason"]
+    assert f["risk"] in ("none", "watch") and f["precedent"] is False
+    f2 = forecast({"rac_opinion": date(2024, 1, 1)}, date(2026, 12, 3), m, route="cmr_art15")
+    assert f2["precedent"] and "20 past cases (cmr_art15)" in f2["reason"] and "36 months" in f2["reason"]

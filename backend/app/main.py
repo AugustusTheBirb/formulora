@@ -109,7 +109,9 @@ async def apply_llm(sub: dict, base: dict, as_of: date) -> dict:
         k = f"p_ban_{h}m"
         if out.get(k) is not None:
             out[k] = round(min(P_CLIP[1], max(P_CLIP[0], float(out[k]))), 4)
-    out["risk"] = risk_bucket(out["p_ban_12m"], out["p_ban_24m"], out["p_ban_36m"], True)
+    out["risk"] = risk_bucket(out["p_ban_12m"], out["p_ban_24m"], out["p_ban_36m"])
+    if base.get("precedent") is False and out["risk"] in ("likely", "imminent"):
+        out["risk"] = "watch"
     out["statistical"] = {k: base.get(k) for k in ("p_ban_12m", "p_ban_24m", "p_ban_36m", "expected_date",
                                                      "interval_80", "risk", "reason")}
     out.setdefault("llm", {"applied": True})
