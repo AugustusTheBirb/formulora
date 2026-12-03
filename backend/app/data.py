@@ -17,10 +17,10 @@ BACKEND_DIR = Path(__file__).resolve().parent.parent
 REPO_DIR = BACKEND_DIR.parent
 FIXTURES = BACKEND_DIR / "fixtures"
 
-BRANCH_FOR = {
-    "substances.json": "data-pipeline",
-    "history.json": "data-history",
-    "lead_times.json": "data-history",
+BRANCH_FOR = {   # branches tried in order (agents sometimes commit to each other's branch)
+    "substances.json": ["data-pipeline", "data-history", "main"],
+    "history.json": ["data-history", "data-pipeline", "main"],
+    "lead_times.json": ["data-history", "data-pipeline", "main"],
 }
 
 
@@ -42,12 +42,13 @@ def load_json(name: str, use_git: bool = True) -> tuple[dict | None, str]:
     if p.exists():
         return json.loads(p.read_text()), str(p)
     if use_git and os.environ.get("BANWATCH_NO_GIT") != "1":
-        txt = _git_show(BRANCH_FOR[name], f"data/{name}")
-        if txt:
-            try:
-                return json.loads(txt), f"git:{BRANCH_FOR[name]}:data/{name}"
-            except json.JSONDecodeError:
-                pass
+        for br in BRANCH_FOR[name]:
+            txt = _git_show(br, f"data/{name}")
+            if txt:
+                try:
+                    return json.loads(txt), f"git:{br}:data/{name}"
+                except json.JSONDecodeError:
+                    pass
     p = FIXTURES / name
     if p.exists():
         return json.loads(p.read_text()), f"fixture:{p.name}"

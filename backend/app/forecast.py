@@ -23,13 +23,16 @@ DAYS_PER_MONTH = 30.4375
 # Canonical stages, ordered by how far along the pipeline they are (rank).
 STAGE_RANK = {
     "clh_intention": 1, "sccs_mandate": 1,
-    "clh_proposal": 2, "sccs_preliminary": 2,
-    "rac_opinion": 3, "sccs_final": 3,
+    "clh_proposal": 2, "sccs_preliminary": 2, "reach_annex_xv": 2,
+    "no_defence": 2.5,
+    "rac_opinion": 3, "sccs_final": 3, "reach_rac_opinion": 3,
+    "clp_atp_draft_notified": 3.5, "reach_seac_opinion": 3.5,
     "clp_atp_adopted": 4,
     "clp_atp_published": 5,
     "wto_notified": 6,
     "clp_atp_applies": 6.5,
-    "omnibus_adopted": 7,
+    "committee_vote": 6.8,
+    "omnibus_adopted": 7, "reach_restriction_adopted": 7,
     "omnibus_published": 8,
     "ban_applies": 10,
 }
@@ -37,7 +40,11 @@ ALIASES = {"sccs_opinion": "sccs_final", "sccs_final_opinion": "sccs_final", "ra
            "omnibus_published_oj": "omnibus_published", "clp_atp": "clp_atp_adopted"}
 # Stages whose *date* lies in the future but is *known* once another stage happens.
 KNOWN_VIA = {"clp_atp_applies": ("clp_atp_adopted", "clp_atp_published"),
-             "ban_applies": ("omnibus_adopted", "omnibus_published")}
+             "ban_applies": ("omnibus_adopted", "omnibus_published", "reach_restriction_adopted")}
+# Stages after which a dated ban_applies entry is a *proposed* date in a draft measure (not yet law).
+PROPOSAL_STAGES = ("wto_notified", "committee_vote", "clp_atp_draft_notified", "reach_seac_opinion")
+PRIOR_PROPOSED_DATE_KEPT = 0.7   # P(adopted act keeps the application date proposed in the draft)
+ALIGN_TOL_DAYS = 45
 # "applies" dates are consequences, not signals; they are not used as anchors.
 NON_ANCHOR = {"clp_atp_applies", "ban_applies"}
 BAN_OUTCOMES = {"annex_ii_ban", "annex_iii_restriction", "reach_restriction", "ban", "restriction"}
@@ -56,6 +63,13 @@ STAGE_LABEL = {
     "omnibus_adopted": "the Commission adopted the amending (Omnibus) regulation",
     "omnibus_published": "the amending regulation was published in the Official Journal",
     "ban_applies": "the ban/restriction applies",
+    "committee_vote": "the Standing Committee on Cosmetic Products endorsed the draft measure",
+    "clp_atp_draft_notified": "the draft CLP ATP was notified to the WTO",
+    "reach_annex_xv": "a REACH Annex XV restriction dossier was submitted",
+    "reach_rac_opinion": "ECHA's RAC adopted its REACH restriction opinion",
+    "reach_seac_opinion": "ECHA's SEAC adopted its REACH restriction opinion",
+    "reach_restriction_adopted": "the REACH restriction was adopted",
+    "no_defence": "no industry safety dossier was submitted to defend the substance",
 }
 STAGE_SHORT = {
     "clh_intention": "CLH intention", "clh_proposal": "CLH proposal", "rac_opinion": "RAC opinion",
@@ -64,6 +78,10 @@ STAGE_SHORT = {
     "sccs_preliminary": "SCCS preliminary opinion", "sccs_final": "SCCS final opinion",
     "wto_notified": "WTO notification", "omnibus_adopted": "Omnibus adoption",
     "omnibus_published": "Omnibus publication", "ban_applies": "ban date",
+    "committee_vote": "committee vote", "clp_atp_draft_notified": "draft ATP notification",
+    "reach_annex_xv": "REACH Annex XV dossier", "reach_rac_opinion": "REACH RAC opinion",
+    "reach_seac_opinion": "SEAC opinion", "reach_restriction_adopted": "REACH restriction adoption",
+    "no_defence": "missing defence dossier",
 }
 NEXT_SIGNAL = {
     "clh_intention": "CLH proposal submitted to ECHA, then the RAC opinion (ECHA RAC meeting minutes).",
@@ -78,6 +96,13 @@ NEXT_SIGNAL = {
     "wto_notified": "Adoption of the amending regulation by the Commission (comitology vote).",
     "omnibus_adopted": "Publication in the Official Journal; then the ban application date.",
     "omnibus_published": "The application date itself; reformulate and sell through stock before it.",
+    "committee_vote": "Formal adoption by the Commission after Council/Parliament scrutiny, then OJ publication.",
+    "clp_atp_draft_notified": "Commission adopts the CLP ATP (EUR-Lex delegated regulation).",
+    "reach_annex_xv": "RAC and SEAC opinions on the restriction.",
+    "reach_rac_opinion": "SEAC opinion, then REACH committee vote.",
+    "reach_seac_opinion": "Commission draft amending REACH Annex XVII and committee vote.",
+    "reach_restriction_adopted": "The application date of the restriction.",
+    "no_defence": "SCCS opinion / Commission draft adding it to Annex II.",
 }
 
 # ---------------------------------------------------------------------------------------------
@@ -90,11 +115,17 @@ PRIOR_LEAD = {
     "clp_atp_adopted": (20, 0.35), "clp_atp_published": (17, 0.35), "wto_notified": (12, 0.40),
     "omnibus_adopted": (6, 0.50), "omnibus_published": (5, 0.50),
     "sccs_mandate": (48, 0.45), "sccs_preliminary": (36, 0.40), "sccs_final": (26, 0.40),
+    "committee_vote": (5, 0.45), "clp_atp_draft_notified": (26, 0.35), "no_defence": (30, 0.45),
+    "reach_annex_xv": (48, 0.40), "reach_rac_opinion": (36, 0.40), "reach_seac_opinion": (30, 0.40),
+    "reach_restriction_adopted": (18, 0.50),
 }
 PRIOR_Q = {
     "clh_intention": 0.55, "clh_proposal": 0.65, "rac_opinion": 0.85, "clp_atp_adopted": 0.93,
     "clp_atp_published": 0.94, "wto_notified": 0.95, "omnibus_adopted": 0.99, "omnibus_published": 0.99,
     "sccs_mandate": 0.50, "sccs_preliminary": 0.65, "sccs_final": 0.75,
+    "committee_vote": 0.97, "clp_atp_draft_notified": 0.90, "no_defence": 0.85,
+    "reach_annex_xv": 0.65, "reach_rac_opinion": 0.75, "reach_seac_opinion": 0.85,
+    "reach_restriction_adopted": 0.99,
 }
 PRIOR_Q_STRENGTH = 4.0      # Beta prior pseudo-observations
 PRIOR_LEAD_STRENGTH = 3.0   # log-normal prior pseudo-observations
@@ -252,6 +283,9 @@ class LeadModel:
     def __init__(self):
         self.stats: dict[tuple[str, str], StageStats] = {}
         self.n_events = 0
+        self.n_non_ban_events = 0
+        self.align_hits = 0     # ban_applies within ALIGN_TOL_DAYS of clp_atp_applies
+        self.align_n = 0
         self.source = "priors"
         self._cache: dict = {}
 
@@ -275,6 +309,10 @@ class LeadModel:
             if as_of is not None and resolved > as_of:
                 continue
             m.n_events += 1
+            m.n_non_ban_events += 0 if is_ban else 1
+            if is_ban and "clp_atp_applies" in st and (as_of is None or st["clp_atp_applies"] <= as_of):
+                m.align_n += 1
+                m.align_hits += abs((st["ban_applies"] - st["clp_atp_applies"]).days) <= ALIGN_TOL_DAYS
             route = ev.get("route") or infer_route(st)
             for s, d in st.items():
                 if s in NON_ANCHOR or (as_of is not None and d > as_of):
@@ -355,12 +393,23 @@ class LeadModel:
             return self._cache[key]
         ss, scope = self._stats_for(route, stage)
         a0 = PRIOR_Q.get(stage, 0.6) * PRIOR_Q_STRENGTH
-        q = (a0 + ss.bans) / (PRIOR_Q_STRENGTH + ss.bans + ss.non_bans)
+        # history.json may contain only realised bans (no stalled/exempted cases). Then outcome counts
+        # carry no information about P(ban) (pure selection), so q stays at the documented prior.
+        outcome_informative = self.n_non_ban_events > 0 or self.source == "lead_times.json"
+        if outcome_informative:
+            q = (a0 + ss.bans) / (PRIOR_Q_STRENGTH + ss.bans + ss.non_bans)
+        else:
+            q = PRIOR_Q.get(stage, 0.6)
         dist = fit_lead(ss.leads, stage)
         out = {"q": q, "dist": dist, "n_cases": len(ss.leads), "n_bans": ss.bans,
-               "n_non_bans": ss.non_bans, "scope": scope}
+               "n_non_bans": ss.non_bans, "scope": scope, "q_from_data": outcome_informative and (ss.bans + ss.non_bans) > 0}
         self._cache[key] = out
         return out
+
+
+    def alignment(self) -> tuple[float, int]:
+        """P(ban applies on the CLP applicability date), Beta(4,1)-smoothed (Art. 15 practice since 2019)."""
+        return (4.0 + self.align_hits) / (5.0 + self.align_n), self.align_n
 
 
 def _normal_scores(n: int) -> list[float]:
@@ -385,7 +434,7 @@ def risk_bucket(p12: float, p24: float, p36: float, has_stage: bool) -> str:
 
 
 def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str | None = None,
-             hazard_class: str | None = None) -> dict:
+             hazard_class: str | None = None, proposed_date: date | None = None) -> dict:
     """stages must already be restricted to what is known on as_of (see known_stages)."""
     stages = known_stages(stages, as_of)    # idempotent safety net
     route = infer_route(stages, hazard_class, route)
@@ -429,14 +478,43 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
 
     e = max(0.0, months_between(d_s, as_of))
     Fe = dist.cdf(e)
-    Se = 1.0 - Fe
+    Se = max(1.0 - Fe, 1e-9)
     denom = q * Se + (1.0 - q)
-    probs = {}
-    for h in HORIZONS:
-        probs[f"p_ban_{h}m"] = round(q * (dist.cdf(e + h) - Fe) / denom, 4) if denom > 0 else 0.0
     q_post = q * Se / denom if denom > 0 else 0.0
 
-    t50, t10, t90 = (dist.quantile_conditional(x, e) for x in (0.5, 0.1, 0.9))
+    # Optional point mass: a specific date the process is very likely to hit.
+    #  (a) CMR route: Art. 15 bans have applied on the CLP applicability date (alignment rate learned from history)
+    #  (b) a draft measure (WTO notification / committee vote) proposes an application date
+    point, w, point_txt = None, 0.0, ""
+    if route == "cmr_art15" and "clp_atp_applies" in stages and stages["clp_atp_applies"] > as_of:
+        a, an = model.alignment()
+        point, w = stages["clp_atp_applies"], a
+        point_txt = (f" The CLP classification applies from {point.isoformat()}; in {model.align_hits} of {an} past "
+                     f"cases the cosmetics ban applied on that same date (weight {a:.0%})." if an else
+                     f" The CLP classification applies from {point.isoformat()}; Art. 15 bans normally apply on that date (prior weight {a:.0%}).")
+    elif proposed_date and proposed_date > as_of:
+        point, w = proposed_date, PRIOR_PROPOSED_DATE_KEPT
+        point_txt = (f" The draft measure proposes application from {proposed_date.isoformat()} "
+                     f"(assumed kept with {w:.0%} probability if adopted; not yet law).")
+    t_pt = months_between(d_s, point) if point else None
+    if t_pt is not None and t_pt <= e:
+        point, w, t_pt, point_txt = None, 0.0, None, ""
+
+    def G(t: float) -> float:    # P(L <= t | ban happens, L > e)
+        cont = (dist.cdf(t) - Fe) / Se if t > e else 0.0
+        return w * (1.0 if (t_pt is not None and t >= t_pt) else 0.0) + (1 - w) * max(0.0, cont)
+
+    def Q(pr: float) -> float:
+        lo, hi = max(e, 1e-3), max(e, 1.0) * 2
+        while G(hi) < pr and hi < 1e5:
+            hi *= 2
+        for _ in range(80):
+            mid = math.sqrt(lo * hi)
+            lo, hi = (mid, hi) if G(mid) < pr else (lo, mid)
+        return hi
+
+    probs = {f"p_ban_{h}m": round(q_post * G(e + h), 4) for h in HORIZONS}
+    t50, t10, t90 = Q(0.5), Q(0.1), Q(0.9)
     exp_d, lo_d, hi_d = add_months(d_s, t50), add_months(d_s, t10), add_months(d_s, t90)
 
     # explanation
@@ -448,19 +526,19 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
     else:
         lead_txt = (f"no resolved historical cases yet, so a documented prior is used "
                     f"(median {PRIOR_LEAD.get(s, (36,))[0]} months from {STAGE_SHORT[s]} to ban)")
-    outcome_txt = (f"; {q:.0%} of substances at this stage ended in a ban/restriction"
-                   if (p["n_bans"] + p["n_non_bans"]) else f"; prior ban probability at this stage {q:.0%}")
-    overdue = " It is already later than usual for this stage, which lowers confidence." if Se < 0.2 else ""
-    reason = (f"{STAGE_LABEL[s][0].upper()}{STAGE_LABEL[s][1:]} on {d_s.isoformat()}; {lead_txt}{outcome_txt}. "
-              f"Expected around {ym(exp_d)} (80%: {ym(lo_d)} to {ym(hi_d)}).{overdue}{hazard_note}")
-    if "clp_atp_applies" in stages and route == "cmr_art15":
-        reason += f" The CLP classification applies from {stages['clp_atp_applies'].isoformat()}; Art. 15 bans usually align with that date."
+    outcome_txt = (f"; {q:.0%} of substances at this stage ended in a ban/restriction" if p.get("q_from_data")
+                   else f"; prior probability that this stage ends in a ban/restriction: {q:.0%}")
+    overdue = (" It is already later than usual for this stage, which lowers confidence."
+               if 1.0 - Fe < 0.2 and point is None else "")
+    reason = (f"{STAGE_LABEL[s][0].upper()}{STAGE_LABEL[s][1:]} on {d_s.isoformat()}; {lead_txt}{outcome_txt}."
+              f"{point_txt} Expected around {ym(exp_d)} (80%: {ym(lo_d)} to {ym(hi_d)}).{overdue}{hazard_note}")
 
     return {**base, "stage": s, "stage_date": d_s.isoformat(), **probs,
             "p_ban_eventual": round(q_post, 4),
             "expected_date": ym(exp_d), "expected_ban_date": ym(exp_d), "interval_80": [ym(lo_d), ym(hi_d)],
             "risk": risk_bucket(probs["p_ban_12m"], probs["p_ban_24m"], probs["p_ban_36m"], True),
-            "method": dist.kind, "n_cases": n, "months_since_stage": round(e, 1),
+            "method": dist.kind + ("+point_mass" if point else ""), "n_cases": n, "months_since_stage": round(e, 1),
+            "point_date": point.isoformat() if point else None, "point_weight": round(w, 3) if point else None,
             "reason": reason, "next_signal": NEXT_SIGNAL.get(s, "")}
 
 
@@ -472,4 +550,9 @@ def _median(xs: list[float]) -> float:
 
 def forecast_substance(sub: dict, as_of: date, model: LeadModel) -> dict:
     st = stages_from_pipeline(sub.get("pipeline", []))
-    return forecast(st, as_of, model, route=sub.get("route"), hazard_class=sub.get("hazard_class"))
+    known = known_stages(st, as_of)
+    proposed = None
+    if "ban_applies" in st and "ban_applies" not in known and any(x in known for x in PROPOSAL_STAGES):
+        proposed = st["ban_applies"]       # date in a draft measure, not yet adopted
+    return forecast(known, as_of, model, route=sub.get("route"), hazard_class=sub.get("hazard_class"),
+                    proposed_date=proposed)

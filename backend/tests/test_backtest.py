@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 
 from app.backtest import run_backtest
-from app.forecast import known_stages
+from app.forecast import known_stages, stages_from_event
 
 HIST = json.loads((Path(__file__).resolve().parent.parent / "fixtures" / "history.json").read_text())["events"]
 AS_OF = date(2024, 1, 1)
@@ -22,8 +22,10 @@ def test_future_stages_do_not_change_predictions():
     mutated = copy.deepcopy(HIST)
     for ev in mutated:
         st = ev["stages"]
+        visible = known_stages(stages_from_event(ev), AS_OF)
         for k, v in list(st.items()):
-            if v and v > AS_OF.isoformat() and k not in ("ban_applies",):
+            # every stage NOT knowable on as_of (incl. applies-dates of acts adopted later) is moved
+            if v and k not in visible and k != "ban_applies":
                 # shift future-dated stages wildly (keeps them after as_of) and add a bogus future stage
                 st[k] = "2029-01-01"
         # (exemptions have no explicit decision date; their resolution is proxied by their last stage,

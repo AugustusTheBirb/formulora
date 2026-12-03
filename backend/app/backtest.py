@@ -10,43 +10,7 @@ from .forecast import (BAN_OUTCOMES, HORIZONS, LeadModel, add_months, forecast, 
 BINS = [(0.0, 0.1), (0.1, 0.3), (0.3, 0.5), (0.5, 0.7), (0.7, 0.9), (0.9, 1.0001)]
 
 
-def run_backtest(events: list[dict], as_of: date, today: date | None = None, threshold: float = 0.5) -> dict:
-    today = today or date.today()
-    # Model trained ONLY on events resolved by as_of, using only their stage dates <= as_of.
-    model = LeadModel.from_history(events, as_of=as_of)
-    rows = []
-    for ev in events:
-        st = stages_from_event(ev)
-        if not st:
-            continue
-        is_ban = (ev.get("outcome") or "").lower() in BAN_OUTCOMES
-        ban_d = st.get("ban_applies") if is_ban else None
-        if is_ban and ban_d is None:
-            continue
-        resolved = ban_d if is_ban else max(st.values())
-        if resolved <= as_of:
-            continue                                   # already resolved -> in training set, not a prediction
-        visible = known_stages(st, as_of)              # LEAKAGE GATE
-        fc = forecast(visible, as_of, model, route=ev.get("route"))
-        row = {"substance_id": ev.get("substance_id"), "name": ev.get("name"), "route": ev.get("route"),
-               "outcome": ev.get("outcome"), "act": ev.get("act"),
-               "actual_ban_date": ban_d.isoformat() if ban_d else None,
-               "visible_stages": {k: v.isoformat() for k, v in sorted(visible.items(), key=lambda x: x[1])},
-               "stage": fc["stage"], "p_ban_12m": fc["p_ban_12m"], "p_ban_24m": fc["p_ban_24m"],
-               "p_ban_36m": fc["p_ban_36m"], "expected_date": fc["expected_date"],
-               "interval_80": fc["interval_80"], "risk": fc["risk"], "method": fc["method"],
-               "reason": fc["reason"]}
-        for h in HORIZONS:
-            # history events are resolved (ban date fixed in an adopted act, or exemption), so the
-            # outcome at every horizon is determined even when as_of + h is after today.
-            row[f"actual_{h}m"] = bool(ban_d and as_of < ban_d <= add_months(as_of, h))
-        if ban_d and fc["expected_date"]:
-            exp = parse_date(fc["expected_date"])
-            row["date_error_months"] = round(months_between(ban_d, exp), 1)
-            lo, hi = (parse_date(x) for x in fc["interval_80"])
-            row["in_interval_80"] = bool(lo <= ban_d.replace(day=1) <= hi)
-        rows.append(row)
-
+def score(rows: list[dict], threshold: float) -> dict:
     metrics = {}
     for h in HORIZONS:
         obs = [r for r in rows if r[f"actual_{h}m"] is not None]
@@ -78,7 +42,51 @@ def run_backtest(events: list[dict], as_of: date, today: date | None = None, thr
             "brier_skill": round(1 - brier / brier_clim, 3) if brier_clim > 0 else None,
             "calibration": calib}
 
-    banned = [r for r in rows if r.get("date_error_months") is not None]
+    return metrics
+
+
+def run_backtest(events: list[dict], as_of: date, today: date | None = None, threshold: float = 0.5) -> dict:
+    today = today or date.today()
+    # Model trained ONLY on events resolved by as_of, using only their stage dates <= as_of.
+    model = LeadModel.from_history(events, as_of=as_of)
+    rows = []
+    for ev in events:
+        st = stages_from_event(ev)
+        if not st:
+            continue
+        is_ban = (ev.get("outcome") or "").lower() in BAN_OUTCOMES
+        ban_d = st.get("ban_applies") if is_ban else None
+        if is_ban and ban_d is None:
+            continue
+        resolved = ban_d if is_ban else max(st.values())
+        if resolved <= as_of:
+            continue                                   # already resolved -> in training set, not a prediction
+        visible = known_stages(st, as_of)              # LEAKAGE GATE
+        fc = forecast(visible, as_of, model, route=ev.get("route"))
+        row = {"substance_id": ev.get("substance_id"), "name": ev.get("name"), "route": ev.get("route"),
+               "outcome": ev.get("outcome"), "act": ev.get("act"),
+               "actual_ban_date": ban_d.isoformat() if ban_d else None,
+               "visible_stages": {k: v.isoformat() for k, v in sorted(visible.items(), key=lambda x: x[1])},
+               "stage": fc["stage"], "p_ban_12m": fc["p_ban_12m"], "p_ban_24m": fc["p_ban_24m"],
+               "p_ban_36m": fc["p_ban_36m"], "expected_date": fc["expected_date"],
+               "interval_80": fc["interval_80"], "risk": fc["risk"], "method": fc["method"],
+               "reason": fc["reason"]}
+        row["legally_fixed"] = fc["method"] == "legally_fixed"
+        for h in HORIZONS:
+            # history events are resolved (ban date fixed in an adopted act, or exemption), so the
+            # outcome at every horizon is determined even when as_of + h is after today.
+            row[f"actual_{h}m"] = bool(ban_d and as_of < ban_d <= add_months(as_of, h))
+        if ban_d and fc["expected_date"]:
+            exp = parse_date(fc["expected_date"])
+            row["date_error_months"] = round(months_between(ban_d, exp), 1)
+            lo, hi = (parse_date(x) for x in fc["interval_80"])
+            row["in_interval_80"] = bool(lo <= ban_d.replace(day=1) <= hi)
+        rows.append(row)
+
+    metrics = score(rows, threshold)
+    fc_rows = [r for r in rows if r["method"] != "legally_fixed"]
+    metrics_forecast = score(fc_rows, threshold)
+    banned = [r for r in fc_rows if r.get("date_error_months") is not None]   # forecast-only
     date_acc = ({"n": len(banned),
                  "median_abs_error_months": round(sorted(abs(r["date_error_months"]) for r in banned)[len(banned) // 2], 1),
                  "coverage_80": round(sum(r["in_interval_80"] for r in banned) / len(banned), 3)} if banned else None)
@@ -88,6 +96,8 @@ def run_backtest(events: list[dict], as_of: date, today: date | None = None, thr
     if headline:
         hl = {"case": "Omnibus VIII bans applying 1 May 2026",
               "n": len(headline),
+              "n_legally_fixed_at_as_of": sum(r["method"] == "legally_fixed" for r in headline),
+              "n_no_signal_at_as_of": sum(r["stage"] is None for r in headline),
               "flagged_likely_or_imminent": sum(r["risk"] in ("likely", "imminent") for r in headline),
               "mean_p_ban_24m": round(sum(r["p_ban_24m"] for r in headline) / len(headline), 3),
               "mean_p_ban_36m": round(sum(r["p_ban_36m"] for r in headline) / len(headline), 3),
@@ -96,7 +106,9 @@ def run_backtest(events: list[dict], as_of: date, today: date | None = None, thr
 
     return {"as_of": as_of.isoformat(), "evaluated_on": today.isoformat(), "threshold": threshold,
             "model": {"trained_on": model.source, "n_training_events": model.n_events},
-            "n_predictions": len(rows), "metrics": metrics, "date_accuracy": date_acc, "headline": hl,
+            "n_predictions": len(rows), "n_legally_fixed": len(rows) - len(fc_rows),
+            "metrics_forecast_only": metrics_forecast,   # excludes cases whose ban date was already set in law
+            "metrics": metrics, "date_accuracy": date_acc, "headline": hl,
             "predictions": sorted(rows, key=lambda r: -r["p_ban_24m"]),
             "caveats": [
                 "history.json contains substances that were eventually regulated (plus known exemptions); "
