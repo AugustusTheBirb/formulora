@@ -97,11 +97,11 @@ async def apply_llm(sub: dict, base: dict, as_of: date) -> dict:
     fn = llm_module().adjust_forecast
     try:
         if inspect.iscoroutinefunction(fn):
-            adj = await fn(sub, base, as_of=as_of, enabled=True)
+            adj = await fn(sub, base, as_of=str(as_of), enabled=True)
         else:   # sync network calls: run off the event loop, in parallel across ingredients
-            adj = await asyncio.to_thread(fn, sub, base, as_of=as_of, enabled=True)
+            adj = await asyncio.to_thread(fn, sub, base, as_of=str(as_of), enabled=True)
     except Exception as e:
-        return {**base, "llm": {"applied": False, "error": type(e).__name__}}
+        return {**base, "llm": {"applied": False, "error": f"{type(e).__name__}: {e}"[:300]}}
     if not isinstance(adj, dict):
         return base
     out = {**base, **adj}
