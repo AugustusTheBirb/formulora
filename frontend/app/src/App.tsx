@@ -35,11 +35,11 @@ const GROUPS: { key: GroupKey; title: string; note: string; f: string; c2: strin
   { key: 'law', title: 'Set in law', note: 'Banned, or a ban date is already written into law.', f: '#fbd9d6', c2: '#a8321b', dot: '#e8553a' },
   { key: 'likely', title: 'Likely', note: 'The EU is far along the path to a ban or restriction.', f: '#fdefc4', c2: '#80540c', dot: '#f2b045' },
   { key: 'watch', title: 'Watch', note: 'Early signals. Worth keeping an eye on.', f: '#fff3e6', c2: '#80540c', dot: '#f2b045' },
-  { key: 'clear', title: 'Clear', note: 'Tracked, with no ban pipeline moving.', f: '#dcebd5', c2: '#3e6536', dot: '#a9cfa0' },
+  { key: 'clear', title: 'Clear', note: 'No open EU ban or restriction procedure that we track.', f: '#dcebd5', c2: '#3e6536', dot: '#a9cfa0' },
   { key: 'unrec', title: 'Not recognised', note: 'Not on our watchlist: no known EU ban pipeline.', f: '#fff', c2: '#5c3d32', dot: '#ebcdbd' },
 ]
 function groupOf(i: Ingredient): GroupKey {
-  if (!i.tracked || !i.matched_id) return 'unrec'
+  if (!i.tracked || !i.matched_id) return 'clear'
   if (i.status_today === 'banned' || i.forecast.risk === 'imminent') return 'law'
   if (i.forecast.risk === 'likely') return 'likely'
   if (i.forecast.risk === 'watch') return 'watch'
@@ -269,7 +269,7 @@ function Report({ r, label, onBuy }: { r: AnalyzeResult; label: string; onBuy: (
           <div>
             <span className="eyebrow">EU forecast · as of {fmtDate(r.as_of)}{r.llm_adjusted ? ' · reviewed by the AI panel' : ''}</span>
             <h1 className="rh1">{label}</h1>
-            <p className="lede" style={{ maxWidth: '60ch' }}>{r.summary.headline}</p>
+            <p className="lede" style={{ maxWidth: '60ch' }}>{r.summary.headline.replace(/~?(\d{4})-(\d{2})/g, (_: string, y: string, m: string) => ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m - 1] + ' ' + y).replace(/\((\w{3} \d{4})\)/, 'in $1')}</p>
             <div className="pay">
               <button className="btn c" onClick={() => onBuy('report')}>Download full report — €49</button>
               <button className="btn o" onClick={() => onBuy('watch')}>Watch this product — €29/mo</button>
@@ -316,7 +316,7 @@ function IngCard({ i, g }: { i: Ingredient; g: typeof GROUPS[number] }) {
   const showName = i.name && i.name.toLowerCase() !== i.input.toLowerCase()
   let big: string, sub: string
   if (g.key === 'law') {
-    if (f.expected_date && f.expected_date > (f.as_of ?? '')) { big = fmtDate(f.expected_date); sub = i.status_today === 'banned' ? 'banned · applies from' : 'ban applies' }
+    if (f.expected_date && f.expected_date > (f.as_of ?? '')) { big = fmtDate(f.expected_date); sub = i.status_today === 'banned' ? 'banned · applies from' : 'applies' }
     else { big = 'Banned'; sub = 'in force now' }
   } else if (g.key === 'clear') { big = 'No action'; sub = i.status_today === 'restricted' ? 'restricted today, no new move' : 'allowed today' }
   else { big = pct(f.p_ban_36m); sub = 'chance of a ban within 36 months' }
