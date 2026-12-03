@@ -246,6 +246,9 @@ def main():
             e["stages"]["clh_consultation_start"] = r.get("consultation_start")
             if r.get("quote"):
                 e["sources"].append({"url": r["url"], "quote": r["quote"]})
+    for e in events:
+        if e["status"] == "pending" and e["stages"].get("omnibus_adopted"):
+            e["status"] = "adopted_not_yet_applicable"
     # sanity: drop empty sources quotes
     for e in events:
         e["sources"] = [s for s in e["sources"] if s.get("quote")]

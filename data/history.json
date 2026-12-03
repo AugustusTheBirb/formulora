@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:32:43+00:00",
+ "generated_at": "2026-12-03T12:33:03+00:00",
  "notes": "Dates parsed from EUR-Lex act texts (adoption = 'of DD Month YYYY', publication = OJ header, application = 'shall apply from'); RAC opinion dates from ATP recitals. 'imputed' lists stages whose date is inferred rather than quoted. 'status' distinguishes applied vs pending events.",
  "events": [
   {
@@ -9482,7 +9482,7 @@
    "atp": null,
    "annex_entry": "Annex II entry 1767 (after corrigendum)",
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": null,
    "sources": [
     {
@@ -9536,7 +9536,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": null,
    "sources": [
     {
@@ -9590,7 +9590,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": "Benzyl salicylate also had a RAC opinion (15 March 2019, ATP 17) but was not classified CMR in the end.",
    "sources": [
     {
@@ -9648,7 +9648,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": null,
    "sources": [
     {
@@ -9702,7 +9702,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": null,
    "sources": [
     {
@@ -9756,7 +9756,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": "First SCCS opinion 20-21 June 2019.",
    "sources": [
     {
@@ -10772,7 +10772,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": "ban_applies = day after 'after 6 June 2027'.",
    "sources": [
     {
@@ -10890,7 +10890,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": null,
    "sources": [
     {
@@ -10952,7 +10952,7 @@
    "atp": null,
    "annex_entry": null,
    "imputed": [],
-   "status": "pending",
+   "status": "adopted_not_yet_applicable",
    "notes": "Lip products 17 October 2035; make-up/nail 2035; loose glitter 17 October 2023.",
    "sources": [
     {
