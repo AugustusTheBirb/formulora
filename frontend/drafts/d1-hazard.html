@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banwatch draft 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, product landing, clinical and sure
+   IDEA the back label of a cosmetic bottle crossed with a CLP hazard pictogram (red diamond)
+   PICTURE a large bottle back-label whose INCI list is marked up with ban forecasts
+   COLOUR white ground, ink #14131c, hazard red #e3241b, soft label grey #f1f0ee
+   TYPE Archivo 800 display + Inter text
+   LAYOUT headline band across the top, label picture large below-right, forecast legend left; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121117);--ink:light-dark(#14131c,#f2f1f5);--mute:light-dark(#5d5b68,#a9a7b4);--red:#e3241b;--label:light-dark(#f1f0ee,#1d1c24);--rule:light-dark(#dcdad6,#2e2c37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding:18px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.logo{display:flex;gap:10px;align-items:center;font:800 20px Archivo,sans-serif;text-decoration:none}
+.dia{width:22px;height:22px;transform:rotate(45deg);border:3px solid var(--red);background:var(--bg)}
+nav .sp{flex:1}
+nav a.l{text-decoration:none;color:var(--mute);font-weight:500}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;border:0}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+h1{font:800 clamp(34px,5.2vw,64px)/1.03 Archivo,sans-serif;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance;max-width:16ch}
+h2{font:800 clamp(28px,3.4vw,40px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.lede{font-size:18px;color:var(--mute);max-width:44ch;margin:0 0 26px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.label{background:var(--label);border-radius:22px 22px 10px 10px;padding:clamp(20px,3vw,36px);position:relative;border:1px solid var(--rule)}
+.label .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:12px}
+.label .pn{font:800 22px Archivo,sans-serif}.label .vol{color:var(--mute);font-size:14px}
+.inci{font-size:15px;line-height:1.9}
+.inci span{white-space:nowrap}
+.inci .hit{background:color-mix(in srgb,var(--red) 14%,transparent);border-bottom:2px solid var(--red);padding:1px 4px;font-weight:600}
+.tags{display:grid;gap:10px;margin-top:20px}
+.tag{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;background:var(--bg);border-radius:8px;border:1px solid var(--rule)}
+.tag .d{width:16px;height:16px;transform:rotate(45deg);margin-left:5px;border:2.5px solid var(--red)}
+.tag .d.full{background:var(--red)}.tag .d.w{border-color:var(--mute)}
+.tag b{display:block;font-size:15px}.tag small{color:var(--mute);font-size:13px}
+.tag .p{font:800 22px Archivo,sans-serif;white-space:nowrap;text-align:right}
+.tag .p small{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:28px;border-top:2px solid var(--ink)}
+.st{padding:16px 14px 0 0;position:relative}
+.st::before{content:"";position:absolute;top:-9px;left:0;width:14px;height:14px;transform:rotate(45deg);background:var(--bg);border:2.5px solid var(--red)}
+.st:last-child::before{background:var(--red)}
+.st b{display:block;font:700 17px Archivo,sans-serif;margin-top:6px}.st span{color:var(--mute);font-size:14px}
+.st em{display:block;font-style:normal;font-weight:600;font-size:14px;margin-top:8px}
+.dark{background:#14131c;color:#f2f1f5}
+.dark .mute{color:#a9a7b4}
+.bt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.grid18{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;max-width:460px}
+.grid18 i{aspect-ratio:1;transform:rotate(45deg) scale(.72);background:#e3241b;display:block}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:18px;margin-top:26px}
+.figs div{border-top:1px solid #3a3946;padding-top:10px}
+.figs b{font:800 clamp(28px,3vw,40px) Archivo,sans-serif;display:block}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.pc{border:1.5px solid var(--ink);border-radius:12px;padding:26px}
+.pc .amt{font:800 44px Archivo,sans-serif}.pc .amt small{font:500 16px Inter;color:var(--mute)}
+.pc ul{padding-left:18px;color:var(--mute)}
+footer{border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 28px;color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero,.bt{grid-template-columns:minmax(0,1fr)}.chain{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--ink);padding-left:18px;gap:14px}.st{padding:0}.st::before{top:6px;left:-27px}.prices{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a.l{display:none}.grid18{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style></head><body>
+<nav><a class="logo" href="#"><span class="dia"></span>Banwatch</a><span class="sp"></span><a class="l" href="#how">How it works</a><a class="l" href="#proof">Backtest</a><a class="l" href="#price">Pricing</a><a class="btn ghost" href="#">Sign in</a></nav>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>See which of your ingredients the EU bans next</h1>
+    <p class="lede">Paste an INCI list or photograph a label. Banwatch traces every ingredient through ECHA, SCCS and the Official Journal, and forecasts when each one becomes illegal in the EU, with the source behind every step.</p>
+    <div class="cta"><a class="btn red" href="#">Check a product free</a><a class="btn ghost" href="#proof">See the backtest</a></div>
+  </div>
+  <div class="label" aria-label="Example forecast for a sunscreen">
+    <div class="top"><span class="pn">Daily Shield SPF 50</span><span class="vol">50 ml · ingredients</span></div>
+    <p class="inci"><span>Aqua,</span> <span class="hit">Octocrylene,</span> <span>Glycerin,</span> <span class="hit">Diethylamino Hydroxybenzoyl Hexyl Benzoate,</span> <span>Butyloctyl Salicylate,</span> <span class="hit">Cyclopentasiloxane,</span> <span>Tocopherol,</span> <span class="hit">Aminomethyl Propanol,</span> <span>Phenoxyethanol,</span> <span class="hit">Benzyl Salicylate,</span> <span>Parfum.</span></p>
+    <div class="tags">
+      <div class="tag"><span class="d full"></span><div><b>Diethylamino Hydroxybenzoyl Hexyl Benzoate</b><small>Adopted act · restriction applies</small></div><div class="p">1 Jan 2027<small>fixed in law</small></div></div>
+      <div class="tag"><span class="d"></span><div><b>Octocrylene</b><small>SEAC opinion adopted 29 Sep 2026</small></div><div class="p">78%<small>within 36 mo</small></div></div>
+      <div class="tag"><span class="d"></span><div><b>Aminomethyl Propanol</b><small>RAC: Repr. 1B, 4 Dec 2025</small></div><div class="p">70%<small>within 36 mo</small></div></div>
+    </div>
+    <p class="note">Example product. Forecasts from the live Banwatch model, 3 Dec 2026.</p>
+  </div>
+</div></section>
+
+<section class="band" id="how" style="border-top:1px solid var(--rule)"><div class="wrap">
+  <h2>EU bans are announced years before they bite</h2>
+  <p class="lede" style="max-width:62ch">A substance classified as a carcinogen or reproductive toxicant walks a public path before it reaches Annex II. Banwatch knows where every ingredient stands on that path and how long the rest has taken in 176 past cases.</p>
+  <div class="chain">
+    <div class="st"><b>RAC opinion</b><span>ECHA classifies CMR 1A/1B</span><em>~44 months to ban</em></div>
+    <div class="st"><b>CLP amendment</b><span>Annex VI updated (ATP)</span><em>~19 months to ban</em></div>
+    <div class="st"><b>WTO notice</b><span>Draft Omnibus act</span><em>~12 months to ban</em></div>
+    <div class="st"><b>Omnibus adopted</b><span>Annex II entry fixed</span><em>date set in law</em></div>
+    <div class="st"><b>Ban applies</b><span>Product can't be sold</span><em>no sell-through</em></div>
+  </div>
+</div></section>
+
+<section class="band dark" id="proof"><div class="wrap bt">
+  <div>
+    <h2>Frozen on 1 January 2024, it saw Omnibus VIII coming</h2>
+    <p class="mute" style="max-width:52ch">We rebuilt the model using only what was public on 1 Jan 2024. All 18 substances banned on 1 May 2026 were flagged likely, 28 months ahead.</p>
+    <div class="figs"><div><b>18 / 18</b><span class="mute">Omnibus VIII flagged</span></div><div><b>30 / 34</b><span class="mute">bans caught at 24 months</span></div><div><b>0.12</b><span class="mute">Brier score, vs 0.25 base rate</span></div></div>
+  </div>
+  <div class="grid18" aria-label="18 substances, all flagged">${'<i></i>'.repeat(18)}</div>
+</div></section>
+
+<section class="band" id="price"><div class="wrap">
+  <h2>Cheaper than one reformulation meeting</h2>
+  <div class="prices">
+    <div class="pc"><div class="amt">€49 <small>per product report</small></div><ul><li>Every ingredient, EU status today</li><li>Ban forecast with dates and sources</li><li>PDF for your safety assessor</li></ul><a class="btn" href="#">Buy a report</a></div>
+    <div class="pc"><div class="amt">€29 <small>per month</small></div><ul><li>Watch your whole catalogue</li><li>Alert when any ingredient moves a stage</li><li>Re-forecast on every new opinion</li></ul><a class="btn red" href="#">Start watching</a></div>
+  </div>
+  <p class="note">Payments by CREEM. Prices are draft.</p>
+</div></section>
+<footer class="band"><b>Banwatch</b><span>Built at Arctic Express 2026</span><span>Data: ECHA, SCCS, EUR-Lex, WTO ePing</span></footer>
+<script>{const g=document.querySelector('.grid18');g.innerHTML='<i></i>'.repeat(18)}</script>
+</body></html>

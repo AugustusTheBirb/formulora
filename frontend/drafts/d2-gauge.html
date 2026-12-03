@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banwatch draft 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a calm instrument that tells you the weather coming for your formula
+   IDEA a rain gauge: graduated glass tubes that fill as a ban gets closer
+   PICTURE a full-width rack of six gauges, one per at-risk ingredient, filled to P(ban within 36 months)
+   COLOUR rain-sky #cfdde3 ground, ink #0c1f28, cobalt water #2346ff, red-tide #ff3d6e for dates fixed in law
+   TYPE Big Shoulders Display 900 (gauge numerals) + IBM Plex Sans
+   LAYOUT title across the top with the action on its right; gauges full width beneath; phone: 3×2 gauges */
+:root{color-scheme:light dark;--bg:light-dark(#cfdde3,#0c1a21);--ink:light-dark(#0c1f28,#e4eef2);--mute:light-dark(#3f5a66,#8fa8b3);--water:light-dark(#2346ff,#4d6bff);--tide:#ff3d6e;--glass:light-dark(#eef4f6,#14262e);--rule:light-dark(#a9c0c9,#25404b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:18px max(5vw,16px)}
+.logo{font:900 26px "Big Shoulders Display",sans-serif;letter-spacing:.01em;text-decoration:none;color:inherit;display:flex;gap:8px;align-items:center}
+.logo svg{width:16px;height:22px}
+nav .sp{flex:1}nav a{color:var(--mute);text-decoration:none;font-weight:500}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:600;text-decoration:none}
+.btn.w{background:var(--water);color:#fff!important}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+h1{font:900 clamp(40px,6.4vw,84px)/.95 "Big Shoulders Display",sans-serif;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font:900 clamp(32px,4vw,52px)/1 "Big Shoulders Display",sans-serif;margin:0 0 14px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 18px;max-width:46ch;font-size:17px}
+.rack{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,2vw,28px);margin-top:clamp(24px,4vw,48px);align-items:end}
+.g{display:grid;gap:10px;justify-items:center;text-align:center}
+.tube{position:relative;width:min(100%,92px);height:clamp(220px,30vw,330px);background:var(--glass);border:2px solid var(--ink);border-top:0;border-radius:0 0 46px 46px;overflow:hidden}
+.tube::before{content:"";position:absolute;top:0;left:-8px;right:-8px;height:2px;background:var(--ink)}
+.fill{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(var(--water),color-mix(in srgb,var(--water) 70%,#000));transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.fill.fixed{background:linear-gradient(var(--tide),color-mix(in srgb,var(--tide) 70%,#000))}
+.ticks{position:absolute;inset:0;background:repeating-linear-gradient(to top,transparent 0 calc(10% - 1px),color-mix(in srgb,var(--ink) 35%,transparent) calc(10% - 1px) 10%);mask:linear-gradient(90deg,#000 0 28%,transparent 28%)}
+.pct{font:900 clamp(26px,3vw,40px)/1 "Big Shoulders Display",sans-serif}
+.g b{font-size:14px;line-height:1.25;display:block}.g small{color:var(--mute);font-size:13px;display:block;line-height:1.3}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--mute);font-size:14px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.paste{display:flex;gap:10px;flex-wrap:wrap;background:var(--glass);border:2px solid var(--ink);border-radius:14px;padding:8px}
+.paste input{flex:1 1 220px;font:16px "IBM Plex Sans",sans-serif;border:0;background:none;color:var(--ink);padding:10px;min-height:44px}
+.deep{background:var(--ink);color:var(--bg)}
+.deep .mute{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:22px}
+.cols div{border-top:2px solid currentColor;padding-top:12px}
+.cols b{font:900 44px/1 "Big Shoulders Display",sans-serif;display:block;margin-bottom:6px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.plan{background:var(--glass);border:2px solid var(--ink);border-radius:18px;padding:26px}
+.plan .a{font:900 54px/1 "Big Shoulders Display",sans-serif}.plan .a small{font:500 16px "IBM Plex Sans";color:var(--mute)}
+.plan ul{color:var(--mute);padding-left:18px}
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+@media(max-width:860px){.top,.split{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.rack{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.tube{height:180px}nav a:not(.btn):not(.logo){display:none}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style></head><body>
+<nav><a class="logo" href="#"><svg viewBox="0 0 16 22"><path d="M8 0C8 0 0 10 0 14a8 8 0 0 0 16 0C16 10 8 0 8 0z" fill="var(--water)"/></svg>Banwatch</a><span class="sp"></span><a href="#how">How it works</a><a href="#proof">Track record</a><a href="#price">Pricing</a><a class="btn" href="#">Sign in</a></nav>
+
+<section class="band" style="padding-top:12px"><div class="wrap">
+  <div class="top">
+    <h1>Your formula's regulatory forecast</h1>
+    <div>
+      <p class="lede">Each gauge is one ingredient of a sunscreen, filled to its chance of an EU ban or restriction within three years. Red means the date is already law.</p>
+      <form class="paste" onsubmit="event.preventDefault()"><input id="inci" placeholder="Paste an INCI list or drop a label photo"><button class="btn w" style="border:0">Forecast</button></form>
+    </div>
+  </div>
+  <div class="rack" id="rack"></div>
+  <div class="key"><span><i style="background:var(--water)"></i>forecast, P(within 36 months)</span><span><i style="background:var(--tide)"></i>restriction already adopted</span><span>Example product · live model output, 3 Dec 2026</span></div>
+</div></section>
+
+<section class="band deep" id="how"><div class="wrap">
+  <h2>Bans fall slowly, and in public</h2>
+  <p class="mute" style="max-width:60ch;margin:0">Before a cosmetic ingredient is banned it passes through ECHA's risk committee, a CLP amendment, a WTO notice and an Omnibus act. We timed that path in 176 past EU cases.</p>
+  <div class="cols">
+    <div><b>44 mo</b><span class="mute">median from ECHA RAC opinion to ban</span></div>
+    <div><b>19 mo</b><span class="mute">from published CLP amendment to ban</span></div>
+    <div><b>12 mo</b><span class="mute">from WTO notification to ban</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="proof"><div class="wrap split">
+  <div><h2>It called Omnibus VIII 28 months early</h2><p class="lede">Rebuilt with only what was public on 1 January 2024, the model flagged all 18 substances that the EU banned on 1 May 2026.</p></div>
+  <div class="cols" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:0"><div><b>18/18</b><span class="mute" style="color:var(--mute)">Omnibus VIII flagged</span></div><div><b>30/34</b><span style="color:var(--mute)">caught at 24 months</span></div><div><b>0.12</b><span style="color:var(--mute)">Brier, vs 0.25 base rate</span></div></div>
+</div></section>
+
+<section class="band" id="price" style="border-top:1px solid var(--rule)"><div class="wrap">
+  <h2>Pay per product, or watch the whole line</h2>
+  <div class="split" style="margin-top:18px">
+    <div class="plan"><div class="a">€49 <small>one report</small></div><ul><li>Every ingredient, status today with the legal text</li><li>Forecast, date range and the next signal to watch</li></ul><a class="btn" href="#">Buy report</a></div>
+    <div class="plan"><div class="a">€29 <small>a month</small></div><ul><li>All your products, re-forecast on every new opinion</li><li>Alert the day an ingredient moves a stage</li></ul><a class="btn w" href="#">Start watching</a></div>
+  </div>
+  <p style="color:var(--mute);font-size:13px">Checkout by CREEM. Draft prices.</p>
+</div></section>
+<footer class="band"><b>Banwatch</b><span>Arctic Express 2026</span><span>Sources: ECHA, SCCS, EUR-Lex, WTO</span></footer>
+<script>{
+const D=[["Diethylamino Hydroxybenzoyl Hexyl Benzoate","applies 1 Jan 2027",1,1],["Cyclopentasiloxane","applies 6 Jun 2027",1,1],["Benzyl Salicylate","applies 1 Jan 2027",1,1],["Octocrylene","SEAC opinion, Sep 2026",.78,0],["Aminomethyl Propanol","RAC Repr. 1B, Dec 2025",.70,0],["Phenoxyethanol","not on any EU pipeline",0,0]];
+const r=document.getElementById('rack');
+r.innerHTML=D.map(d=>`<div class="g"><span class="pct">${d[3]?"law":d[2]?Math.round(d[2]*100)+"%":"clear"}</span><div class="tube"><div class="fill${d[3]?' fixed':''}" style="height:0" data-h="${d[2]*100}"></div><div class="ticks"></div></div><b>${d[0]}</b><small>${d[1]}</small></div>`).join('');
+requestAnimationFrame(()=>requestAnimationFrame(()=>r.querySelectorAll('.fill').forEach(f=>f.style.height=f.dataset.h+'%')));
+}</script>
+</body></html>

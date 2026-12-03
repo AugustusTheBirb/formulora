@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banwatch draft 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a classroom wall chart for formulators: confident, nerdy, exact
+   IDEA the periodic table, re-cast as the 56 cosmetic ingredients now moving toward an EU ban
+   PICTURE a full-width 14×4 table of element tiles: symbol, INCI name, expected year, coloured by how certain the ban is
+   COLOUR white chart paper, ink #121212, law red #e03a3e, likely orange #f2872f, watch blue #3f74d6, early grey #c9c6bf
+   TYPE Schibsted Grotesk 800 (symbols, headings) + Source Sans 3
+   LAYOUT modest title and legend across the top, the table full bleed beneath; one tile enlarged below as the explainer; phone: 7 columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#121212,#eeeeee);--mute:light-dark(#5c5c5c,#a3a3a3);--law:#e03a3e;--lik:#f2872f;--wat:#3f74d6;--early:light-dark(#d9d6cf,#3b3a37);--rule:light-dark(#e3e1dc,#2a2b2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,56px) max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:16px max(4vw,16px);border-bottom:1px solid var(--rule)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font:800 20px "Schibsted Grotesk",sans-serif}
+.logo span{display:grid;place-items:center;width:34px;height:34px;background:var(--law);color:#fff;font-size:16px;border-radius:3px}
+nav .sp{flex:1}nav a.l{color:var(--mute);text-decoration:none;font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:4px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn.r{background:var(--law);color:#fff}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:22px}
+h1{font:800 clamp(32px,4.4vw,54px)/1.04 "Schibsted Grotesk",sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:800 clamp(28px,3vw,40px)/1.05 "Schibsted Grotesk",sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:2px;margin-right:6px;vertical-align:-2px}
+.pt{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.t{aspect-ratio:1/1.12;border-radius:3px;padding:6px 7px;display:flex;flex-direction:column;justify-content:space-between;color:#111;position:relative;overflow:hidden;cursor:default;transition:transform .15s}
+.t:hover{transform:scale(1.08);z-index:2;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.t .n{font-size:11px;font-weight:600;opacity:.75;display:flex;justify-content:space-between}
+.t .s{font:800 clamp(16px,2.1vw,30px)/1 "Schibsted Grotesk",sans-serif}
+.t .nm{font-size:11px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.imminent{background:var(--law);color:#fff}.likely{background:var(--lik)}.watch{background:var(--wat);color:#fff}.none{background:var(--early);color:var(--ink)}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.ex{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.big{aspect-ratio:1/1.12;background:var(--lik);border-radius:6px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;color:#111}
+.big .s{font:800 110px/1 "Schibsted Grotesk",sans-serif}
+.big .n{display:flex;justify-content:space-between;font-weight:600}
+.steps{display:grid;gap:0}
+.steps div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.steps time{font-weight:600;white-space:nowrap}
+.steps .f{color:var(--mute)}
+.dk{background:#121212;color:#eee}
+.dk .lede{color:#a3a3a3}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:20px}
+.figs div{border-top:3px solid var(--law);padding-top:10px}
+.figs b{display:block;font:800 clamp(34px,4vw,52px)/1 "Schibsted Grotesk",sans-serif;margin-bottom:6px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.plan{border:2px solid var(--ink);border-radius:6px;padding:24px;display:grid;gap:10px;align-content:start}
+.plan b{font:800 44px/1 "Schibsted Grotesk",sans-serif}.plan b small{font:400 16px "Source Sans 3";color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+@media(max-width:900px){.head,.ex{grid-template-columns:minmax(0,1fr)}.pt{grid-template-columns:repeat(7,minmax(0,1fr))}.t .s{font-size:clamp(18px,4.5vw,30px)}.big{max-width:280px}}
+@media(max-width:600px){nav a.l{display:none}.plans{grid-template-columns:minmax(0,1fr)}.t .nm{font-size:10px}.t{padding:4px 5px}}
+@media(prefers-reduced-motion:reduce){.t{transition:none}}
+</style></head><body>
+<nav><a class="logo" href="#"><span>Bw</span>Banwatch</a><span class="sp"></span><a class="l" href="#how">How it works</a><a class="l" href="#proof">Backtest</a><a class="l" href="#price">Pricing</a><a class="btn" href="#">Check a product</a></nav>
+<section class="band"><div class="wrap">
+ <div class="head">
+  <h1>The periodic table of ingredients the EU is about to ban</h1>
+  <div><p class="lede">56 cosmetic ingredients are somewhere on the path to an EU ban or restriction today. Each tile shows when we expect it to bite.</p>
+  <div class="legend"><span><i style="background:var(--law)"></i>Date fixed in law</span><span><i style="background:var(--lik)"></i>Likely within 3 years</span><span><i style="background:var(--wat)"></i>Watch</span><span><i style="background:var(--early)"></i>Early signal</span></div></div>
+ </div>
+ <div class="pt" id="pt"></div>
+ <p class="note">Live Banwatch data, 3 December 2026. Year is the expected application date.</p>
+</div></section>
+<section class="band" id="how" style="border-top:1px solid var(--rule)"><div class="wrap ex">
+ <div class="big"><div class="n"><span>40</span><span>2029</span></div><div class="s">Oc</div><div><b>Octocrylene</b><br>UV filter · 78% in 3 yrs</div></div>
+ <div><h2>Every tile is a chain of public documents</h2><p class="lede">We place each ingredient on its regulatory path, then forecast the rest from how long 176 past EU cases took. Every step links to its source.</p>
+  <div class="steps">
+   <div><time>Jul 2025</time><span>France submits a REACH restriction dossier <span class="f">(Annex XV)</span></span></div>
+   <div><time>4 Jun 2026</time><span>ECHA's RAC supports the restriction</span></div>
+   <div><time>29 Sep 2026</time><span>SEAC final opinion; both sent to the Commission</span></div>
+   <div><time>~Dec 2029</time><span>Expected ban on finished cosmetics above 0.001%</span></div>
+  </div></div>
+</div></section>
+<section class="band dk" id="proof"><div class="wrap">
+ <h2>Backdated to January 2024, it flagged all 18 bans of Omnibus VIII</h2>
+ <p class="lede" style="max-width:62ch">Using only documents public on 1 Jan 2024, the model marked every substance banned on 1 May 2026 as likely, 28 months ahead.</p>
+ <div class="figs"><div><b>18/18</b>Omnibus VIII flagged</div><div><b>30/34</b>bans caught at 24 months</div><div><b>0.12</b>Brier score, vs 0.25 base rate</div></div>
+</div></section>
+<section class="band" id="price"><div class="wrap">
+ <h2>Know before your safety assessor does</h2>
+ <div class="plans"><div class="plan"><b>€49 <small>per product</small></b><span class="lede">Status today, forecast and sources for every ingredient.</span><a class="btn" href="#">Buy a report</a></div>
+ <div class="plan"><b>€29 <small>per month</small></b><span class="lede">Watch every product. Alert when any tile changes colour.</span><a class="btn r" href="#">Start watching</a></div></div>
+ <p class="note">Checkout by CREEM. Draft prices.</p>
+</div></section>
+<footer class="band"><b>Banwatch</b><span>Arctic Express 2026</span><span>ECHA · SCCS · EUR-Lex · WTO</span></footer>
+<script>{
+const D=[["Vetiveryl Acetate", "imminent", "2027", 1.0], ["Aluminum Chlorohydrate", "imminent", "2027", 1.0], ["Benzyl Salicylate", "imminent", "2027", 1.0], ["Citral", "imminent", "2027", 1.0], ["Diethylamino Hydroxybenzoyl Hexyl Benzoate", "imminent", "2027", 1.0], ["Triphenyl Phosphate", "imminent", "2027", 1.0], ["2-Phenylpropene", "imminent", "2027", 1.0], ["Nitrous Oxide", "imminent", "2027", 1.0], ["Tetrahydrofurfuryl Methacrylate", "imminent", "2027", 1.0], ["Trimethyl phosphate", "imminent", "2027", 1.0], ["Retinol", "imminent", "2027", 1.0], ["Cyclopentasiloxane", "imminent", "2027", 1.0], ["Cyclohexasiloxane", "imminent", "2027", 1.0], ["Cyclotetrasiloxane", "imminent", "2027", 1.0], ["Polyethylene", "imminent", "2027", 1.0], ["Benzophenone-2", "likely", "2028", 0.97], ["Benzophenone-1", "likely", "2028", 0.97], ["Basic Blue 99", "likely", "2028", 0.97], ["Basic Brown 16", "likely", "2028", 0.97], ["Butylparaben", "likely", "2028", 0.97], ["Cannabidiol", "likely", "2028", 0.97], ["Hydroxyapatite", "likely", "2028", 0.97], ["Isopropyl Cloprostenate", "likely", "2028", 0.97], ["Thimerosal", "likely", "2028", 0.97], ["BHA", "likely", "2028", 0.97], ["Lithium Carbonate", "likely", "2028", 0.86], ["Melaleuca Alternifolia Leaf Oil", "likely", "2028", 0.86], ["Heliotropine", "likely", "2028", 0.86], ["Potassium Borate", "likely", "2028", 0.86], ["Potassium Bromide", "likely", "2028", 0.86], ["Sodium EDTMP", "likely", "2028", 0.86], ["3-(4-tert-Butylphenyl)propionaldehyde", "likely", "2028", 0.95], ["Cuminaldehyde", "likely", "2028", 0.95], ["Cyclamen Aldehyde", "likely", "2028", 0.95], ["p-Cymene", "likely", "2028", 0.95], ["PTFE", "likely", "2029", 0.58], ["Aminomethyl Propanol", "likely", "2029", 0.7], ["Acetyl Hexamethyl Tetralin", "likely", "2029", 0.54], ["Hexamethylindanopyran", "likely", "2029", 0.53], ["Octocrylene", "likely", "2029", 0.78], ["Propylparaben", "watch", "2027", 0.3], ["Acetophenone", "watch", "2028", 0.25], ["Alcohol", "watch", "2029", 0.22], ["Resorcinol", "watch", "2029", 0.2], ["Titanium Dioxide", "watch", "2029", 0.27], ["Glyoxylic Acid", "watch", "2029", 0.26], ["Phytonadione Epoxide", "watch", "2029", 0.32], ["Carvone", "watch", "2030", 0.16], ["Colophonium", "watch", "2030", 0.24], ["Hydroxycitronellal", "watch", "2030", 0.2], ["Sodium Fluoride", "none", "2030", 0.05], ["Ethylhexyl Dimethyl PABA", "none", "2031", 0.0], ["Methylparaben", "none", "2032", 0.0], ["Trimethylolpropane", "none", "2032", 0.0], ["Terpineol", "none", "2032", 0.0], ["Geraniol", "none", "2032", 0]];
+const sym=n=>{const w=n.replace(/[^A-Za-z ]/g,' ').trim().split(/\s+/).filter(x=>x.length>1);return w.length>1?w[0][0].toUpperCase()+w[1][0].toLowerCase():w[0].slice(0,2).replace(/^./,c=>c.toUpperCase())};
+const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+document.getElementById('pt').innerHTML=D.map((d,i)=>`<div class="t ${e(d[1])}" title="${e(d[0])}, ${d[1]==='imminent'?'applies':'expected'} ${e(d[2])}"><div class="n"><span>${i+1}</span><span>${e(d[2])}</span></div><div class="s">${e(sym(d[0]))}</div><div class="nm">${e(d[0])}</div></div>`).join('');
+}</script>
+</body></html>

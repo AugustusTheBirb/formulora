@@ -1,0 +1,427 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Banwatch landing drafts</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9e8e4,#0d0d0f);--ink:light-dark(#111,#eee);--mute:light-dark(#555,#aaa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow-x:clip}
+.top{padding:28px max(4vw,16px) 8px;max-width:1400px;margin:0 auto}
+h1{font:800 clamp(28px,4vw,40px)/1.1 system-ui,sans-serif;margin:0 0 6px;letter-spacing:-.02em}
+.top p{color:var(--mute);margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.toc a{color:var(--ink);padding:8px 14px;border:1px solid var(--mute);border-radius:999px;text-decoration:none;font-size:14px}
+.d{max-width:1400px;margin:0 auto;padding:28px max(2vw,8px)}
+.d header{padding:0 max(2vw,8px) 12px}.d h2{margin:0;font-size:22px}.d header p{margin:2px 0 0;color:var(--mute)}
+iframe{display:block;width:100%;height:1400px;border:0;border-radius:10px;box-shadow:0 2px 0 rgba(0,0,0,.08);background:#fff}
+</style></head><body>
+<div class="top"><h1>Banwatch landing page, four drafts</h1><p>Static, non-functional drafts. Figures come from the live model and backtest, 3 Dec 2026; the example product is made up.</p>
+<nav class="toc"><a href="#d1">Hazard label</a><a href="#d2">Rain gauge</a><a href="#d3">Periodic table</a><a href="#d4">Seismograph</a></nav></div>
+<section class="d" id="d1"><header><h2>Draft 1 · Hazard label</h2><p>My own direction: a bottle back-label marked like a CLP hazard pictogram.</p></header><iframe title="Draft 1 · Hazard label" sandbox="allow-scripts allow-same-origin" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Banwatch draft 1&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+/* VOICE occasion, product landing, clinical and sure
+   IDEA the back label of a cosmetic bottle crossed with a CLP hazard pictogram (red diamond)
+   PICTURE a large bottle back-label whose INCI list is marked up with ban forecasts
+   COLOUR white ground, ink #14131c, hazard red #e3241b, soft label grey #f1f0ee
+   TYPE Archivo 800 display + Inter text
+   LAYOUT headline band across the top, label picture large below-right, forecast legend left; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121117);--ink:light-dark(#14131c,#f2f1f5);--mute:light-dark(#5d5b68,#a9a7b4);--red:#e3241b;--label:light-dark(#f1f0ee,#1d1c24);--rule:light-dark(#dcdad6,#2e2c37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding:18px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.logo{display:flex;gap:10px;align-items:center;font:800 20px Archivo,sans-serif;text-decoration:none}
+.dia{width:22px;height:22px;transform:rotate(45deg);border:3px solid var(--red);background:var(--bg)}
+nav .sp{flex:1}
+nav a.l{text-decoration:none;color:var(--mute);font-weight:500}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;border:0}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+h1{font:800 clamp(34px,5.2vw,64px)/1.03 Archivo,sans-serif;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance;max-width:16ch}
+h2{font:800 clamp(28px,3.4vw,40px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.lede{font-size:18px;color:var(--mute);max-width:44ch;margin:0 0 26px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.label{background:var(--label);border-radius:22px 22px 10px 10px;padding:clamp(20px,3vw,36px);position:relative;border:1px solid var(--rule)}
+.label .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:12px}
+.label .pn{font:800 22px Archivo,sans-serif}.label .vol{color:var(--mute);font-size:14px}
+.inci{font-size:15px;line-height:1.9}
+.inci span{white-space:nowrap}
+.inci .hit{background:color-mix(in srgb,var(--red) 14%,transparent);border-bottom:2px solid var(--red);padding:1px 4px;font-weight:600}
+.tags{display:grid;gap:10px;margin-top:20px}
+.tag{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;background:var(--bg);border-radius:8px;border:1px solid var(--rule)}
+.tag .d{width:16px;height:16px;transform:rotate(45deg);margin-left:5px;border:2.5px solid var(--red)}
+.tag .d.full{background:var(--red)}.tag .d.w{border-color:var(--mute)}
+.tag b{display:block;font-size:15px}.tag small{color:var(--mute);font-size:13px}
+.tag .p{font:800 22px Archivo,sans-serif;white-space:nowrap;text-align:right}
+.tag .p small{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:28px;border-top:2px solid var(--ink)}
+.st{padding:16px 14px 0 0;position:relative}
+.st::before{content:&quot;&quot;;position:absolute;top:-9px;left:0;width:14px;height:14px;transform:rotate(45deg);background:var(--bg);border:2.5px solid var(--red)}
+.st:last-child::before{background:var(--red)}
+.st b{display:block;font:700 17px Archivo,sans-serif;margin-top:6px}.st span{color:var(--mute);font-size:14px}
+.st em{display:block;font-style:normal;font-weight:600;font-size:14px;margin-top:8px}
+.dark{background:#14131c;color:#f2f1f5}
+.dark .mute{color:#a9a7b4}
+.bt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.grid18{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;max-width:460px}
+.grid18 i{aspect-ratio:1;transform:rotate(45deg) scale(.72);background:#e3241b;display:block}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:18px;margin-top:26px}
+.figs div{border-top:1px solid #3a3946;padding-top:10px}
+.figs b{font:800 clamp(28px,3vw,40px) Archivo,sans-serif;display:block}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.pc{border:1.5px solid var(--ink);border-radius:12px;padding:26px}
+.pc .amt{font:800 44px Archivo,sans-serif}.pc .amt small{font:500 16px Inter;color:var(--mute)}
+.pc ul{padding-left:18px;color:var(--mute)}
+footer{border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 28px;color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero,.bt{grid-template-columns:minmax(0,1fr)}.chain{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--ink);padding-left:18px;gap:14px}.st{padding:0}.st::before{top:6px;left:-27px}.prices{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a.l{display:none}.grid18{grid-template-columns:repeat(6,minmax(0,1fr))}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;nav&gt;&lt;a class=&quot;logo&quot; href=&quot;#&quot;&gt;&lt;span class=&quot;dia&quot;&gt;&lt;/span&gt;Banwatch&lt;/a&gt;&lt;span class=&quot;sp&quot;&gt;&lt;/span&gt;&lt;a class=&quot;l&quot; href=&quot;#how&quot;&gt;How it works&lt;/a&gt;&lt;a class=&quot;l&quot; href=&quot;#proof&quot;&gt;Backtest&lt;/a&gt;&lt;a class=&quot;l&quot; href=&quot;#price&quot;&gt;Pricing&lt;/a&gt;&lt;a class=&quot;btn ghost&quot; href=&quot;#&quot;&gt;Sign in&lt;/a&gt;&lt;/nav&gt;
+
+&lt;section class=&quot;band&quot;&gt;&lt;div class=&quot;wrap hero&quot;&gt;
+  &lt;div&gt;
+    &lt;h1&gt;See which of your ingredients the EU bans next&lt;/h1&gt;
+    &lt;p class=&quot;lede&quot;&gt;Paste an INCI list or photograph a label. Banwatch traces every ingredient through ECHA, SCCS and the Official Journal, and forecasts when each one becomes illegal in the EU, with the source behind every step.&lt;/p&gt;
+    &lt;div class=&quot;cta&quot;&gt;&lt;a class=&quot;btn red&quot; href=&quot;#&quot;&gt;Check a product free&lt;/a&gt;&lt;a class=&quot;btn ghost&quot; href=&quot;#proof&quot;&gt;See the backtest&lt;/a&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;label&quot; aria-label=&quot;Example forecast for a sunscreen&quot;&gt;
+    &lt;div class=&quot;top&quot;&gt;&lt;span class=&quot;pn&quot;&gt;Daily Shield SPF 50&lt;/span&gt;&lt;span class=&quot;vol&quot;&gt;50 ml · ingredients&lt;/span&gt;&lt;/div&gt;
+    &lt;p class=&quot;inci&quot;&gt;&lt;span&gt;Aqua,&lt;/span&gt; &lt;span class=&quot;hit&quot;&gt;Octocrylene,&lt;/span&gt; &lt;span&gt;Glycerin,&lt;/span&gt; &lt;span class=&quot;hit&quot;&gt;Diethylamino Hydroxybenzoyl Hexyl Benzoate,&lt;/span&gt; &lt;span&gt;Butyloctyl Salicylate,&lt;/span&gt; &lt;span class=&quot;hit&quot;&gt;Cyclopentasiloxane,&lt;/span&gt; &lt;span&gt;Tocopherol,&lt;/span&gt; &lt;span class=&quot;hit&quot;&gt;Aminomethyl Propanol,&lt;/span&gt; &lt;span&gt;Phenoxyethanol,&lt;/span&gt; &lt;span class=&quot;hit&quot;&gt;Benzyl Salicylate,&lt;/span&gt; &lt;span&gt;Parfum.&lt;/span&gt;&lt;/p&gt;
+    &lt;div class=&quot;tags&quot;&gt;
+      &lt;div class=&quot;tag&quot;&gt;&lt;span class=&quot;d full&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;b&gt;Diethylamino Hydroxybenzoyl Hexyl Benzoate&lt;/b&gt;&lt;small&gt;Adopted act · restriction applies&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;p&quot;&gt;1 Jan 2027&lt;small&gt;fixed in law&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div class=&quot;tag&quot;&gt;&lt;span class=&quot;d&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;b&gt;Octocrylene&lt;/b&gt;&lt;small&gt;SEAC opinion adopted 29 Sep 2026&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;p&quot;&gt;78%&lt;small&gt;within 36 mo&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div class=&quot;tag&quot;&gt;&lt;span class=&quot;d&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;b&gt;Aminomethyl Propanol&lt;/b&gt;&lt;small&gt;RAC: Repr. 1B, 4 Dec 2025&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;p&quot;&gt;70%&lt;small&gt;within 36 mo&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;p class=&quot;note&quot;&gt;Example product. Forecasts from the live Banwatch model, 3 Dec 2026.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section class=&quot;band&quot; id=&quot;how&quot; style=&quot;border-top:1px solid var(--rule)&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+  &lt;h2&gt;EU bans are announced years before they bite&lt;/h2&gt;
+  &lt;p class=&quot;lede&quot; style=&quot;max-width:62ch&quot;&gt;A substance classified as a carcinogen or reproductive toxicant walks a public path before it reaches Annex II. Banwatch knows where every ingredient stands on that path and how long the rest has taken in 176 past cases.&lt;/p&gt;
+  &lt;div class=&quot;chain&quot;&gt;
+    &lt;div class=&quot;st&quot;&gt;&lt;b&gt;RAC opinion&lt;/b&gt;&lt;span&gt;ECHA classifies CMR 1A/1B&lt;/span&gt;&lt;em&gt;~44 months to ban&lt;/em&gt;&lt;/div&gt;
+    &lt;div class=&quot;st&quot;&gt;&lt;b&gt;CLP amendment&lt;/b&gt;&lt;span&gt;Annex VI updated (ATP)&lt;/span&gt;&lt;em&gt;~19 months to ban&lt;/em&gt;&lt;/div&gt;
+    &lt;div class=&quot;st&quot;&gt;&lt;b&gt;WTO notice&lt;/b&gt;&lt;span&gt;Draft Omnibus act&lt;/span&gt;&lt;em&gt;~12 months to ban&lt;/em&gt;&lt;/div&gt;
+    &lt;div class=&quot;st&quot;&gt;&lt;b&gt;Omnibus adopted&lt;/b&gt;&lt;span&gt;Annex II entry fixed&lt;/span&gt;&lt;em&gt;date set in law&lt;/em&gt;&lt;/div&gt;
+    &lt;div class=&quot;st&quot;&gt;&lt;b&gt;Ban applies&lt;/b&gt;&lt;span&gt;Product can&#x27;t be sold&lt;/span&gt;&lt;em&gt;no sell-through&lt;/em&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section class=&quot;band dark&quot; id=&quot;proof&quot;&gt;&lt;div class=&quot;wrap bt&quot;&gt;
+  &lt;div&gt;
+    &lt;h2&gt;Frozen on 1 January 2024, it saw Omnibus VIII coming&lt;/h2&gt;
+    &lt;p class=&quot;mute&quot; style=&quot;max-width:52ch&quot;&gt;We rebuilt the model using only what was public on 1 Jan 2024. All 18 substances banned on 1 May 2026 were flagged likely, 28 months ahead.&lt;/p&gt;
+    &lt;div class=&quot;figs&quot;&gt;&lt;div&gt;&lt;b&gt;18 / 18&lt;/b&gt;&lt;span class=&quot;mute&quot;&gt;Omnibus VIII flagged&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;30 / 34&lt;/b&gt;&lt;span class=&quot;mute&quot;&gt;bans caught at 24 months&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;0.12&lt;/b&gt;&lt;span class=&quot;mute&quot;&gt;Brier score, vs 0.25 base rate&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;grid18&quot; aria-label=&quot;18 substances, all flagged&quot;&gt;${&#x27;&lt;i&gt;&lt;/i&gt;&#x27;.repeat(18)}&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section class=&quot;band&quot; id=&quot;price&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+  &lt;h2&gt;Cheaper than one reformulation meeting&lt;/h2&gt;
+  &lt;div class=&quot;prices&quot;&gt;
+    &lt;div class=&quot;pc&quot;&gt;&lt;div class=&quot;amt&quot;&gt;€49 &lt;small&gt;per product report&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;Every ingredient, EU status today&lt;/li&gt;&lt;li&gt;Ban forecast with dates and sources&lt;/li&gt;&lt;li&gt;PDF for your safety assessor&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Buy a report&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;pc&quot;&gt;&lt;div class=&quot;amt&quot;&gt;€29 &lt;small&gt;per month&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;Watch your whole catalogue&lt;/li&gt;&lt;li&gt;Alert when any ingredient moves a stage&lt;/li&gt;&lt;li&gt;Re-forecast on every new opinion&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn red&quot; href=&quot;#&quot;&gt;Start watching&lt;/a&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;p class=&quot;note&quot;&gt;Payments by CREEM. Prices are draft.&lt;/p&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;footer class=&quot;band&quot;&gt;&lt;b&gt;Banwatch&lt;/b&gt;&lt;span&gt;Built at Arctic Express 2026&lt;/span&gt;&lt;span&gt;Data: ECHA, SCCS, EUR-Lex, WTO ePing&lt;/span&gt;&lt;/footer&gt;
+&lt;script&gt;{const g=document.querySelector(&#x27;.grid18&#x27;);g.innerHTML=&#x27;&lt;i&gt;&lt;/i&gt;&#x27;.repeat(18)}&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;
+"></iframe></section><section class="d" id="d2"><header><h2>Draft 2 · Rain gauge</h2><p>From string 1, which contained "rain": each ingredient is a measuring tube filled to its ban probability.</p></header><iframe title="Draft 2 · Rain gauge" sandbox="allow-scripts allow-same-origin" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Banwatch draft 2&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+/* VOICE occasion, a calm instrument that tells you the weather coming for your formula
+   IDEA a rain gauge: graduated glass tubes that fill as a ban gets closer
+   PICTURE a full-width rack of six gauges, one per at-risk ingredient, filled to P(ban within 36 months)
+   COLOUR rain-sky #cfdde3 ground, ink #0c1f28, cobalt water #2346ff, red-tide #ff3d6e for dates fixed in law
+   TYPE Big Shoulders Display 900 (gauge numerals) + IBM Plex Sans
+   LAYOUT title across the top with the action on its right; gauges full width beneath; phone: 3×2 gauges */
+:root{color-scheme:light dark;--bg:light-dark(#cfdde3,#0c1a21);--ink:light-dark(#0c1f28,#e4eef2);--mute:light-dark(#3f5a66,#8fa8b3);--water:light-dark(#2346ff,#4d6bff);--tide:#ff3d6e;--glass:light-dark(#eef4f6,#14262e);--rule:light-dark(#a9c0c9,#25404b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 &quot;IBM Plex Sans&quot;,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:18px max(5vw,16px)}
+.logo{font:900 26px &quot;Big Shoulders Display&quot;,sans-serif;letter-spacing:.01em;text-decoration:none;color:inherit;display:flex;gap:8px;align-items:center}
+.logo svg{width:16px;height:22px}
+nav .sp{flex:1}nav a{color:var(--mute);text-decoration:none;font-weight:500}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:600;text-decoration:none}
+.btn.w{background:var(--water);color:#fff!important}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+h1{font:900 clamp(40px,6.4vw,84px)/.95 &quot;Big Shoulders Display&quot;,sans-serif;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font:900 clamp(32px,4vw,52px)/1 &quot;Big Shoulders Display&quot;,sans-serif;margin:0 0 14px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 18px;max-width:46ch;font-size:17px}
+.rack{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,2vw,28px);margin-top:clamp(24px,4vw,48px);align-items:end}
+.g{display:grid;gap:10px;justify-items:center;text-align:center}
+.tube{position:relative;width:min(100%,92px);height:clamp(220px,30vw,330px);background:var(--glass);border:2px solid var(--ink);border-top:0;border-radius:0 0 46px 46px;overflow:hidden}
+.tube::before{content:&quot;&quot;;position:absolute;top:0;left:-8px;right:-8px;height:2px;background:var(--ink)}
+.fill{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(var(--water),color-mix(in srgb,var(--water) 70%,#000));transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.fill.fixed{background:linear-gradient(var(--tide),color-mix(in srgb,var(--tide) 70%,#000))}
+.ticks{position:absolute;inset:0;background:repeating-linear-gradient(to top,transparent 0 calc(10% - 1px),color-mix(in srgb,var(--ink) 35%,transparent) calc(10% - 1px) 10%);mask:linear-gradient(90deg,#000 0 28%,transparent 28%)}
+.pct{font:900 clamp(26px,3vw,40px)/1 &quot;Big Shoulders Display&quot;,sans-serif}
+.g b{font-size:14px;line-height:1.25;display:block}.g small{color:var(--mute);font-size:13px;display:block;line-height:1.3}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--mute);font-size:14px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.paste{display:flex;gap:10px;flex-wrap:wrap;background:var(--glass);border:2px solid var(--ink);border-radius:14px;padding:8px}
+.paste input{flex:1 1 220px;font:16px &quot;IBM Plex Sans&quot;,sans-serif;border:0;background:none;color:var(--ink);padding:10px;min-height:44px}
+.deep{background:var(--ink);color:var(--bg)}
+.deep .mute{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:22px}
+.cols div{border-top:2px solid currentColor;padding-top:12px}
+.cols b{font:900 44px/1 &quot;Big Shoulders Display&quot;,sans-serif;display:block;margin-bottom:6px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.plan{background:var(--glass);border:2px solid var(--ink);border-radius:18px;padding:26px}
+.plan .a{font:900 54px/1 &quot;Big Shoulders Display&quot;,sans-serif}.plan .a small{font:500 16px &quot;IBM Plex Sans&quot;;color:var(--mute)}
+.plan ul{color:var(--mute);padding-left:18px}
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+@media(max-width:860px){.top,.split{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.rack{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.tube{height:180px}nav a:not(.btn):not(.logo){display:none}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;nav&gt;&lt;a class=&quot;logo&quot; href=&quot;#&quot;&gt;&lt;svg viewBox=&quot;0 0 16 22&quot;&gt;&lt;path d=&quot;M8 0C8 0 0 10 0 14a8 8 0 0 0 16 0C16 10 8 0 8 0z&quot; fill=&quot;var(--water)&quot;/&gt;&lt;/svg&gt;Banwatch&lt;/a&gt;&lt;span class=&quot;sp&quot;&gt;&lt;/span&gt;&lt;a href=&quot;#how&quot;&gt;How it works&lt;/a&gt;&lt;a href=&quot;#proof&quot;&gt;Track record&lt;/a&gt;&lt;a href=&quot;#price&quot;&gt;Pricing&lt;/a&gt;&lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Sign in&lt;/a&gt;&lt;/nav&gt;
+
+&lt;section class=&quot;band&quot; style=&quot;padding-top:12px&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+  &lt;div class=&quot;top&quot;&gt;
+    &lt;h1&gt;Your formula&#x27;s regulatory forecast&lt;/h1&gt;
+    &lt;div&gt;
+      &lt;p class=&quot;lede&quot;&gt;Each gauge is one ingredient of a sunscreen, filled to its chance of an EU ban or restriction within three years. Red means the date is already law.&lt;/p&gt;
+      &lt;form class=&quot;paste&quot; onsubmit=&quot;event.preventDefault()&quot;&gt;&lt;input id=&quot;inci&quot; placeholder=&quot;Paste an INCI list or drop a label photo&quot;&gt;&lt;button class=&quot;btn w&quot; style=&quot;border:0&quot;&gt;Forecast&lt;/button&gt;&lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;rack&quot; id=&quot;rack&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;key&quot;&gt;&lt;span&gt;&lt;i style=&quot;background:var(--water)&quot;&gt;&lt;/i&gt;forecast, P(within 36 months)&lt;/span&gt;&lt;span&gt;&lt;i style=&quot;background:var(--tide)&quot;&gt;&lt;/i&gt;restriction already adopted&lt;/span&gt;&lt;span&gt;Example product · live model output, 3 Dec 2026&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section class=&quot;band deep&quot; id=&quot;how&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+  &lt;h2&gt;Bans fall slowly, and in public&lt;/h2&gt;
+  &lt;p class=&quot;mute&quot; style=&quot;max-width:60ch;margin:0&quot;&gt;Before a cosmetic ingredient is banned it passes through ECHA&#x27;s risk committee, a CLP amendment, a WTO notice and an Omnibus act. We timed that path in 176 past EU cases.&lt;/p&gt;
+  &lt;div class=&quot;cols&quot;&gt;
+    &lt;div&gt;&lt;b&gt;44 mo&lt;/b&gt;&lt;span class=&quot;mute&quot;&gt;median from ECHA RAC opinion to ban&lt;/span&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;b&gt;19 mo&lt;/b&gt;&lt;span class=&quot;mute&quot;&gt;from published CLP amendment to ban&lt;/span&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;b&gt;12 mo&lt;/b&gt;&lt;span class=&quot;mute&quot;&gt;from WTO notification to ban&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section class=&quot;band&quot; id=&quot;proof&quot;&gt;&lt;div class=&quot;wrap split&quot;&gt;
+  &lt;div&gt;&lt;h2&gt;It called Omnibus VIII 28 months early&lt;/h2&gt;&lt;p class=&quot;lede&quot;&gt;Rebuilt with only what was public on 1 January 2024, the model flagged all 18 substances that the EU banned on 1 May 2026.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;cols&quot; style=&quot;grid-template-columns:repeat(3,minmax(0,1fr));margin:0&quot;&gt;&lt;div&gt;&lt;b&gt;18/18&lt;/b&gt;&lt;span class=&quot;mute&quot; style=&quot;color:var(--mute)&quot;&gt;Omnibus VIII flagged&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;30/34&lt;/b&gt;&lt;span style=&quot;color:var(--mute)&quot;&gt;caught at 24 months&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;0.12&lt;/b&gt;&lt;span style=&quot;color:var(--mute)&quot;&gt;Brier, vs 0.25 base rate&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section class=&quot;band&quot; id=&quot;price&quot; style=&quot;border-top:1px solid var(--rule)&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+  &lt;h2&gt;Pay per product, or watch the whole line&lt;/h2&gt;
+  &lt;div class=&quot;split&quot; style=&quot;margin-top:18px&quot;&gt;
+    &lt;div class=&quot;plan&quot;&gt;&lt;div class=&quot;a&quot;&gt;€49 &lt;small&gt;one report&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;Every ingredient, status today with the legal text&lt;/li&gt;&lt;li&gt;Forecast, date range and the next signal to watch&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Buy report&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;plan&quot;&gt;&lt;div class=&quot;a&quot;&gt;€29 &lt;small&gt;a month&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;All your products, re-forecast on every new opinion&lt;/li&gt;&lt;li&gt;Alert the day an ingredient moves a stage&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn w&quot; href=&quot;#&quot;&gt;Start watching&lt;/a&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;p style=&quot;color:var(--mute);font-size:13px&quot;&gt;Checkout by CREEM. Draft prices.&lt;/p&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;footer class=&quot;band&quot;&gt;&lt;b&gt;Banwatch&lt;/b&gt;&lt;span&gt;Arctic Express 2026&lt;/span&gt;&lt;span&gt;Sources: ECHA, SCCS, EUR-Lex, WTO&lt;/span&gt;&lt;/footer&gt;
+&lt;script&gt;{
+const D=[[&quot;Diethylamino Hydroxybenzoyl Hexyl Benzoate&quot;,&quot;applies 1 Jan 2027&quot;,1,1],[&quot;Cyclopentasiloxane&quot;,&quot;applies 6 Jun 2027&quot;,1,1],[&quot;Benzyl Salicylate&quot;,&quot;applies 1 Jan 2027&quot;,1,1],[&quot;Octocrylene&quot;,&quot;SEAC opinion, Sep 2026&quot;,.78,0],[&quot;Aminomethyl Propanol&quot;,&quot;RAC Repr. 1B, Dec 2025&quot;,.70,0],[&quot;Phenoxyethanol&quot;,&quot;not on any EU pipeline&quot;,0,0]];
+const r=document.getElementById(&#x27;rack&#x27;);
+r.innerHTML=D.map(d=&gt;`&lt;div class=&quot;g&quot;&gt;&lt;span class=&quot;pct&quot;&gt;${d[3]?&quot;law&quot;:d[2]?Math.round(d[2]*100)+&quot;%&quot;:&quot;clear&quot;}&lt;/span&gt;&lt;div class=&quot;tube&quot;&gt;&lt;div class=&quot;fill${d[3]?&#x27; fixed&#x27;:&#x27;&#x27;}&quot; style=&quot;height:0&quot; data-h=&quot;${d[2]*100}&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ticks&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;b&gt;${d[0]}&lt;/b&gt;&lt;small&gt;${d[1]}&lt;/small&gt;&lt;/div&gt;`).join(&#x27;&#x27;);
+requestAnimationFrame(()=&gt;requestAnimationFrame(()=&gt;r.querySelectorAll(&#x27;.fill&#x27;).forEach(f=&gt;f.style.height=f.dataset.h+&#x27;%&#x27;)));
+}&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;
+"></iframe></section><section class="d" id="d3"><header><h2>Draft 3 · Periodic table</h2><p>From string 2, full of element symbols (Ag, Lu, Tm, Ne): all 56 tracked substances as element tiles, live data.</p></header><iframe title="Draft 3 · Periodic table" sandbox="allow-scripts allow-same-origin" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Banwatch draft 3&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&amp;family=Source+Sans+3:wght@400;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+/* VOICE occasion, a classroom wall chart for formulators: confident, nerdy, exact
+   IDEA the periodic table, re-cast as the 56 cosmetic ingredients now moving toward an EU ban
+   PICTURE a full-width 14×4 table of element tiles: symbol, INCI name, expected year, coloured by how certain the ban is
+   COLOUR white chart paper, ink #121212, law red #e03a3e, likely orange #f2872f, watch blue #3f74d6, early grey #c9c6bf
+   TYPE Schibsted Grotesk 800 (symbols, headings) + Source Sans 3
+   LAYOUT modest title and legend across the top, the table full bleed beneath; one tile enlarged below as the explainer; phone: 7 columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#121212,#eeeeee);--mute:light-dark(#5c5c5c,#a3a3a3);--law:#e03a3e;--lik:#f2872f;--wat:#3f74d6;--early:light-dark(#d9d6cf,#3b3a37);--rule:light-dark(#e3e1dc,#2a2b2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 &quot;Source Sans 3&quot;,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,56px) max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:16px max(4vw,16px);border-bottom:1px solid var(--rule)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font:800 20px &quot;Schibsted Grotesk&quot;,sans-serif}
+.logo span{display:grid;place-items:center;width:34px;height:34px;background:var(--law);color:#fff;font-size:16px;border-radius:3px}
+nav .sp{flex:1}nav a.l{color:var(--mute);text-decoration:none;font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:4px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn.r{background:var(--law);color:#fff}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:22px}
+h1{font:800 clamp(32px,4.4vw,54px)/1.04 &quot;Schibsted Grotesk&quot;,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:800 clamp(28px,3vw,40px)/1.05 &quot;Schibsted Grotesk&quot;,sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:2px;margin-right:6px;vertical-align:-2px}
+.pt{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.t{aspect-ratio:1/1.12;border-radius:3px;padding:6px 7px;display:flex;flex-direction:column;justify-content:space-between;color:#111;position:relative;overflow:hidden;cursor:default;transition:transform .15s}
+.t:hover{transform:scale(1.08);z-index:2;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.t .n{font-size:11px;font-weight:600;opacity:.75;display:flex;justify-content:space-between}
+.t .s{font:800 clamp(16px,2.1vw,30px)/1 &quot;Schibsted Grotesk&quot;,sans-serif}
+.t .nm{font-size:11px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.imminent{background:var(--law);color:#fff}.likely{background:var(--lik)}.watch{background:var(--wat);color:#fff}.none{background:var(--early);color:var(--ink)}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.ex{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.big{aspect-ratio:1/1.12;background:var(--lik);border-radius:6px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;color:#111}
+.big .s{font:800 110px/1 &quot;Schibsted Grotesk&quot;,sans-serif}
+.big .n{display:flex;justify-content:space-between;font-weight:600}
+.steps{display:grid;gap:0}
+.steps div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.steps time{font-weight:600;white-space:nowrap}
+.steps .f{color:var(--mute)}
+.dk{background:#121212;color:#eee}
+.dk .lede{color:#a3a3a3}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:20px}
+.figs div{border-top:3px solid var(--law);padding-top:10px}
+.figs b{display:block;font:800 clamp(34px,4vw,52px)/1 &quot;Schibsted Grotesk&quot;,sans-serif;margin-bottom:6px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.plan{border:2px solid var(--ink);border-radius:6px;padding:24px;display:grid;gap:10px;align-content:start}
+.plan b{font:800 44px/1 &quot;Schibsted Grotesk&quot;,sans-serif}.plan b small{font:400 16px &quot;Source Sans 3&quot;;color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+@media(max-width:900px){.head,.ex{grid-template-columns:minmax(0,1fr)}.pt{grid-template-columns:repeat(7,minmax(0,1fr))}.t .s{font-size:clamp(18px,4.5vw,30px)}.big{max-width:280px}}
+@media(max-width:600px){nav a.l{display:none}.plans{grid-template-columns:minmax(0,1fr)}.t .nm{font-size:10px}.t{padding:4px 5px}}
+@media(prefers-reduced-motion:reduce){.t{transition:none}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;nav&gt;&lt;a class=&quot;logo&quot; href=&quot;#&quot;&gt;&lt;span&gt;Bw&lt;/span&gt;Banwatch&lt;/a&gt;&lt;span class=&quot;sp&quot;&gt;&lt;/span&gt;&lt;a class=&quot;l&quot; href=&quot;#how&quot;&gt;How it works&lt;/a&gt;&lt;a class=&quot;l&quot; href=&quot;#proof&quot;&gt;Backtest&lt;/a&gt;&lt;a class=&quot;l&quot; href=&quot;#price&quot;&gt;Pricing&lt;/a&gt;&lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Check a product&lt;/a&gt;&lt;/nav&gt;
+&lt;section class=&quot;band&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+ &lt;div class=&quot;head&quot;&gt;
+  &lt;h1&gt;The periodic table of ingredients the EU is about to ban&lt;/h1&gt;
+  &lt;div&gt;&lt;p class=&quot;lede&quot;&gt;56 cosmetic ingredients are somewhere on the path to an EU ban or restriction today. Each tile shows when we expect it to bite.&lt;/p&gt;
+  &lt;div class=&quot;legend&quot;&gt;&lt;span&gt;&lt;i style=&quot;background:var(--law)&quot;&gt;&lt;/i&gt;Date fixed in law&lt;/span&gt;&lt;span&gt;&lt;i style=&quot;background:var(--lik)&quot;&gt;&lt;/i&gt;Likely within 3 years&lt;/span&gt;&lt;span&gt;&lt;i style=&quot;background:var(--wat)&quot;&gt;&lt;/i&gt;Watch&lt;/span&gt;&lt;span&gt;&lt;i style=&quot;background:var(--early)&quot;&gt;&lt;/i&gt;Early signal&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;pt&quot; id=&quot;pt&quot;&gt;&lt;/div&gt;
+ &lt;p class=&quot;note&quot;&gt;Live Banwatch data, 3 December 2026. Year is the expected application date.&lt;/p&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;band&quot; id=&quot;how&quot; style=&quot;border-top:1px solid var(--rule)&quot;&gt;&lt;div class=&quot;wrap ex&quot;&gt;
+ &lt;div class=&quot;big&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;span&gt;40&lt;/span&gt;&lt;span&gt;2029&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;Oc&lt;/div&gt;&lt;div&gt;&lt;b&gt;Octocrylene&lt;/b&gt;&lt;br&gt;UV filter · 78% in 3 yrs&lt;/div&gt;&lt;/div&gt;
+ &lt;div&gt;&lt;h2&gt;Every tile is a chain of public documents&lt;/h2&gt;&lt;p class=&quot;lede&quot;&gt;We place each ingredient on its regulatory path, then forecast the rest from how long 176 past EU cases took. Every step links to its source.&lt;/p&gt;
+  &lt;div class=&quot;steps&quot;&gt;
+   &lt;div&gt;&lt;time&gt;Jul 2025&lt;/time&gt;&lt;span&gt;France submits a REACH restriction dossier &lt;span class=&quot;f&quot;&gt;(Annex XV)&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+   &lt;div&gt;&lt;time&gt;4 Jun 2026&lt;/time&gt;&lt;span&gt;ECHA&#x27;s RAC supports the restriction&lt;/span&gt;&lt;/div&gt;
+   &lt;div&gt;&lt;time&gt;29 Sep 2026&lt;/time&gt;&lt;span&gt;SEAC final opinion; both sent to the Commission&lt;/span&gt;&lt;/div&gt;
+   &lt;div&gt;&lt;time&gt;~Dec 2029&lt;/time&gt;&lt;span&gt;Expected ban on finished cosmetics above 0.001%&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;band dk&quot; id=&quot;proof&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+ &lt;h2&gt;Backdated to January 2024, it flagged all 18 bans of Omnibus VIII&lt;/h2&gt;
+ &lt;p class=&quot;lede&quot; style=&quot;max-width:62ch&quot;&gt;Using only documents public on 1 Jan 2024, the model marked every substance banned on 1 May 2026 as likely, 28 months ahead.&lt;/p&gt;
+ &lt;div class=&quot;figs&quot;&gt;&lt;div&gt;&lt;b&gt;18/18&lt;/b&gt;Omnibus VIII flagged&lt;/div&gt;&lt;div&gt;&lt;b&gt;30/34&lt;/b&gt;bans caught at 24 months&lt;/div&gt;&lt;div&gt;&lt;b&gt;0.12&lt;/b&gt;Brier score, vs 0.25 base rate&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;band&quot; id=&quot;price&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+ &lt;h2&gt;Know before your safety assessor does&lt;/h2&gt;
+ &lt;div class=&quot;plans&quot;&gt;&lt;div class=&quot;plan&quot;&gt;&lt;b&gt;€49 &lt;small&gt;per product&lt;/small&gt;&lt;/b&gt;&lt;span class=&quot;lede&quot;&gt;Status today, forecast and sources for every ingredient.&lt;/span&gt;&lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Buy a report&lt;/a&gt;&lt;/div&gt;
+ &lt;div class=&quot;plan&quot;&gt;&lt;b&gt;€29 &lt;small&gt;per month&lt;/small&gt;&lt;/b&gt;&lt;span class=&quot;lede&quot;&gt;Watch every product. Alert when any tile changes colour.&lt;/span&gt;&lt;a class=&quot;btn r&quot; href=&quot;#&quot;&gt;Start watching&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;p class=&quot;note&quot;&gt;Checkout by CREEM. Draft prices.&lt;/p&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;footer class=&quot;band&quot;&gt;&lt;b&gt;Banwatch&lt;/b&gt;&lt;span&gt;Arctic Express 2026&lt;/span&gt;&lt;span&gt;ECHA · SCCS · EUR-Lex · WTO&lt;/span&gt;&lt;/footer&gt;
+&lt;script&gt;{
+const D=[[&quot;Vetiveryl Acetate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Aluminum Chlorohydrate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Benzyl Salicylate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Citral&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Diethylamino Hydroxybenzoyl Hexyl Benzoate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Triphenyl Phosphate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;2-Phenylpropene&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Nitrous Oxide&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Tetrahydrofurfuryl Methacrylate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Trimethyl phosphate&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Retinol&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Cyclopentasiloxane&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Cyclohexasiloxane&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Cyclotetrasiloxane&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Polyethylene&quot;, &quot;imminent&quot;, &quot;2027&quot;, 1.0], [&quot;Benzophenone-2&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Benzophenone-1&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Basic Blue 99&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Basic Brown 16&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Butylparaben&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Cannabidiol&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Hydroxyapatite&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Isopropyl Cloprostenate&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Thimerosal&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;BHA&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.97], [&quot;Lithium Carbonate&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.86], [&quot;Melaleuca Alternifolia Leaf Oil&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.86], [&quot;Heliotropine&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.86], [&quot;Potassium Borate&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.86], [&quot;Potassium Bromide&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.86], [&quot;Sodium EDTMP&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.86], [&quot;3-(4-tert-Butylphenyl)propionaldehyde&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.95], [&quot;Cuminaldehyde&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.95], [&quot;Cyclamen Aldehyde&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.95], [&quot;p-Cymene&quot;, &quot;likely&quot;, &quot;2028&quot;, 0.95], [&quot;PTFE&quot;, &quot;likely&quot;, &quot;2029&quot;, 0.58], [&quot;Aminomethyl Propanol&quot;, &quot;likely&quot;, &quot;2029&quot;, 0.7], [&quot;Acetyl Hexamethyl Tetralin&quot;, &quot;likely&quot;, &quot;2029&quot;, 0.54], [&quot;Hexamethylindanopyran&quot;, &quot;likely&quot;, &quot;2029&quot;, 0.53], [&quot;Octocrylene&quot;, &quot;likely&quot;, &quot;2029&quot;, 0.78], [&quot;Propylparaben&quot;, &quot;watch&quot;, &quot;2027&quot;, 0.3], [&quot;Acetophenone&quot;, &quot;watch&quot;, &quot;2028&quot;, 0.25], [&quot;Alcohol&quot;, &quot;watch&quot;, &quot;2029&quot;, 0.22], [&quot;Resorcinol&quot;, &quot;watch&quot;, &quot;2029&quot;, 0.2], [&quot;Titanium Dioxide&quot;, &quot;watch&quot;, &quot;2029&quot;, 0.27], [&quot;Glyoxylic Acid&quot;, &quot;watch&quot;, &quot;2029&quot;, 0.26], [&quot;Phytonadione Epoxide&quot;, &quot;watch&quot;, &quot;2029&quot;, 0.32], [&quot;Carvone&quot;, &quot;watch&quot;, &quot;2030&quot;, 0.16], [&quot;Colophonium&quot;, &quot;watch&quot;, &quot;2030&quot;, 0.24], [&quot;Hydroxycitronellal&quot;, &quot;watch&quot;, &quot;2030&quot;, 0.2], [&quot;Sodium Fluoride&quot;, &quot;none&quot;, &quot;2030&quot;, 0.05], [&quot;Ethylhexyl Dimethyl PABA&quot;, &quot;none&quot;, &quot;2031&quot;, 0.0], [&quot;Methylparaben&quot;, &quot;none&quot;, &quot;2032&quot;, 0.0], [&quot;Trimethylolpropane&quot;, &quot;none&quot;, &quot;2032&quot;, 0.0], [&quot;Terpineol&quot;, &quot;none&quot;, &quot;2032&quot;, 0.0], [&quot;Geraniol&quot;, &quot;none&quot;, &quot;2032&quot;, 0]];
+const sym=n=&gt;{const w=n.replace(/[^A-Za-z ]/g,&#x27; &#x27;).trim().split(/\s+/).filter(x=&gt;x.length&gt;1);return w.length&gt;1?w[0][0].toUpperCase()+w[1][0].toLowerCase():w[0].slice(0,2).replace(/^./,c=&gt;c.toUpperCase())};
+const e=s=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;&#x27;&amp;#&#x27;+c.charCodeAt(0)+&#x27;;&#x27;);
+document.getElementById(&#x27;pt&#x27;).innerHTML=D.map((d,i)=&gt;`&lt;div class=&quot;t ${e(d[1])}&quot; title=&quot;${e(d[0])}, ${d[1]===&#x27;imminent&#x27;?&#x27;applies&#x27;:&#x27;expected&#x27;} ${e(d[2])}&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;span&gt;${i+1}&lt;/span&gt;&lt;span&gt;${e(d[2])}&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;${e(sym(d[0]))}&lt;/div&gt;&lt;div class=&quot;nm&quot;&gt;${e(d[0])}&lt;/div&gt;&lt;/div&gt;`).join(&#x27;&#x27;);
+}&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;"></iframe></section><section class="d" id="d4"><header><h2>Draft 4 · Seismograph</h2><p>From string 3: regulatory steps are foreshocks, the ban is the quake. Real stage dates for six ingredients.</p></header><iframe title="Draft 4 · Seismograph" sandbox="allow-scripts allow-same-origin" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Banwatch draft 4&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800;900&amp;family=Chivo+Mono:wght@400&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+/* VOICE occasion, an early-warning instrument: quiet, dark, precise
+   IDEA a smoked-drum seismograph: regulatory steps are the foreshocks, the ban is the quake
+   PICTURE full-bleed seismogram, one trace per ingredient on a 2024 to 2030 time axis, a red line at today
+   COLOUR smoked black #101010, scratched-white traces #ece9e2, quake red #ff3b30, dim grey #6f6c66
+   TYPE Chivo 900 headlines + Chivo, Chivo Mono only for the time axis
+   LAYOUT title in the quiet top-left of the seismogram, the drum fills the first screen; plain bands below; phone: drum shortened, labels above traces */
+:root{color-scheme:dark;--bg:#101010;--ink:#ece9e2;--mute:#9a968f;--red:#ff3b30;--line:#2a2927;--paper:light-dark(#f4f2ee,#18181a);--pink:light-dark(#141414,#ece9e2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Chivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:16px max(5vw,16px)}
+.logo{font:900 22px Chivo,sans-serif;color:inherit;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo svg{width:28px;height:16px}
+nav .sp{flex:1}nav a.l{color:var(--mute);text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:3px;background:var(--ink);color:#101010;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn.r{background:var(--red);color:#fff}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--ink)}
+.drum{position:relative;min-height:min(86svh,760px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 70% 40%,#1b1a19,#0c0c0c)}
+.drum svg{position:absolute;inset:0;width:100%;height:100%}
+.over{position:relative;z-index:1;max-width:560px;padding:clamp(24px,4vw,56px) max(5vw,16px) 0}
+h1{font:900 clamp(36px,5vw,62px)/1.02 Chivo,sans-serif;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance}
+h2{font:900 clamp(28px,3.4vw,42px)/1.05 Chivo,sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 20px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+svg text{font:13px &quot;Chivo Mono&quot;,monospace;fill:var(--mute)}
+svg .nm{font:600 14px Chivo,sans-serif;fill:var(--ink)}
+svg .nm2{font:400 13px Chivo,sans-serif;fill:var(--mute)}
+svg .rl{fill:var(--red);font:600 13px Chivo,sans-serif}
+.paper{background:var(--paper);color:var(--pink)}
+.paper .lede{color:color-mix(in srgb,var(--pink) 65%,var(--paper))}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.three div{border-top:2px solid currentColor;padding-top:12px}
+.three b{display:block;font:900 clamp(32px,3.6vw,48px)/1 Chivo,sans-serif;margin-bottom:6px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.plan{border:1px solid var(--line);padding:24px;border-radius:4px;display:grid;gap:10px}
+.plan b{font:900 46px/1 Chivo,sans-serif}.plan b small{font:400 16px Chivo;color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){.three,.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a.l{display:none}.drum{min-height:720px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;nav&gt;&lt;a class=&quot;logo&quot; href=&quot;#&quot;&gt;&lt;svg viewBox=&quot;0 0 28 16&quot;&gt;&lt;path d=&quot;M0 8h8l2-6 3 12 3-9 2 3h10&quot; fill=&quot;none&quot; stroke=&quot;#ff3b30&quot; stroke-width=&quot;2&quot;/&gt;&lt;/svg&gt;Banwatch&lt;/a&gt;&lt;span class=&quot;sp&quot;&gt;&lt;/span&gt;&lt;a class=&quot;l&quot; href=&quot;#how&quot;&gt;How it works&lt;/a&gt;&lt;a class=&quot;l&quot; href=&quot;#proof&quot;&gt;Backtest&lt;/a&gt;&lt;a class=&quot;l&quot; href=&quot;#price&quot;&gt;Pricing&lt;/a&gt;&lt;a class=&quot;btn o&quot; href=&quot;#&quot;&gt;Sign in&lt;/a&gt;&lt;/nav&gt;
+&lt;section class=&quot;drum&quot;&gt;&lt;svg id=&quot;sg&quot; aria-label=&quot;Seismogram of six ingredients from 2024 to 2030&quot;&gt;&lt;/svg&gt;
+ &lt;div class=&quot;over&quot;&gt;&lt;h1&gt;Feel the ban before it lands&lt;/h1&gt;&lt;p class=&quot;lede&quot;&gt;Every EU cosmetics ban is preceded by years of public tremors: committee opinions, draft acts, WTO notices. Banwatch records them for each of your ingredients and tells you when the quake hits.&lt;/p&gt;&lt;div class=&quot;cta&quot;&gt;&lt;a class=&quot;btn r&quot; href=&quot;#&quot;&gt;Scan a label&lt;/a&gt;&lt;a class=&quot;btn o&quot; href=&quot;#proof&quot;&gt;See the backtest&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class=&quot;band paper&quot; id=&quot;how&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+ &lt;h2&gt;Six ingredients, six different distances from the quake&lt;/h2&gt;
+ &lt;p class=&quot;lede&quot; style=&quot;max-width:64ch&quot;&gt;Small ticks are regulatory steps that have happened, with dates from ECHA, the SCCS, the WTO and the Official Journal. A solid rupture is a date fixed in law; a dashed one is our forecast from 176 past EU cases.&lt;/p&gt;
+ &lt;div class=&quot;three&quot;&gt;&lt;div&gt;&lt;b&gt;44 mo&lt;/b&gt;median from an ECHA RAC opinion to the ban&lt;/div&gt;&lt;div&gt;&lt;b&gt;19 mo&lt;/b&gt;from a published CLP amendment&lt;/div&gt;&lt;div&gt;&lt;b&gt;12 mo&lt;/b&gt;from a WTO notification&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;band&quot; id=&quot;proof&quot;&gt;&lt;div class=&quot;wrap split&quot;&gt;
+ &lt;div&gt;&lt;h2&gt;Backdated to 1 January 2024, it heard Omnibus VIII coming&lt;/h2&gt;&lt;p class=&quot;lede&quot;&gt;With only what was public then, all 18 substances banned on 1 May 2026 were flagged likely, 28 months early.&lt;/p&gt;&lt;/div&gt;
+ &lt;div class=&quot;three&quot; style=&quot;grid-template-columns:repeat(auto-fit,minmax(8em,1fr))&quot;&gt;&lt;div&gt;&lt;b&gt;18/18&lt;/b&gt;flagged&lt;/div&gt;&lt;div&gt;&lt;b&gt;30/34&lt;/b&gt;caught at 24 mo&lt;/div&gt;&lt;div&gt;&lt;b&gt;0.12&lt;/b&gt;Brier vs 0.25&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;band&quot; id=&quot;price&quot; style=&quot;border-top:1px solid var(--line)&quot;&gt;&lt;div class=&quot;wrap&quot;&gt;
+ &lt;h2&gt;One report, or a seismograph for your whole range&lt;/h2&gt;
+ &lt;div class=&quot;split&quot; style=&quot;margin-top:16px&quot;&gt;&lt;div class=&quot;plan&quot;&gt;&lt;b&gt;€49 &lt;small&gt;per product&lt;/small&gt;&lt;/b&gt;&lt;span class=&quot;lede&quot;&gt;Status, forecast and sources for every ingredient.&lt;/span&gt;&lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Buy a report&lt;/a&gt;&lt;/div&gt;
+ &lt;div class=&quot;plan&quot;&gt;&lt;b&gt;€29 &lt;small&gt;per month&lt;/small&gt;&lt;/b&gt;&lt;span class=&quot;lede&quot;&gt;All products watched; an alert on every new tremor.&lt;/span&gt;&lt;a class=&quot;btn r&quot; href=&quot;#&quot;&gt;Start watching&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;p class=&quot;lede&quot; style=&quot;font-size:13px;margin-top:10px&quot;&gt;Checkout by CREEM. Draft prices.&lt;/p&gt;
+&lt;/div&gt;&lt;/section&gt;
+&lt;footer class=&quot;band&quot;&gt;&lt;b style=&quot;color:var(--ink)&quot;&gt;Banwatch&lt;/b&gt;&lt;span&gt;Arctic Express 2026&lt;/span&gt;&lt;span&gt;ECHA · SCCS · EUR-Lex · WTO&lt;/span&gt;&lt;/footer&gt;
+&lt;script&gt;{
+const D=[{&quot;n&quot;: &quot;Tetrahydrofurfuryl Methacrylate&quot;, &quot;use&quot;: &quot;nail gel&quot;, &quot;ev&quot;: [&quot;2025-06-20&quot;, &quot;2026-07-08&quot;, &quot;2026-09-21&quot;], &quot;ban&quot;: &quot;2027-02-01&quot;, &quot;fixed&quot;: 1}, {&quot;n&quot;: &quot;Butylparaben&quot;, &quot;use&quot;: &quot;preservative&quot;, &quot;ev&quot;: [&quot;2025-04-30&quot;, &quot;2026-07-08&quot;, &quot;2026-09-21&quot;], &quot;ban&quot;: &quot;2028-02-01&quot;, &quot;fixed&quot;: 0}, {&quot;n&quot;: &quot;Benzophenone-1&quot;, &quot;use&quot;: &quot;UV absorber&quot;, &quot;ev&quot;: [&quot;2025-03-27&quot;, &quot;2026-07-08&quot;, &quot;2026-09-21&quot;], &quot;ban&quot;: &quot;2028-02-01&quot;, &quot;fixed&quot;: 0}, {&quot;n&quot;: &quot;Melaleuca Alternifolia Leaf Oil&quot;, &quot;use&quot;: &quot;tea tree oil&quot;, &quot;ev&quot;: [&quot;2024-02-01&quot;, &quot;2025-10-30&quot;, &quot;2025-11-27&quot;], &quot;ban&quot;: &quot;2028-02-01&quot;, &quot;fixed&quot;: 0}, {&quot;n&quot;: &quot;Aminomethyl Propanol&quot;, &quot;use&quot;: &quot;pH adjuster&quot;, &quot;ev&quot;: [&quot;2025-12-04&quot;], &quot;ban&quot;: &quot;2029-07-01&quot;, &quot;fixed&quot;: 0}, {&quot;n&quot;: &quot;Octocrylene&quot;, &quot;use&quot;: &quot;UV filter&quot;, &quot;ev&quot;: [&quot;2025-07-01&quot;, &quot;2026-06-04&quot;, &quot;2026-09-29&quot;], &quot;ban&quot;: &quot;2029-12-01&quot;, &quot;fixed&quot;: 0}];
+const s=document.getElementById(&#x27;sg&#x27;);
+const t=d=&gt;{const [y,m,dd]=d.split(&#x27;-&#x27;).map(Number);return y+(m-1)/12+(dd-1)/365};
+const T0=2024,T1=2030.5,NOW=t(&#x27;2026-12-03&#x27;);
+let seed=7;const rnd=()=&gt;(seed=seed*16807%2147483647)/2147483647;
+const draw=()=&gt;{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;seed=7;
+ const narrow=W&lt;700,top=narrow?330:Math.min(300,H*.42),bot=40,L=narrow?16:Math.max(40,W*.05),R=narrow?16:Math.max(40,W*.05);
+ const x=v=&gt;L+(v-T0)/(T1-T0)*(W-L-R),row=(H-top-bot)/D.length;let o=&#x27;&#x27;;
+ for(let y=T0;y&lt;=2030;y++){const X=x(y);o+=`&lt;line x1=&quot;${X}&quot; x2=&quot;${X}&quot; y1=&quot;${top-10}&quot; y2=&quot;${H-bot}&quot; stroke=&quot;#2a2927&quot;/&gt;`;if(!narrow||y%2==0)o+=`&lt;text x=&quot;${X+4}&quot; y=&quot;${H-bot+22}&quot;&gt;${y}&lt;/text&gt;`}
+ const nx=x(NOW);o+=`&lt;line x1=&quot;${nx}&quot; x2=&quot;${nx}&quot; y1=&quot;${top-24}&quot; y2=&quot;${H-bot}&quot; stroke=&quot;#ff3b30&quot; stroke-width=&quot;1.5&quot;/&gt;&lt;text class=&quot;rl&quot; x=&quot;${nx+6}&quot; y=&quot;${top-12}&quot;&gt;today&lt;/text&gt;`;
+ D.forEach((d,i)=&gt;{const y0=top+row*(i+.62),ban=t(d.ban),ev=d.ev.map(t);let p=`M${L} ${y0}`;
+  for(let X=L;X&lt;=W-R;X+=2){const v=T0+(X-L)/(W-L-R)*(T1-T0);let a=1.2*rnd();
+   ev.forEach(e=&gt;{const k=Math.abs(v-e);if(k&lt;.12)a+=(1-k/.12)*row*.32});
+   const k=Math.abs(v-ban);if(k&lt;.2)a+=(1-k/.2)*row*.55;
+   if(v&gt;ban+.2)a*=.4;
+   p+=`L${X.toFixed(1)} ${(y0+(rnd()-.5)*2*a).toFixed(1)}`}
+  const fut=`&lt;rect x=&quot;${nx}&quot; y=&quot;${y0-row/2}&quot; width=&quot;${W-R-nx}&quot; height=&quot;${row}&quot; fill=&quot;#101010&quot; opacity=&quot;${d.fixed?0:.0}&quot;/&gt;`;
+  o+=`&lt;path d=&quot;${p}&quot; fill=&quot;none&quot; stroke=&quot;#ece9e2&quot; stroke-width=&quot;1.1&quot; opacity=&quot;.9&quot;/&gt;`;
+  const bx=x(ban);o+=`&lt;line x1=&quot;${bx}&quot; x2=&quot;${bx}&quot; y1=&quot;${y0-row*.45}&quot; y2=&quot;${y0+row*.45}&quot; stroke=&quot;#ff3b30&quot; stroke-width=&quot;2.5&quot; ${d.fixed?&#x27;&#x27;:&#x27;stroke-dasharray=&quot;4 4&quot;&#x27;}/&gt;`;
+  o+=`&lt;text class=&quot;nm&quot; x=&quot;${L}&quot; y=&quot;${y0-row*.34}&quot;&gt;${d.n}&lt;/text&gt;&lt;text class=&quot;nm2&quot; x=&quot;${L}&quot; y=&quot;${y0-row*.34+17}&quot;&gt;${d.use} · ${d.fixed?&#x27;ban fixed&#x27;:&#x27;forecast&#x27;} ${d.ban.slice(0,7)}&lt;/text&gt;`;
+ });
+ s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;"></iframe></section>
+<script>{const fit=f=>{try{const d=f.contentDocument;if(d&&d.body)f.style.height=Math.max(600,d.documentElement.scrollHeight)+'px'}catch(e){}};
+document.querySelectorAll('iframe').forEach(f=>{f.addEventListener('load',()=>{fit(f);setTimeout(()=>fit(f),800);setTimeout(()=>fit(f),2500)})});
+addEventListener('resize',()=>document.querySelectorAll('iframe').forEach(fit))}</script>
+</body></html>

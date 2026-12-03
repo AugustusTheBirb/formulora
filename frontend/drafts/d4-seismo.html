@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banwatch draft 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800;900&family=Chivo+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, an early-warning instrument: quiet, dark, precise
+   IDEA a smoked-drum seismograph: regulatory steps are the foreshocks, the ban is the quake
+   PICTURE full-bleed seismogram, one trace per ingredient on a 2024 to 2030 time axis, a red line at today
+   COLOUR smoked black #101010, scratched-white traces #ece9e2, quake red #ff3b30, dim grey #6f6c66
+   TYPE Chivo 900 headlines + Chivo, Chivo Mono only for the time axis
+   LAYOUT title in the quiet top-left of the seismogram, the drum fills the first screen; plain bands below; phone: drum shortened, labels above traces */
+:root{color-scheme:dark;--bg:#101010;--ink:#ece9e2;--mute:#9a968f;--red:#ff3b30;--line:#2a2927;--paper:light-dark(#f4f2ee,#18181a);--pink:light-dark(#141414,#ece9e2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Chivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:16px max(5vw,16px)}
+.logo{font:900 22px Chivo,sans-serif;color:inherit;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo svg{width:28px;height:16px}
+nav .sp{flex:1}nav a.l{color:var(--mute);text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:3px;background:var(--ink);color:#101010;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn.r{background:var(--red);color:#fff}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--ink)}
+.drum{position:relative;min-height:min(86svh,760px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 70% 40%,#1b1a19,#0c0c0c)}
+.drum svg{position:absolute;inset:0;width:100%;height:100%}
+.over{position:relative;z-index:1;max-width:560px;padding:clamp(24px,4vw,56px) max(5vw,16px) 0}
+h1{font:900 clamp(36px,5vw,62px)/1.02 Chivo,sans-serif;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance}
+h2{font:900 clamp(28px,3.4vw,42px)/1.05 Chivo,sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 20px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+svg text{font:13px "Chivo Mono",monospace;fill:var(--mute)}
+svg .nm{font:600 14px Chivo,sans-serif;fill:var(--ink)}
+svg .nm2{font:400 13px Chivo,sans-serif;fill:var(--mute)}
+svg .rl{fill:var(--red);font:600 13px Chivo,sans-serif}
+.paper{background:var(--paper);color:var(--pink)}
+.paper .lede{color:color-mix(in srgb,var(--pink) 65%,var(--paper))}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.three div{border-top:2px solid currentColor;padding-top:12px}
+.three b{display:block;font:900 clamp(32px,3.6vw,48px)/1 Chivo,sans-serif;margin-bottom:6px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.plan{border:1px solid var(--line);padding:24px;border-radius:4px;display:grid;gap:10px}
+.plan b{font:900 46px/1 Chivo,sans-serif}.plan b small{font:400 16px Chivo;color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){.three,.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a.l{display:none}.drum{min-height:720px}}
+</style></head><body>
+<nav><a class="logo" href="#"><svg viewBox="0 0 28 16"><path d="M0 8h8l2-6 3 12 3-9 2 3h10" fill="none" stroke="#ff3b30" stroke-width="2"/></svg>Banwatch</a><span class="sp"></span><a class="l" href="#how">How it works</a><a class="l" href="#proof">Backtest</a><a class="l" href="#price">Pricing</a><a class="btn o" href="#">Sign in</a></nav>
+<section class="drum"><svg id="sg" aria-label="Seismogram of six ingredients from 2024 to 2030"></svg>
+ <div class="over"><h1>Feel the ban before it lands</h1><p class="lede">Every EU cosmetics ban is preceded by years of public tremors: committee opinions, draft acts, WTO notices. Banwatch records them for each of your ingredients and tells you when the quake hits.</p><div class="cta"><a class="btn r" href="#">Scan a label</a><a class="btn o" href="#proof">See the backtest</a></div></div>
+</section>
+<section class="band paper" id="how"><div class="wrap">
+ <h2>Six ingredients, six different distances from the quake</h2>
+ <p class="lede" style="max-width:64ch">Small ticks are regulatory steps that have happened, with dates from ECHA, the SCCS, the WTO and the Official Journal. A solid rupture is a date fixed in law; a dashed one is our forecast from 176 past EU cases.</p>
+ <div class="three"><div><b>44 mo</b>median from an ECHA RAC opinion to the ban</div><div><b>19 mo</b>from a published CLP amendment</div><div><b>12 mo</b>from a WTO notification</div></div>
+</div></section>
+<section class="band" id="proof"><div class="wrap split">
+ <div><h2>Backdated to 1 January 2024, it heard Omnibus VIII coming</h2><p class="lede">With only what was public then, all 18 substances banned on 1 May 2026 were flagged likely, 28 months early.</p></div>
+ <div class="three" style="grid-template-columns:repeat(auto-fit,minmax(8em,1fr))"><div><b>18/18</b>flagged</div><div><b>30/34</b>caught at 24 mo</div><div><b>0.12</b>Brier vs 0.25</div></div>
+</div></section>
+<section class="band" id="price" style="border-top:1px solid var(--line)"><div class="wrap">
+ <h2>One report, or a seismograph for your whole range</h2>
+ <div class="split" style="margin-top:16px"><div class="plan"><b>€49 <small>per product</small></b><span class="lede">Status, forecast and sources for every ingredient.</span><a class="btn" href="#">Buy a report</a></div>
+ <div class="plan"><b>€29 <small>per month</small></b><span class="lede">All products watched; an alert on every new tremor.</span><a class="btn r" href="#">Start watching</a></div></div>
+ <p class="lede" style="font-size:13px;margin-top:10px">Checkout by CREEM. Draft prices.</p>
+</div></section>
+<footer class="band"><b style="color:var(--ink)">Banwatch</b><span>Arctic Express 2026</span><span>ECHA · SCCS · EUR-Lex · WTO</span></footer>
+<script>{
+const D=[{"n": "Tetrahydrofurfuryl Methacrylate", "use": "nail gel", "ev": ["2025-06-20", "2026-07-08", "2026-09-21"], "ban": "2027-02-01", "fixed": 1}, {"n": "Butylparaben", "use": "preservative", "ev": ["2025-04-30", "2026-07-08", "2026-09-21"], "ban": "2028-02-01", "fixed": 0}, {"n": "Benzophenone-1", "use": "UV absorber", "ev": ["2025-03-27", "2026-07-08", "2026-09-21"], "ban": "2028-02-01", "fixed": 0}, {"n": "Melaleuca Alternifolia Leaf Oil", "use": "tea tree oil", "ev": ["2024-02-01", "2025-10-30", "2025-11-27"], "ban": "2028-02-01", "fixed": 0}, {"n": "Aminomethyl Propanol", "use": "pH adjuster", "ev": ["2025-12-04"], "ban": "2029-07-01", "fixed": 0}, {"n": "Octocrylene", "use": "UV filter", "ev": ["2025-07-01", "2026-06-04", "2026-09-29"], "ban": "2029-12-01", "fixed": 0}];
+const s=document.getElementById('sg');
+const t=d=>{const [y,m,dd]=d.split('-').map(Number);return y+(m-1)/12+(dd-1)/365};
+const T0=2024,T1=2030.5,NOW=t('2026-12-03');
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;seed=7;
+ const narrow=W<700,top=narrow?330:Math.min(300,H*.42),bot=40,L=narrow?16:Math.max(40,W*.05),R=narrow?16:Math.max(40,W*.05);
+ const x=v=>L+(v-T0)/(T1-T0)*(W-L-R),row=(H-top-bot)/D.length;let o='';
+ for(let y=T0;y<=2030;y++){const X=x(y);o+=`<line x1="${X}" x2="${X}" y1="${top-10}" y2="${H-bot}" stroke="#2a2927"/>`;if(!narrow||y%2==0)o+=`<text x="${X+4}" y="${H-bot+22}">${y}</text>`}
+ const nx=x(NOW);o+=`<line x1="${nx}" x2="${nx}" y1="${top-24}" y2="${H-bot}" stroke="#ff3b30" stroke-width="1.5"/><text class="rl" x="${nx+6}" y="${top-12}">today</text>`;
+ D.forEach((d,i)=>{const y0=top+row*(i+.62),ban=t(d.ban),ev=d.ev.map(t);let p=`M${L} ${y0}`;
+  for(let X=L;X<=W-R;X+=2){const v=T0+(X-L)/(W-L-R)*(T1-T0);let a=1.2*rnd();
+   ev.forEach(e=>{const k=Math.abs(v-e);if(k<.12)a+=(1-k/.12)*row*.32});
+   const k=Math.abs(v-ban);if(k<.2)a+=(1-k/.2)*row*.55;
+   if(v>ban+.2)a*=.4;
+   p+=`L${X.toFixed(1)} ${(y0+(rnd()-.5)*2*a).toFixed(1)}`}
+  const fut=`<rect x="${nx}" y="${y0-row/2}" width="${W-R-nx}" height="${row}" fill="#101010" opacity="${d.fixed?0:.0}"/>`;
+  o+=`<path d="${p}" fill="none" stroke="#ece9e2" stroke-width="1.1" opacity=".9"/>`;
+  const bx=x(ban);o+=`<line x1="${bx}" x2="${bx}" y1="${y0-row*.45}" y2="${y0+row*.45}" stroke="#ff3b30" stroke-width="2.5" ${d.fixed?'':'stroke-dasharray="4 4"'}/>`;
+  o+=`<text class="nm" x="${L}" y="${y0-row*.34}">${d.n}</text><text class="nm2" x="${L}" y="${y0-row*.34+17}">${d.use} · ${d.fixed?'ban fixed':'forecast'} ${d.ban.slice(0,7)}</text>`;
+ });
+ s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}</script>
+</body></html>
