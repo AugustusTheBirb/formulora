@@ -62,7 +62,7 @@ export default function App() {
     setErr(null); setJob(j)
     try {
       const r = j.kind === 'text' ? await analyzeText(j.text, j.llm) : await analyzeImage(j.file, j.llm)
-      if (!r.ingredients?.length) throw new ApiError('http', j.kind === 'image' ? "We couldn't read any ingredients on that photo. Try a sharper, straight-on shot of the INCI list, or paste the text." : "We couldn't find any ingredients in that text. Paste the INCI list, separated by commas.")
+      if (!r.ingredients?.length) throw new ApiError('http', j.kind === 'image' ? "We couldn't read any ingredients on that photo. Try a sharper, straight-on shot of the ingredient list, or paste the text." : "We couldn't find any ingredients in that text. Paste the ingredient list, separated by commas.")
       setFinishing(true); await new Promise(res => setTimeout(res, 550))
       setResult(r); setLabel(j.label)
       try { sessionStorage.setItem('fl.result', JSON.stringify(r)); sessionStorage.setItem('fl.label', j.label) } catch { /* quota */ }
@@ -72,7 +72,7 @@ export default function App() {
       const ocr = j.kind === 'image'
       setErr({
         title: ae.kind === 'down' ? 'The forecaster is offline' : ocr ? "We couldn't read that label" : "That didn't work",
-        body: ocr && ae.kind === 'http' && /answered 5\d\d/.test(ae.message) ? "We couldn't read the ingredients on that photo. Try a sharper, straight-on shot of the INCI list, or paste the text instead." : ae.message,
+        body: ocr && ae.kind === 'http' && /answered 5\d\d/.test(ae.message) ? "We couldn't read the ingredients on that photo. Try a sharper, straight-on shot of the ingredient list, or paste the text instead." : ae.message,
       })
     } finally { setJob(null); setFinishing(false) }
   }
@@ -128,17 +128,15 @@ function Landing({ onRun, err, clearErr }: { onRun: (j: Job) => void; err: Err |
         <div className="hg">
           <div>
             <h1>See EU ingredient bans coming, years ahead</h1>
-            <p className="lede">Paste your INCI list or snap the label. We'll tell you what the EU is moving against, and when.</p>
             <form className={'hin' + (drag ? ' drag' : '')} onSubmit={e => { e.preventDefault(); submit(text) }}
               onDragOver={e => { e.preventDefault(); setDrag(true) }} onDragLeave={() => setDrag(false)}
               onDrop={e => { e.preventDefault(); setDrag(false); pickFile(e.dataTransfer.files?.[0]) }}>
-              <label htmlFor="hinci" className="sr">INCI list</label>
-              <input id="hinci" value={text} onChange={e => setText(e.target.value)} placeholder="Paste INCI list, or drop a photo" />
+              <label htmlFor="hinci" className="sr">Ingredient list</label>
+              <input id="hinci" value={text} onChange={e => setText(e.target.value)} placeholder="Paste your ingredient list" />
               <input ref={fileRef} type="file" accept="image/*" className="sr" onChange={e => pickFile(e.target.files?.[0])} />
-              <button type="button" className="btn o photo" onClick={() => fileRef.current?.click()}>Photo</button>
               <button className="btn c">Check free</button>
             </form>
-            <div className="opts">
+            <div className="opts"><button type="button" className="lnk" onClick={() => fileRef.current?.click()}>or upload a label photo</button>
               <label className="tog"><input type="checkbox" checked={llm} onChange={e => setLlm(e.target.checked)} /><span className="sw" />Ask the AI panel (slower)</label>
             </div>
             <div className="chips"><span>Try an example</span>
@@ -174,7 +172,7 @@ function Landing({ onRun, err, clearErr }: { onRun: (j: Job) => void; err: Err |
 
       <section id="check" style={{ paddingTop: 0 }}><div className="wrap"><div className="close">
         <h2>What's in your formula?</h2>
-        <form onSubmit={e => { e.preventDefault(); submit(text2) }}><label htmlFor="inci" className="sr">INCI list</label><textarea id="inci" value={text2} onChange={e => setText2(e.target.value)} placeholder="Aqua, Glycerin, Octocrylene, Aminomethyl Propanol, Parfum…" /><button className="btn c">Forecast it</button></form>
+        <form onSubmit={e => { e.preventDefault(); submit(text2) }}><label htmlFor="inci" className="sr">Ingredient list</label><textarea id="inci" value={text2} onChange={e => setText2(e.target.value)} placeholder="Aqua, Glycerin, Octocrylene, Aminomethyl Propanol, Parfum…" /><button className="btn c">Forecast it</button></form>
       </div>
         <Footer />
       </div></section>
@@ -236,7 +234,7 @@ function Loading({ job, done: finished }: { job: Job; done?: boolean }) {
   useEffect(() => { const s = performance.now(); const id = setInterval(() => setT(performance.now() - s), 100); return () => clearInterval(id) }, [])
   const steps = [
     ...(job.kind === 'image' ? [['Reading the label photo', 9000]] as [string, number][] : []),
-    ['Matching INCI names to substances', 600] as [string, number],
+    ['Matching ingredient names to substances', 600] as [string, number],
     ['Checking EU annexes and pending acts', 600] as [string, number],
     ['Timing each ban pipeline', 600] as [string, number],
     ...(job.llm ? [['Asking the AI panel to review each forecast', 24000]] as [string, number][] : []),
@@ -289,7 +287,7 @@ function Report({ r, label, onBuy }: { r: AnalyzeResult; label: string; onBuy: (
 
       <main className="wrap rbody">
         {r.ocr_text && <details className="ocr"><summary>Text we read from the label</summary><p>{r.ocr_text}</p></details>}
-        {tracked === 0 && <div className="empty"><h2>Nothing on our watchlist</h2><p className="lede">None of these {r.summary.n} ingredients has an EU ban or restriction moving. Check the spelling matches the INCI names on the label if you expected a hit.</p></div>}
+        {tracked === 0 && <div className="empty"><h2>Nothing on our watchlist</h2><p className="lede">None of these {r.summary.n} ingredients has an EU ban or restriction moving. Check the spelling matches the ingredient names on the label if you expected a hit.</p></div>}
         {groups.filter(g => g.items.length).map(g => (
           <section key={g.key} className="grp">
             <div className="gh"><span className="gdot" style={{ background: g.dot }} /><h2>{g.title}</h2><span className="gn">{g.items.length}</span></div>
