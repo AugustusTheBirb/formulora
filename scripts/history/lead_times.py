@@ -15,7 +15,7 @@ H = json.loads((ROOT / "data" / "history.json").read_text())
 WITH_IMPUTED = "--with-imputed" in sys.argv
 
 PAIRS = [
-    ("clh_intention", "rac_opinion"), ("clh_proposal", "rac_opinion"),
+    ("clh_intention", "rac_opinion"), ("clh_proposal", "rac_opinion"), ("clh_intention", "ban_applies"), ("clh_proposal", "ban_applies"),
     ("rac_opinion", "clp_atp_adopted"), ("rac_opinion", "clp_atp_published"), ("rac_opinion", "ban_applies"),
     ("clp_atp_adopted", "clp_atp_published"), ("clp_atp_published", "clp_atp_applies"),
     ("clp_atp_published", "wto_notified"), ("clp_atp_published", "omnibus_adopted"), ("clp_atp_published", "ban_applies"),

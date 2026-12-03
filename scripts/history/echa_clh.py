@@ -13,7 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = kfetch.RAW / "echa_clh.json"
 H = json.loads((ROOT / "data" / "history.json").read_text())
 done = json.loads(OUT.read_text()) if OUT.exists() else {}
-ACTS = tuple(sys.argv[1:]) or ("2026/78", "2025/877", "Omnibus IX", "2023/1490")
+ACTS = tuple(sys.argv[1:]) or ("2026/78", "2025/877", "Omnibus IX", "2023/1490", "2022/1531", "2021/1902", "2021/850")
 
 
 def d(s):
@@ -37,18 +37,20 @@ def one(e):
     rac = e["stages"]["rac_opinion"]
     names = [short(x) for x in e["name"].split(";")[:2]]
     tokens = [re.sub(r"[^a-z0-9]", "", n.lower()) for n in names if len(n) > 4]
-    try:
-        res = kfetch.search(f"ECHA registry of CLH intentions until outcome {names[0]}", 8)
-    except Exception as ex:
-        return sid, None, "search err " + str(ex)[:80]
+    results = []
+    for qq in (f"clh_opinion_{names[0].lower()}", f"{names[0]} CLH intention"):
+        try:
+            results += kfetch.search(qq, 8, site="echa.europa.eu").get("results", [])
+        except Exception as ex:
+            pass
     urls = []
-    for r in res.get("results", []):
+    for r in results:
         u = r.get("url", "")
         if "registry-of-clh-intentions-until-outcome/-/dislist/details/" in u:
             u = u.split("?")[0]
             if u not in urls:
                 urls.append(u)
-    for u in urls[:4]:
+    for u in urls[:5]:
         try:
             t = kfetch.page_text(kfetch.fetch([u], max_chars=8000))[0][1]
         except Exception:
