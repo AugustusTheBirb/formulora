@@ -140,6 +140,8 @@ PRIOR_Q_STRENGTH = 4.0      # Beta prior pseudo-observations
 PRIOR_LEAD_STRENGTH = 3.0   # log-normal prior pseudo-observations
 EMPIRICAL_MIN_N = 10
 NO_PRECEDENT_Q = 0.30      # explicit low prior for routes with no resolved history (e.g. biocides)
+ATP_RULE_RESIDUAL = 0.5   # share of the stage-based forecast kept for "ban applies, but not on the CLP date"
+SCCS_STAGES = ("sccs_mandate", "sccs_preliminary", "sccs_final")
 # Risk buckets: derived from probabilities only
 RISK_IMMINENT_P12 = 0.8    # or a legally fixed date
 RISK_LIKELY_P36 = 0.5
@@ -216,6 +218,12 @@ def known_date(stage: str, stages: dict[str, date]) -> date:
 def known_stages(stages: dict[str, date], as_of: date) -> dict[str, date]:
     """Only stages knowable on as_of. This is the single leakage gate used by the backtest."""
     return {s: d for s, d in stages.items() if known_date(s, stages) <= as_of}
+
+
+def exemption_flag(stages: dict, route: str) -> bool:
+    """A CMR substance with an SCCS assessment on record: the visible trace of an Art. 15 exemption request.
+    In history every such case (6/6) ended in an exemption, not a ban."""
+    return route == "cmr_art15" and any(s in stages for s in SCCS_STAGES)
 
 
 def infer_route(stages: dict, hazard_class: str | None = None, route: str | None = None) -> str:
@@ -306,6 +314,17 @@ class LeadModel:
         self.route_non_bans: dict[str, int] = {}
         self.align_hits = 0     # ban_applies within ALIGN_TOL_DAYS of clp_atp_applies
         self.align_n = 0
+        # Structural CMR rule (see scripts/calib): did the ban apply on the CLP applicability date?
+        # Counted over ALL resolved CMR cases incl. Art. 15 exemptions; and separately for cases where
+        # an SCCS assessment (the visible trace of an exemption request) was on record.
+        self.atp_hits = 0
+        self.atp_n = 0
+        self.atp_flag_hits = 0
+        self.atp_flag_n = 0
+        # Semi-Markov pieces for CMR substances at the RAC stage (learned from every visible case, resolved or not):
+        # L1 = RAC opinion -> ATP adoption (with censoring), L2 = ATP adoption -> CLP applicability.
+        self.rac_atp_obs: list[tuple[float, bool]] = []
+        self.atp_apply_lags: list[float] = []
         self.source = "priors"
         self._cache: dict = {}
 
@@ -322,6 +341,15 @@ class LeadModel:
             is_ban = outcome in BAN_OUTCOMES
             if not st:
                 continue
+            if (ev.get("route") or infer_route(st)) == "cmr_art15" and not (is_ban and "ban_applies" not in st):
+                kv = known_stages(st, as_of) if as_of is not None else st
+                r, ad, ap = kv.get("rac_opinion"), kv.get("clp_atp_adopted"), kv.get("clp_atp_applies")
+                if ad and ap and ap > ad:
+                    m.atp_apply_lags.append(months_between(ad, ap))
+                if r is not None and ad is not None and ad > r:
+                    m.rac_atp_obs.append((months_between(r, ad), True))
+                elif r is not None and ad is None and as_of is not None:
+                    m.rac_atp_obs.append((max(0.0, months_between(r, as_of)), False))
             if is_ban:
                 resolved = st.get("ban_applies")
                 if resolved is None:
@@ -336,6 +364,14 @@ class LeadModel:
                 m.align_n += 1
                 m.align_hits += abs((st["ban_applies"] - st["clp_atp_applies"]).days) <= ALIGN_TOL_DAYS
             route = ev.get("route") or infer_route(st)
+            vis = known_stages(st, as_of) if as_of is not None else st
+            if route == "cmr_art15" and "clp_atp_applies" in vis:
+                hit = bool(is_ban and abs((st["ban_applies"] - vis["clp_atp_applies"]).days) <= ALIGN_TOL_DAYS)
+                m.atp_n += 1
+                m.atp_hits += hit
+                if exemption_flag(vis, route):
+                    m.atp_flag_n += 1
+                    m.atp_flag_hits += hit
             m.route_events[route] = m.route_events.get(route, 0) + 1
             m.route_non_bans[route] = m.route_non_bans.get(route, 0) + (0 if is_ban else 1)
             for s, d in st.items():
@@ -445,9 +481,60 @@ class LeadModel:
         self._cache[key] = out
         return out
 
+    def atp_rule_rate(self, flagged: bool) -> tuple[float, int, int]:
+        """P(CMR ban applies on the known CLP applicability date): Beta(4,1)-smoothed over all resolved CMR
+        cases (exemptions count as misses); Beta(1,1) for cases with an SCCS assessment on record."""
+        if flagged:
+            return (1.0 + self.atp_flag_hits) / (2.0 + self.atp_flag_n), self.atp_flag_hits, self.atp_flag_n
+        return (4.0 + self.atp_hits) / (5.0 + self.atp_n), self.atp_hits, self.atp_n
+
+    def rac_to_ban(self, e: float, h: float, a: float, base_h: float, min_risk: int = 5) -> float | None:
+        """P(ban within h | RAC opinion e months ago, no ATP yet) = a * P(L1 + L2 in (e, e+h] | L1 > e).
+        Kaplan-Meier over L1, empirical L2; shrunk to the stage forecast when the risk set is thin."""
+        at_risk = sum(1 for t, _ in self.rac_atp_obs if t > e)
+        l2 = self.atp_apply_lags
+        if at_risk < min_risk or len(l2) < 3:
+            return None
+        ts, ss = _km(self.rac_atp_obs)
+        se = _step(ts, ss, e)
+        if se <= 1e-9:
+            return None
+        p, prev = 0.0, 1.0
+        for t, s in zip(ts, ss):
+            mass, prev = prev - s, s
+            if t > e:
+                p += mass / se * sum(1 for x in l2 if t + x <= e + h) / len(l2)
+        tail = (ss[-1] if ss else 1.0) / se
+        w = at_risk / (at_risk + 5.0)
+        return w * (a * p + tail * base_h) + (1 - w) * base_h
+
     def alignment(self) -> tuple[float, int]:
         """P(ban applies on the CLP applicability date), Beta(4,1)-smoothed (Art. 15 practice since 2019)."""
         return (4.0 + self.align_hits) / (5.0 + self.align_n), self.align_n
+
+
+def _km(obs: list[tuple[float, bool]]):
+    """Kaplan-Meier: (event times, survival just after each)."""
+    obs = sorted(obs)
+    n, at_risk, s, ts, ss, i = len(obs), len(obs), 1.0, [], [], 0
+    while i < n:
+        t, d, c = obs[i][0], 0, 0
+        while i < n and obs[i][0] == t:
+            d += obs[i][1]; c += not obs[i][1]; i += 1
+        if d and at_risk:
+            s *= 1 - d / at_risk
+            ts.append(t); ss.append(s)
+        at_risk -= d + c
+    return ts, ss
+
+
+def _step(ts, ss, t):
+    v = 1.0
+    for ti, si in zip(ts, ss):
+        if ti > t:
+            break
+        v = si
+    return v
 
 
 def _normal_scores(n: int) -> list[float]:
@@ -556,6 +643,35 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
         return hi
 
     probs = {f"p_ban_{h}m": round(q_post * G(e + h), 4) for h in HORIZONS}
+    p_eventual = q_post
+    atp_txt = ""
+    # Semi-Markov for CMR at the RAC stage (12/24 months; 36 months kept monotone): see scripts/calib/eval.py
+    if (route == "cmr_art15" and "rac_opinion" in stages
+            and not any(k in stages for k in ("clp_atp_adopted", "clp_atp_published", "clp_atp_applies"))):
+        a_r = model.atp_rule_rate(exemption_flag(stages, route))[0]
+        er = max(0.0, months_between(stages["rac_opinion"], as_of))
+        sm = {h: model.rac_to_ban(er, h, a_r, probs[f"p_ban_{h}m"]) for h in (12, 24)}
+        if sm[12] is not None and sm[24] is not None:
+            probs["p_ban_12m"], probs["p_ban_24m"] = round(sm[12], 4), round(sm[24], 4)
+            probs["p_ban_36m"] = max(probs["p_ban_36m"], probs["p_ban_24m"])
+            atp_txt = (f" Stage by stage, RAC opinions have reached a CLP ATP after a Kaplan-Meier-estimated wait "
+                       f"({len(model.rac_atp_obs)} cases) and the ATP has applied a median "
+                       f"{_median(model.atp_apply_lags):.0f} months after adoption.")
+    # Structural rule (act-grouped CV + hold-out, scripts/calib/eval.py): once the CLP ATP fixes a future
+    # applicability date, an Art. 15 ban applies on that date with probability a, otherwise it is (almost
+    # always) an exemption. This replaces survival conditioning, which collapsed when the ATP->applies
+    # wait was longer than the lead times seen so far.
+    ap = stages.get("clp_atp_applies")
+    if route == "cmr_art15" and ap and ap > as_of:
+        flagged = exemption_flag(stages, route)
+        a, hits, na = model.atp_rule_rate(flagged)
+        probs = {f"p_ban_{h}m": round(a * (1.0 if ap <= add_months(as_of, h) else 0.0)
+                                      + (1 - a) * ATP_RULE_RESIDUAL * probs[f"p_ban_{h}m"], 4) for h in HORIZONS}
+        p_eventual = a + (1 - a) * ATP_RULE_RESIDUAL * q_post
+        atp_txt = (f" An SCCS assessment is on record (typical of an Art. 15 exemption request): in {hits} of {na} such "
+                   f"past cases the ban still applied on the CLP date, so P(ban on that date) = {a:.0%}." if flagged else
+                   f" Across {na} resolved CMR cases the ban applied on the CLP date {hits} times "
+                   f"(the rest were exemptions): P(ban on that date) = {a:.0%}.")
     t50, t10, t90 = Q(0.5), Q(0.1), Q(0.9)
     exp_d, lo_d, hi_d = add_months(d_s, t50), add_months(d_s, t10), add_months(d_s, t90)
 
@@ -575,16 +691,16 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
                    f"; {q:.0%} of substances at this stage ended in a ban/restriction" if p.get("q_from_data")
                    else f"; prior probability that this stage ends in a ban/restriction: {q:.0%}")
     overdue = (" It is already later than usual for this stage, which lowers confidence."
-               if 1.0 - Fe < 0.2 and point is None else "")
+               if 1.0 - Fe < 0.2 and point is None and not atp_txt else "")
     reason = (f"{STAGE_LABEL[s][0].upper()}{STAGE_LABEL[s][1:]} on {d_s.isoformat()}; {lead_txt}{outcome_txt}."
               f"{point_txt} Expected around {ym(exp_d)} if it happens (80%: {ym(lo_d)} to {ym(hi_d)}); "
-              f"P(ban within 36 months) = {probs['p_ban_36m']:.0%}.{overdue}{hazard_note}")
+              f"{atp_txt} P(ban within 36 months) = {probs['p_ban_36m']:.0%}.{overdue}{hazard_note}")
     risk = risk_bucket(probs["p_ban_12m"], probs["p_ban_24m"], probs["p_ban_36m"])
     if not p["precedent"] and risk in ("likely", "imminent"):
         risk = "watch"     # no precedent for this route: never more than watch
 
     return {**base, "stage": s, "stage_date": d_s.isoformat(), **probs,
-            "p_ban_eventual": round(q_post, 4),
+            "p_ban_eventual": round(p_eventual, 4),
             "expected_date": ym(exp_d), "expected_ban_date": ym(exp_d), "interval_80": [ym(lo_d), ym(hi_d)],
             "risk": risk, "precedent": p["precedent"],
             "method": dist.kind + ("+point_mass" if point else ""), "n_cases": n, "months_since_stage": round(e, 1),
