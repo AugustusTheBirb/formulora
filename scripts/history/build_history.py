@@ -39,6 +39,10 @@ OMNIBUS = [
 
 # WTO TBT notification of each Omnibus draft (secondary regulatory-news sources quoting the notification)
 OMNI_WTO = {
+    "32021R0850": ("2020-11-12", "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+                   "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."),
+    "32021R1902": ("2021-01-22", "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+                   "G/TBT/N/EU/773 22 January 2021"),
     "32022R1531": ("2022-02-03", "http://coslaw.eu/omnibus-v-draft-notified-to-the-wto-upcoming-restrictions",
                    "On February 3, 2022, the European Commission notified the World Trade Organization (WTO) of the Omnibus Act V draft."),
     "32023R1490": ("2022-11-17", "https://toxpartner.com/articles/draft-cmr-omnibus-vi",
@@ -213,6 +217,12 @@ def main():
     events += curated_events(CMR_EXTRA, "cmr_art15")
     events += curated_events(SCCS_CASES, "sccs_art31")
     events += curated_events(REACH_CASES, "reach_restriction")
+    seen = {}
+    for e in events:  # unique substance_id
+        k = e["substance_id"]
+        seen[k] = seen.get(k, 0) + 1
+        if seen[k] > 1:
+            e["substance_id"] = f"{k}-{seen[k]}"
     # hazard class from the ATP annex table (row containing the CAS number), SCCS conclusion class
     for e in events:
         e["hazard_class"] = hazard_class(e)
@@ -225,6 +235,17 @@ def main():
             e["stages"]["rac_opinion"] = dtpa["stages"]["rac_opinion"]
             e["imputed"].append("rac_opinion")
             e["notes"] = "RAC date imputed from the DTPA (pentetic acid) group opinion."
+    # early CLH stages from ECHA registry pages (cross-checked on RAC opinion date by echa_clh.py)
+    ep = RAW / "echa_clh.json"
+    echa = json.loads(ep.read_text()) if ep.exists() else {}
+    for e in events:
+        r = echa.get(e["substance_id"])
+        if r and r.get("opinion") == e["stages"]["rac_opinion"]:
+            e["stages"]["clh_intention"] = r.get("intention")
+            e["stages"]["clh_proposal"] = r.get("final_submission")
+            e["stages"]["clh_consultation_start"] = r.get("consultation_start")
+            if r.get("quote"):
+                e["sources"].append({"url": r["url"], "quote": r["quote"]})
     # sanity: drop empty sources quotes
     for e in events:
         e["sources"] = [s for s in e["sources"] if s.get("quote")]

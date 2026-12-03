@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:22:02+00:00",
+ "generated_at": "2026-12-03T12:24:29+00:00",
  "notes": "Dates parsed from EUR-Lex act texts (adoption = 'of DD Month YYYY', publication = OJ header, application = 'shall apply from'); RAC opinion dates from ATP recitals. 'imputed' lists stages whose date is inferred rather than quoted. 'status' distinguishes applied vs pending events.",
  "events": [
   {
@@ -620,7 +620,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -642,6 +642,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -676,7 +680,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -698,6 +702,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -732,7 +740,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -754,6 +762,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -788,7 +800,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -810,6 +822,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -844,7 +860,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -866,6 +882,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -900,7 +920,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -922,6 +942,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -956,7 +980,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -978,6 +1002,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -1012,7 +1040,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -1034,6 +1062,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -1068,7 +1100,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -1090,6 +1122,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -1124,7 +1160,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -1146,6 +1182,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -1181,7 +1221,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -1203,6 +1243,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -1237,7 +1281,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -1259,6 +1303,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "OJ publication header: | 28.5.2021 | EN |"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics The draft measure is required to enact the prohibition to use as cosmetic ingredients substances classified as carcinogenic, mutagenic or toxic for reproduction (CMR) by Commission Delegated Regulation (EU) 2020/217."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
@@ -1294,7 +1342,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1316,6 +1364,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1350,7 +1402,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1372,6 +1424,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1406,7 +1462,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1428,6 +1484,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1462,7 +1522,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1484,6 +1544,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1520,7 +1584,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1542,6 +1606,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1576,7 +1644,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1598,6 +1666,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1632,7 +1704,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1654,6 +1726,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1688,7 +1764,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1710,6 +1786,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1744,7 +1824,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1766,6 +1846,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1800,7 +1884,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1822,6 +1906,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1856,7 +1944,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1878,6 +1966,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1912,7 +2004,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1934,6 +2026,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -1968,7 +2064,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -1990,6 +2086,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2024,7 +2124,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2046,6 +2146,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2080,7 +2184,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2102,6 +2206,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2136,7 +2244,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2158,6 +2266,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2192,7 +2304,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2214,6 +2326,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2248,7 +2364,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2270,6 +2386,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2304,7 +2424,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2326,6 +2446,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2360,7 +2484,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2382,6 +2506,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2416,7 +2544,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2438,6 +2566,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2472,7 +2604,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2494,6 +2626,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -2528,7 +2664,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": null,
-    "wto_notified": null,
+    "wto_notified": "2021-01-22",
     "omnibus_adopted": "2021-10-29",
     "omnibus_published": "2021-11-03",
     "ban_applies": "2022-03-01"
@@ -2550,6 +2686,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902",
      "quote": "OJ publication header: | 3.11.2021 | EN |"
+    },
+    {
+     "url": "https://ctfa.co.za/wp-content/uploads/2024/04/EU773_EN.pdf",
+     "quote": "G/TBT/N/EU/773 22 January 2021"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
@@ -4246,7 +4386,7 @@
    "hazard_class": "Repr. 1B"
   },
   {
-   "substance_id": "6-c12-18-alkyl-branched-unsaturated-2-5-dioxopyrrolidin-1-yl",
+   "substance_id": "6-c12-18-alkyl-branched-unsaturated-2-5-dioxopyrrolidin-1-yl-2",
    "name": "6-[C12-18-alkyl-(branched, unsaturated)-2,5-dioxopyrrolidin-1-yl]hexanoic acid - 701-162-1",
    "cas": [],
    "route": "cmr_art15",
@@ -5621,7 +5761,7 @@
    "hazard_class": null
   },
   {
-   "substance_id": "reaction-mass-of-4-4-2-2-2-trifluoro-1-trifluoromethyl-ethyl",
+   "substance_id": "reaction-mass-of-4-4-2-2-2-trifluoro-1-trifluoromethyl-ethyl-2",
    "name": "reaction mass of 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol and benzyltriphenylphosphonium, salt with 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol (1:1)",
    "cas": [],
    "route": "cmr_art15",
@@ -5807,8 +5947,8 @@
    "route": "cmr_art15",
    "outcome": "annex_ii_ban",
    "stages": {
-    "clh_intention": null,
-    "clh_proposal": null,
+    "clh_intention": "2019-02-12",
+    "clh_proposal": "2020-09-02",
     "rac_opinion": "2021-09-16",
     "clp_atp_adopted": "2023-10-19",
     "clp_atp_published": "2024-01-05",
@@ -5819,7 +5959,8 @@
     "wto_notified": "2024-06-24",
     "omnibus_adopted": "2025-05-12",
     "omnibus_published": "2025-05-13",
-    "ban_applies": "2025-09-01"
+    "ban_applies": "2025-09-01",
+    "clh_consultation_start": "2020-11-16"
    },
    "act": "Commission Regulation (EU) 2025/877 (CMR Omnibus VII)",
    "atp": "Commission Delegated Regulation (EU) 2024/197 (ATP 21)",
@@ -5854,6 +5995,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning dibutyltin oxide"
+    },
+    {
+     "url": "https://echa.europa.eu/registry-of-clh-intentions-until-outcome/-/dislist/details/0b0236e1833f02f7",
+     "quote": "Status Opinion Adopted Date of intention 12-Feb-2019 Expected date of submission 31-Dec-2019 Submitted for accordance check 20-Dec-2019 Final submission date 02-Sep-2020"
     }
    ],
    "hazard_class": "Muta. 2, Repr. 1B"
@@ -7430,7 +7575,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": "2020-10-06",
-    "wto_notified": null,
+    "wto_notified": "2020-11-12",
     "omnibus_adopted": "2021-05-26",
     "omnibus_published": "2021-05-28",
     "ban_applies": "2021-10-01"
@@ -7453,6 +7598,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
      "quote": "On 6 October 2020, the Scientific Committee on Consumer Safety (SCCS) adopted"
+    },
+    {
+     "url": "https://bps.dti.gov.ph/images/WTONewsletter/Newsletter__07-13_November_2020_Vol_06_Issue_45.pdf",
+     "quote": "12/11/2020 G/TBT/N/EU/757 Cosmetics"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0850",
@@ -7492,7 +7641,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": "2021-10-27",
-    "wto_notified": null,
+    "wto_notified": "2022-02-03",
     "omnibus_adopted": "2022-09-15",
     "omnibus_published": "2022-09-16",
     "ban_applies": "2022-12-17"
@@ -7511,6 +7660,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1531",
      "quote": "The SCCS concluded in its opinion of 26–27 October 2021 (4) that Methyl Salicylate can be considered safe as an ingredient in cosmetic products up to the maximum concentrations provided by the applicant."
+    },
+    {
+     "url": "http://coslaw.eu/omnibus-v-draft-notified-to-the-wto-upcoming-restrictions",
+     "quote": "On February 3, 2022, the European Commission notified the World Trade Organization (WTO) of the Omnibus Act V draft."
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1531",
@@ -8884,7 +9037,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": "2021-06-25",
-    "wto_notified": null,
+    "wto_notified": "2022-04-12",
     "omnibus_adopted": "2022-11-10",
     "omnibus_published": "2022-11-11",
     "ban_applies": "2025-01-01"
@@ -8903,6 +9056,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
      "quote": "From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market."
+    },
+    {
+     "url": "https://en.mnscentar.com/blog/restrictions-for-uv-filters-bht-acid-yellow",
+     "quote": "the European Commission notified the World Trade Organization (WTO) on 12 April 2022 of a draft Regu"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
@@ -8934,7 +9091,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": "2021-12-02",
-    "wto_notified": null,
+    "wto_notified": "2022-04-12",
     "omnibus_adopted": "2022-11-10",
     "omnibus_published": "2022-11-11",
     "ban_applies": "2023-07-01"
@@ -8953,6 +9110,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
      "quote": "From 1 July 2023 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market."
+    },
+    {
+     "url": "https://en.mnscentar.com/blog/restrictions-for-uv-filters-bht-acid-yellow",
+     "quote": "the European Commission notified the World Trade Organization (WTO) on 12 April 2022 of a draft Regu"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
@@ -8984,7 +9145,7 @@
     "sccs_mandate": null,
     "sccs_preliminary": null,
     "sccs_final": "2021-07-23",
-    "wto_notified": null,
+    "wto_notified": "2022-04-12",
     "omnibus_adopted": "2022-11-10",
     "omnibus_published": "2022-11-11",
     "ban_applies": "2023-07-01"
@@ -9003,6 +9164,10 @@
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
      "quote": "From 1 July 2023 non-oxidative hair dye products containing that substance and not complying with the restrictions shall not be placed on the Union market."
+    },
+    {
+     "url": "https://en.mnscentar.com/blog/restrictions-for-uv-filters-bht-acid-yellow",
+     "quote": "the European Commission notified the World Trade Organization (WTO) on 12 April 2022 of a draft Regu"
     },
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
@@ -10161,6 +10326,305 @@
     }
    ],
    "hazard_class": null
+  },
+  {
+   "substance_id": "long-chain-parabens-banned",
+   "name": "Isopropyl-, isobutyl-, phenyl-, benzyl-, pentylparaben",
+   "cas": [
+    "4191-73-5",
+    "4247-02-3",
+    "17696-62-7",
+    "94-18-8",
+    "6521-29-6"
+   ],
+   "route": "sccs_art31",
+   "outcome": "annex_ii_ban",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": null,
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": "2010-12-01",
+    "wto_notified": null,
+    "omnibus_adopted": "2014-04-09",
+    "omnibus_published": "2014-04-10",
+    "ban_applies": "2014-10-30"
+   },
+   "act": "Commission Regulation (EU) No 358/2014",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [
+    "sccs_final"
+   ],
+   "status": "applied",
+   "notes": "SCCS date month-level (December 2010) -> day imputed as 01.",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+     "quote": "The SCCS adopted an opinion on parabens in December 2010 ( 5 ) , followed by a clarification of October 2011"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+     "quote": "the SCCS noted that limited or no information was submitted by industry for the safety evaluation of isopropylparaben, isobutylparaben, phenylparaben, benzylparaben and pentylparaben."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+     "quote": "REGULATION (EU) No 358/2014 of 9 April 2014"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+     "quote": "From 30 October 2014 only cosmetic products which comply with this Regulation shall be placed on the Union market"
+    }
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "inconclusive"
+  },
+  {
+   "substance_id": "triclosan-2014",
+   "name": "Triclosan (2014 restriction)",
+   "cas": [
+    "3380-34-5"
+   ],
+   "route": "sccs_art31",
+   "outcome": "annex_iii_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": null,
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": "2011-03-01",
+    "wto_notified": null,
+    "omnibus_adopted": "2014-04-09",
+    "omnibus_published": "2014-04-10",
+    "ban_applies": "2014-10-30"
+   },
+   "act": "Commission Regulation (EU) No 358/2014",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [
+    "sccs_final"
+   ],
+   "status": "applied",
+   "notes": "SCCS addendum month-level (March 2011).",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+     "quote": "adopted an opinion on the safety of triclosan for human health in January 2009 ( 3 ) , followed by an addendum of March 2011 ( 4 ) ."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+     "quote": "From 30 October 2014 only cosmetic products which comply with this Regulation shall be placed on the Union market"
+    }
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
+  },
+  {
+   "substance_id": "propylparaben-butylparaben",
+   "name": "Propylparaben and Butylparaben",
+   "cas": [
+    "94-13-3",
+    "94-26-8"
+   ],
+   "route": "sccs_art31",
+   "outcome": "annex_iii_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": null,
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": "2013-05-01",
+    "wto_notified": null,
+    "omnibus_adopted": "2014-09-18",
+    "omnibus_published": "2014-09-26",
+    "ban_applies": "2015-04-16"
+   },
+   "act": "Commission Regulation (EU) No 1004/2014",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [
+    "sccs_final"
+   ],
+   "status": "applied",
+   "notes": "SCCS date month-level (May 2013).",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R1004",
+     "quote": "The conclusions of 2010 and 2011 were confirmed by the SCCS in an additional opinion of May 2013 (6)"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R1004",
+     "quote": "REGULATION (EU) No 1004/2014 of 18 September 2014"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R1004",
+     "quote": "From 16 April 2015 only cosmetic products which comply with this Regulation shall be placed on the Union market"
+    }
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
+  },
+  {
+   "substance_id": "methylisothiazolinone-leave-on",
+   "name": "Methylisothiazolinone (leave-on ban)",
+   "cas": [
+    "2682-20-4"
+   ],
+   "route": "sccs_art31",
+   "outcome": "annex_iii_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": null,
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": "2013-12-12",
+    "wto_notified": null,
+    "omnibus_adopted": "2016-07-22",
+    "omnibus_published": "2016-07-23",
+    "ban_applies": "2017-02-12"
+   },
+   "act": "Commission Regulation (EU) 2016/1198",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "applied",
+   "notes": "Removed from Annex V for leave-on products (de facto ban in leave-on).",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R1198",
+     "quote": "The Scientific Committee on Consumer Safety (SCCS) adopted an opinion on the safety of methylisothiazolinone (sensitisation only) on 12 December 2013 (2)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R1198",
+     "quote": "From 12 February 2017 only cosmetic products which comply with this Regulation shall be placed and made available on the Union market"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R1198",
+     "quote": "COMMISSION REGULATION (EU) 2016/1198 of 22 July 2016"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R1198",
+     "quote": "| 23.7.2016 | EN |"
+    }
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
+  },
+  {
+   "substance_id": "methylisothiazolinone-rinse-off",
+   "name": "Methylisothiazolinone (rinse-off limit 0.0015%)",
+   "cas": [
+    "2682-20-4"
+   ],
+   "route": "sccs_art31",
+   "outcome": "annex_iii_restriction",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": null,
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": "2015-12-15",
+    "wto_notified": null,
+    "omnibus_adopted": "2017-07-06",
+    "omnibus_published": "2017-07-07",
+    "ban_applies": "2018-01-27"
+   },
+   "act": "Commission Regulation (EU) 2017/1224",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "applied",
+   "notes": null,
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1224",
+     "quote": "The Scientific Committee on Consumer Safety (SCCS) adopted an opinion on the safety of Methylisothiazolinone on 15 December 2015 (2)."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1224",
+     "quote": "From 27 January 2018 only cosmetic products which comply with this Regulation shall be placed on the Union market"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1224",
+     "quote": "COMMISSION REGULATION (EU) 2017/1224 of 6 July 2017"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1224",
+     "quote": "| 7.7.2017 | EN |"
+    }
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
+  },
+  {
+   "substance_id": "3-benzylidene-camphor",
+   "name": "3-Benzylidene Camphor",
+   "cas": [
+    "15087-24-8"
+   ],
+   "route": "sccs_art31",
+   "outcome": "annex_ii_ban",
+   "stages": {
+    "clh_intention": null,
+    "clh_proposal": null,
+    "rac_opinion": null,
+    "clp_atp_adopted": null,
+    "clp_atp_published": null,
+    "clp_atp_applies": null,
+    "sccs_mandate": null,
+    "sccs_preliminary": null,
+    "sccs_final": "2013-06-18",
+    "wto_notified": null,
+    "omnibus_adopted": "2015-07-28",
+    "omnibus_published": "2015-07-29",
+    "ban_applies": "2016-02-18"
+   },
+   "act": "Commission Regulation (EU) 2015/1298",
+   "atp": null,
+   "annex_entry": null,
+   "imputed": [],
+   "status": "applied",
+   "notes": null,
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1298",
+     "quote": "concluded in its opinion of 18 June 2013 that, due to a margin of safety below 100, the use of 3-Benzylidene Camphor as a UV filter in cosmetic products in a concentration up to 2,0 % is considered unsafe."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1298",
+     "quote": "From 18 February 2016 only cosmetic products which comply with this Regulation shall be placed and made available on the Union market"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1298",
+     "quote": "COMMISSION REGULATION (EU) 2015/1298 of 28 July 2015"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1298",
+     "quote": "| 29.7.2015 | EN |"
+    }
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "d4-d5-wash-off",

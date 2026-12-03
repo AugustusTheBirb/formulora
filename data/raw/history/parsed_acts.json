@@ -1,4 +1,46 @@
 {
+ "32014R0358": {
+  "celex": "32014R0358",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358",
+  "published": "2014-04-10",
+  "published_quote": "| 10.4.2014 | EN |",
+  "placing_dates": [],
+  "available_dates": [],
+  "annex_ii_added": []
+ },
+ "32014R1004": {
+  "celex": "32014R1004",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R1004",
+  "published": "2014-09-26",
+  "published_quote": "| 26.9.2014 | EN |",
+  "applies": "2015-04-16",
+  "applies_quote": "It shall apply from 16 April 2015",
+  "placing_dates": [],
+  "available_dates": [],
+  "annex_ii_added": []
+ },
+ "32015R1298": {
+  "celex": "32015R1298",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R1298",
+  "title": "COMMISSION REGULATION (EU) 2015/1298",
+  "number": "2015/1298",
+  "adopted": "2015-07-28",
+  "adopted_quote": "COMMISSION REGULATION (EU) 2015/1298 of 28 July 2015",
+  "published": "2015-07-29",
+  "published_quote": "| 29.7.2015 | EN |",
+  "placing_dates": [],
+  "available_dates": [],
+  "annex_ii_added": [
+   {
+    "entry": 1379,
+    "name": "3-Benzylidene Camphor",
+    "cas": [
+     "15087-24-8"
+    ],
+    "raw": "3-Benzylidene Camphor 15087-24-8 239-139-9’"
+   }
+  ]
+ },
  "32016R1179": {
   "celex": "32016R1179",
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R1179",
@@ -13,6 +55,19 @@
   "placing_dates": [],
   "available_dates": [],
   "rac_opinions": [],
+  "annex_ii_added": []
+ },
+ "32016R1198": {
+  "celex": "32016R1198",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R1198",
+  "title": "COMMISSION REGULATION (EU) 2016/1198",
+  "number": "2016/1198",
+  "adopted": "2016-07-22",
+  "adopted_quote": "COMMISSION REGULATION (EU) 2016/1198 of 22 July 2016",
+  "published": "2016-07-23",
+  "published_quote": "| 23.7.2016 | EN |",
+  "placing_dates": [],
+  "available_dates": [],
   "annex_ii_added": []
  },
  "32017R0237": {
