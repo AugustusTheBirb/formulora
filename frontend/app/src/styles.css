@@ -155,3 +155,4 @@ button{font-family:inherit}
 .plan-a{font:600 46px/1 Fraunces,serif;font-variation-settings:"SOFT" 100}.plan-a small{font:500 17px Figtree;color:var(--mute);margin-left:6px}
 @media(max-width:900px){.rhead,.upsell{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.rc .rtop .v{font-size:28px}.probs b{font-size:20px}.tally .v{font-size:30px}.pay .btn{flex:1 1 100%;justify-content:center}.hin .btn{flex:1 1 auto;justify-content:center}nav .btn.o{min-height:40px;padding:0 14px;font-size:14px}}
+@media(max-width:600px){nav{flex-wrap:nowrap}.rtop{grid-template-columns:minmax(0,1fr)}.rc .rtop .v{text-align:left}.rc .rtop .v small{margin-left:0}.chip{font-size:13px;padding:6px 10px}}

@@ -70,7 +70,7 @@ export default function App() {
       const ocr = j.kind === 'image'
       setErr({
         title: ae.kind === 'down' ? 'The forecaster is offline' : ocr ? "We couldn't read that label" : "That didn't work",
-        body: ae.message,
+        body: ocr && ae.kind === 'http' && /answered 5\d\d/.test(ae.message) ? "We couldn't read the ingredients on that photo. Try a sharper, straight-on shot of the INCI list, or paste the text instead." : ae.message,
       })
     } finally { setJob(null) }
   }
@@ -100,7 +100,7 @@ function Nav({ landing, onNew }: { landing?: boolean; onNew?: () => void }) {
       <a className="logo" href="#" onClick={e => { e.preventDefault(); history.pushState('', '', location.pathname); dispatchEvent(new HashChangeEvent('hashchange')); scrollTo(0, 0) }}><span className="dia" />Formulora</a>
       <span className="sp" />
       {landing ? (<><a className="l" href="#how">How it works</a><a className="l" href="#proof">Track record</a><a className="l" href="#price">Pricing</a><a className="btn o" href="#check">Sign in</a></>)
-        : <button className="btn o" onClick={onNew}>Check another product</button>}
+        : <button className="btn o" onClick={onNew}>New check</button>}
     </nav>
   )
 }
@@ -131,7 +131,7 @@ function Landing({ onRun, err, clearErr }: { onRun: (j: Job) => void; err: Err |
               onDragOver={e => { e.preventDefault(); setDrag(true) }} onDragLeave={() => setDrag(false)}
               onDrop={e => { e.preventDefault(); setDrag(false); pickFile(e.dataTransfer.files?.[0]) }}>
               <label htmlFor="hinci" className="sr">INCI list</label>
-              <input id="hinci" value={text} onChange={e => setText(e.target.value)} placeholder="Paste your INCI list, or drop a label photo" />
+              <input id="hinci" value={text} onChange={e => setText(e.target.value)} placeholder="Paste INCI list, or drop a photo" />
               <input ref={fileRef} type="file" accept="image/*" className="sr" onChange={e => pickFile(e.target.files?.[0])} />
               <button type="button" className="btn o photo" onClick={() => fileRef.current?.click()}>Photo</button>
               <button className="btn c">Check free</button>
@@ -326,7 +326,9 @@ function IngCard({ i, g }: { i: Ingredient; g: typeof GROUPS[number] }) {
         <div><span className="t">{g.title}{i.status_today === 'restricted' && g.key !== 'clear' ? ' · restricted today' : ''}</span><b>{i.input}</b>{showName && <span className="aka">{i.name}</span>}</div>
         <div className="v">{big}<small>{sub}</small></div>
       </div>
-      {g.key !== 'clear' && f.expected_date && (
+      {g.key === 'law' && f.expected_date && f.expected_date > (f.as_of ?? '') && (
+        <p className="when"><b>Applies from {fmtDate(f.expected_date)}</b> · fixed by an adopted act</p>)}
+      {(g.key === 'likely' || g.key === 'watch') && f.expected_date && (
         <p className="when"><b>Expected {fmtDate(f.expected_date)}</b>{f.interval_80 && <> · 80% range {fmtDate(f.interval_80[0])} to {fmtDate(f.interval_80[1])}</>}</p>)}
       <p className="why">{f.reason}</p>
       {f.next_signal && <p className="next"><span>Next signal</span>{f.next_signal}</p>}
