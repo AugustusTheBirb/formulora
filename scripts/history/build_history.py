@@ -8,7 +8,7 @@ their own source.
 import json, re, pathlib, datetime as dt, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from curated import SCCS_CASES, REACH_CASES, CMR_EXTRA  # noqa: E402
+from curated import SCCS_CASES, REACH_CASES, CMR_EXTRA, SCCS_CONCLUSION  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw" / "history"
@@ -145,6 +145,36 @@ def cmr_events():
 TODAY = dt.date.today().isoformat()
 
 
+ATP_CELEX = {label: c for c, _, atp, label, _, _ in OMNIBUS for c in [atp]}
+_flat_cache = {}
+
+
+def hazard_class(e):
+    atp = None
+    for c, _, a, label, _, _ in OMNIBUS:
+        if e.get("atp") == label:
+            atp = a
+    if not atp:
+        m = re.search(r"\(EU\) (\d{4})/(\d+)", e.get("atp") or "")
+        if m:
+            atp = "3%sR%04d" % (m.group(1), int(m.group(2)))
+    if not atp or not e["cas"] or not (RAW / f"celex_{atp}.md").exists():
+        return None
+    if atp not in _flat_cache:
+        _flat_cache[atp] = re.sub(r"\s+", " ", (RAW / f"celex_{atp}.md").read_text().replace("|", " "))
+    f = _flat_cache[atp]
+    i = f.find(" " + e["cas"][0] + " ")
+    if i < 0:
+        return None
+    seg = f[i + len(e["cas"][0]) + 1: i + 700]
+    nxt = re.search(r"\b\d{3}-\d{3}-\d{2}-\d\b", seg)  # next row's index number
+    if nxt:
+        seg = seg[: nxt.start()]
+    cls = re.findall(r"(Carc\.|Muta\.|Repr\.|Lact\.) ?(1A|1B|2)?", seg)
+    cls = sorted({(a + " " + b).strip() for a, b in cls if a != "Lact."})
+    return ", ".join(cls) or None
+
+
 def curated_events(cases, route):
     out = []
     for c in cases:
@@ -183,6 +213,18 @@ def main():
     events += curated_events(CMR_EXTRA, "cmr_art15")
     events += curated_events(SCCS_CASES, "sccs_art31")
     events += curated_events(REACH_CASES, "reach_restriction")
+    # hazard class from the ATP annex table (row containing the CAS number), SCCS conclusion class
+    for e in events:
+        e["hazard_class"] = hazard_class(e)
+        if e["substance_id"] in SCCS_CONCLUSION:
+            e["sccs_conclusion"] = SCCS_CONCLUSION[e["substance_id"]]
+    # pentetate salts share the DTPA RAC opinion (group entry); mark imputed
+    dtpa = next((e for e in events if e["name"].startswith("N-carboxymethyliminobis")), None)
+    for e in events:
+        if dtpa and e["name"].startswith(("Pentapotassium", "Pentasodium")) and not e["stages"]["rac_opinion"]:
+            e["stages"]["rac_opinion"] = dtpa["stages"]["rac_opinion"]
+            e["imputed"].append("rac_opinion")
+            e["notes"] = "RAC date imputed from the DTPA (pentetic acid) group opinion."
     # sanity: drop empty sources quotes
     for e in events:
         e["sources"] = [s for s in e["sources"] if s.get("quote")]

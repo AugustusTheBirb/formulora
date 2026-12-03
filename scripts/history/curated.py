@@ -303,3 +303,25 @@ for nm, cas, pat in OIX_CMR:
                           notes="Draft not yet adopted as of 2026-12-03; ban_applies is the planned date (= ATP 23 application date)."))
 
 REACH_CASES = []
+
+# SCCS conclusion class (from the act recitals quoted above):
+#   unsafe = 'not safe' / 'no sufficient margin of safety' at current/proposed use
+#   inconclusive = 'could not conclude' / 'not possible to carry out a safety assessment' (data gap)
+#   safe_with_limits = safe up to stated concentrations/conditions
+SCCS_CONCLUSION = {
+    "retinol": "safe_with_limits", "alpha-arbutin": "safe_with_limits", "arbutin": "safe_with_limits",
+    "4-methylbenzylidene-camphor": "inconclusive", "genistein": "safe_with_limits", "daidzein": "safe_with_limits",
+    "kojic-acid": "safe_with_limits", "triclosan": "unsafe", "triclocarban": "unsafe",
+    "benzophenone-3": "unsafe", "octocrylene": "safe_with_limits", "homosalate": "unsafe",
+    "bht": "safe_with_limits", "acid-yellow-3": "safe_with_limits",
+    "styrene-acrylates-copolymer-nano": "inconclusive", "copper-nano": "inconclusive", "gold-nano": "inconclusive",
+    "hydroxyapatite-nano": "safe_with_limits", "triphenyl-phosphate": "inconclusive", "citral": "safe_with_limits",
+    "benzyl-salicylate": "safe_with_limits", "zinc-salts-water-soluble": "safe_with_limits",
+    "aluminium": "safe_with_limits", "acetylated-vetiver-oil": "safe_with_limits",
+    "methyl-n-methylanthranilate": "safe_with_limits", "dihydroxyacetone": "safe_with_limits",
+    "2-chloro-p-phenylenediamine": "unsafe", "hicc-lyral": "unsafe", "atranol": "unsafe", "chloroatranol": "unsafe",
+    "o-phenylphenol-2018": "unsafe", "hema": "safe_with_limits",
+    # CMR exemption requests (Art. 15) assessed by SCCS
+    "salicylic-acid": "safe_with_limits", "titanium-dioxide": "safe_with_limits", "methyl-salicylate": "safe_with_limits",
+    "silver": "safe_with_limits", "hexyl-salicylate": "safe_with_limits", "o-phenylphenol": "safe_with_limits",
+}

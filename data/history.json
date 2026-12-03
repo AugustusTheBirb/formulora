@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:18:29+00:00",
+ "generated_at": "2026-12-03T12:19:30+00:00",
  "notes": "Dates parsed from EUR-Lex act texts (adoption = 'of DD Month YYYY', publication = OJ header, application = 'shall apply from'); RAC opinion dates from ATP recitals. 'imputed' lists stages whose date is inferred rather than quoted. 'status' distinguishes applied vs pending events.",
  "events": [
   {
@@ -49,7 +49,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "potassium-permanganate",
@@ -98,7 +99,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "2-benzyl-2-dimethylamino-4-morpholinobutyrophenone",
@@ -147,7 +149,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "quizalofop-p-tefuryl",
@@ -196,7 +199,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 2"
   },
   {
    "substance_id": "propiconazole",
@@ -245,7 +249,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "pinoxaden",
@@ -294,7 +299,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "tetramethrin",
@@ -343,7 +349,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "1-3-4-5-6-7-hexahydro-1-3-dioxo-2h-isoindol-2-yl-methyl-1r-t",
@@ -392,7 +399,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "spirodiclofen",
@@ -441,7 +449,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Repr. 2"
   },
   {
    "substance_id": "reaction-mass-of-1-2-2-aminobutoxy-ethoxy-but-2-ylamine-and",
@@ -490,7 +499,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "1-vinylimidazole",
@@ -539,7 +549,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "amisulbrom-3-3-bromo-6-fluoro-2-methylindol-1-ylsulfonyl-n-n",
@@ -588,7 +599,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "cobalt",
@@ -643,7 +655,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 22 September 2017 concerning cobalt"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 2, Repr. 1B"
   },
   {
    "substance_id": "metaldehyde",
@@ -698,7 +711,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 22 September 2017 concerning 2,4,6,8-tetramethyl-1,3,5,7-tetraoxacyclooctane; metaldehyde"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "methylmercuric-chloride",
@@ -753,7 +767,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 15 March 2017 concerning Methylmercuric chloride"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Carc. 2, Muta. 2, Repr. 1A"
   },
   {
    "substance_id": "benzo-rst-pentaphene",
@@ -808,7 +823,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 9 June 2017 concerning benzo[rst]pentaphene"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 2"
   },
   {
    "substance_id": "dibenzo-b-def-chrysene",
@@ -863,7 +879,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 9 June 2017 concerning Dibenzo[b,def]chrysene; Dibenzo[a,h]pyrene"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 2"
   },
   {
    "substance_id": "ethanol-2-2-iminobis-n-c13-15-branched-and-linear-alkyl-deri",
@@ -918,7 +935,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 22 September 2017 concerning Ethanol, 2,2’-iminobis-, N-(C13-15-branched and linear alkyl) derivs"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "cyflumetofen",
@@ -973,7 +991,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 5 December 2017 concerning cyflumetofen (ISO); 2-methoxyethyl (RS) -2-(4-tert-butylphenyl)-2-cyano-3-oxo-3-(α,α,α- trifluoro-o-tolyl)propionate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "diisohexyl-phthalate",
@@ -1028,7 +1047,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 9 June 2017 concerning diisohexyl phthalate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "halosulfuron-methyl",
@@ -1083,7 +1103,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 22 September 2017 concerning halosulfuron-methyl (ISO); methyl 3-chloro-5{[(4,6-dimethoxypyrimidin-2-yl)carbamoyl]sulfamoyl}-1-methyl-1H-pyrazole4-carboxylate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-methylimidazole",
@@ -1138,7 +1159,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 5 December 2017 concerning 2-methylimidazole"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "metaflumizone",
@@ -1194,7 +1216,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 5 December 2017 concerning metaflumizone (ISO); (EZ)-2’-[2-(4-cyanophenyl)-1-(α,α,α -trifluoro-m-tolyl)ethylidene]-[4-(trifluoromethoxy)phenyl]carbanilohydrazide [E-isomer ≥ 90 %, Z-isomer≤ 10 % relative content] [1] (E)-2’-[2-(4-cyanophenyl)-1-(α,α,α -trifluoro-m-tolyl)ethylidene]-[4-(trifluoromethoxy)phenyl]carbanilohydrazi"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "dibutylbis-pentane-2-4-dionato-o-o-tin",
@@ -1249,7 +1272,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "Opinion of 5 December 2017 concerning Dibutylbis(pentane-2,4-dionato-O,O’)tin"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "silicon-carbide-fibres-with-diameter-3-m-length-5-m-and-aspe",
@@ -1305,7 +1329,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 9 March 2018 concerning silicon carbide fibres (with diameter < 3 μm, length > 5 μm and aspect ratio ≥ 3:1)"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "tris-2-methoxyethoxy-vinylsilane",
@@ -1360,7 +1385,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 8 June 2018 concerning tris(2-methoxyethoxy)vinylsilane; 6-(2-methoxyethoxy)-6-vinyl-2,5,7,10-tetraoxa-6-silaundecane"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "dioctyltin-dilaurate",
@@ -1415,7 +1441,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 14 September 2018 concerning dioctyltin dilaurate; [1] stannane, dioctyl-, bis(coco acyloxy) derivs. [2]"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "dibenzo-def-p-chrysene",
@@ -1470,7 +1497,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 30 November 2018 concerning dibenzo[def,p]chrysene; dibenzo[a,l]pyrene"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 2"
   },
   {
    "substance_id": "ipconazole",
@@ -1527,7 +1555,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 9 March 2018 concerning ipconazole (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "bis-2-2-methoxyethoxy-ethyl-ether",
@@ -1582,7 +1611,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 8 June 2018 concerning bis(2-(2-methoxyethoxy)ethyl)ether; tetraglyme"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "paclobutrazol",
@@ -1637,7 +1667,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 8 June 2018 concerning paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H-1,2,4-triazol-1-yl)pentan-3-ol"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 1B, Repr. 2"
   },
   {
    "substance_id": "2-2-bis-bromomethyl-propane-1-3-diol",
@@ -1692,7 +1723,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 8 June 2018 concerning 2,2-bis(bromomethyl)propane-1,3-diol"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 1B"
   },
   {
    "substance_id": "2-4-tert-butylbenzyl-propionaldehyde",
@@ -1747,7 +1779,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 28 January 2019 concerning 2-(4-tert-butylbenzyl)propionaldehyde"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "diisooctyl-phthalate",
@@ -1802,7 +1835,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 9 March 2018 concerning diisooctyl phthalate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-methoxyethyl-acrylate",
@@ -1857,7 +1891,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 9 March 2018 concerning 2-methoxyethyl acrylate"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 2, Repr. 1B"
   },
   {
    "substance_id": "sodium-n-hydroxymethyl-glycinate",
@@ -1912,7 +1947,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 14 September 2018 concerning sodium N-(hydroxymethyl)glycinate; [formaldehyde released from sodium N-(hydroxymethyl)glycinate]"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 2"
   },
   {
    "substance_id": "pyrithione-zinc",
@@ -1967,7 +2003,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 14 September 2018 concerning pyrithione zinc; (T-4)-bis[1-(hydroxy-.kappa.O) pyridine-2(1H)-thionato-.kappa.S]zinc"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "flurochloridone",
@@ -2022,7 +2059,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 30 November 2018 concerning 3-chloro-4-(chloromethyl)-1-[3-trifluoromethyl)phenyl]pyrrolidin-2-one; flurochloridone (ISO)"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "3-difluoromethyl-1-methyl-n-3-4-5-trifluorobiphenyl-2-yl-pyr",
@@ -2077,7 +2115,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 30 November 2018 concerning 3-(difluoromethyl)-1-methyl-N-(3',4',5'-trifluorobiphenyl-2-yl)pyrazole-4-carboxamide; fluxapyroxad"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "n-hydroxymethyl-acrylamide",
@@ -2132,7 +2171,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 8 June 2018 concerning N-(hydroxymethyl)acrylamide; methylolacrylamide; [NMA]"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 1B"
   },
   {
    "substance_id": "5-fluoro-1-3-dimethyl-n-2-4-methylpentan-2-yl-phenyl-1h-pyra",
@@ -2187,7 +2227,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 15 October 2018 concerning 5-fluoro-1,3-dimethyl-N-[2-(4-methylpentan-2-yl)phenyl]-1H-pyrazole-4-carboxamide; 2’-[(RS)-1,3-dimethylbutyl]-5-fluoro-1,3-dimethylpyrazole-4-carboxanilide; penflufen"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "iprovalicarb",
@@ -2242,7 +2283,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 30 November 2018 concerning iprovalicarb(ISO); isopropyl [(2S)-3-methyl-1-{[1-(4-methylphenyl)ethyl]amino}-1-oxobutan-2-yl]carbamate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "dichlorodioctylstannane",
@@ -2297,7 +2339,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 14 September 2018 concerning dichlorodioctylstannane"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "mesotrione",
@@ -2352,7 +2395,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 14 September 2018 concerning mesotrione (ISO); 2-[4-(methylsulfonyl)-2-nitrobenzoyl]-1,3-cyclohexanedione"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "hymexazol",
@@ -2407,7 +2451,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 14 September 2018 concerning hymexazol (ISO); 3-hydroxy-5-methylisoxazole"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "imiprothrin",
@@ -2462,7 +2507,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 9 March 2018 concerning imiprothrin (ISO); reaction mass of: [2,4-dioxo-(2-propyn-1-yl)imidazolidin-3-yl]methyl(1R)-cis-chrysanthemate; [2,4-dioxo-(2-propyn-1-yl)imidazolidin-3-yl]methyl(1R)-trans-chrysanthemate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "bis-dimethylbenzyl-peroxide",
@@ -2517,7 +2563,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1182",
      "quote": "Opinion of 8 June 2018 concerning bis(α,α-dimethylbenzyl) peroxide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "tetrafluoroethylene",
@@ -2576,7 +2623,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 5 December 2019 concerning tetrafluoroethylene"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "6-6-di-tert-butyl-2-2-methylenedi-p-cresol",
@@ -2635,7 +2683,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 13 June 2019 concerning 6,6'-di-tert-butyl-2,2'-methylenedi-p-cresol"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 1B"
   },
   {
    "substance_id": "5-chloro-2-methoxy-4-methyl-3-pyridyl-4-5-6-trimethoxy-o-tol",
@@ -2694,7 +2743,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 13 June 2019 concerning pyriofenone"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "rs-1-1-ethyl-4-4-mesyl-3-2-methoxyethoxy-o-toluoyl-pyrazol-5",
@@ -2753,7 +2803,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 15 March 2019 concerning tolpyralate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 2"
   },
   {
    "substance_id": "azamethiphos",
@@ -2812,7 +2863,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 13 June 2019 concerning azamethiphos"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 1B"
   },
   {
    "substance_id": "3-methylpyrazole",
@@ -2871,7 +2923,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 5 December 2019 concerning 3-methylpyrazole"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "n-methoxy-n-1-methyl-2-2-4-6-trichlorophenyl-ethyl-3-difluor",
@@ -2930,7 +2983,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 15 March 2019 concerning N-methoxy-N-[1-methyl-2-(2,4,6-trichlorophenyl)-ethyl]-3-(difluoromethyl)-1-methylpyrazole-4-carboxamide; pydiflumetofen"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 2"
   },
   {
    "substance_id": "n-2-1-1-bi-cyclopropyl-2-yl-phenyl-3-difluoromethyl-1-methyl",
@@ -2989,7 +3043,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 15 March 2019 concerning N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide; sedaxane"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "4-methylpentan-2-one",
@@ -3048,7 +3103,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 20 September 2019 concerning 4-methylpentan-2-one"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "dimethomorph",
@@ -3107,7 +3163,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 20 September 2019 concerning dimethomorph"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B, Repr. 2"
   },
   {
    "substance_id": "imazamox",
@@ -3166,7 +3223,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 5 December 2019 concerning imazamox (ISO); (RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)-5-methoxymethylnicotinic acid"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "thiamethoxam",
@@ -3225,7 +3283,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 5 December 2019 concerning thiamethoxam (ISO); 3-(2-chloro-thiazol-5-ylmethyl)-5-methyl[1,3,5]oxadiazinan-4-ylidene-N-nitroamine"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "triticonazole",
@@ -3284,7 +3343,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 20 September 2019 concerning triticonazole"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "desmedipham",
@@ -3343,7 +3403,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "Opinion of 20 September 2019 concerning desmedipham"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "ammonium-bromide",
@@ -3402,7 +3463,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 8 October 2020 concerning ammonium bromide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "dibutyltin-bis-2-ethylhexanoate",
@@ -3461,7 +3523,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning dibutyltin bis(2-ethylhexanoate)"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 2, Repr. 1B"
   },
   {
    "substance_id": "dibutyltin-di-acetate",
@@ -3520,7 +3583,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning dibutyltin di(acetate)"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "tellurium-dioxide",
@@ -3579,7 +3643,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 11 June 2020 concerning tellurium dioxide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "barium-diboron-tetraoxide",
@@ -3638,7 +3703,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning barium diboron tetraoxide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-2-dimethylpropan-1-ol-tribromo-derivative",
@@ -3698,7 +3764,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 11 June 2020 concerning 2,2-dimethylpropan-1-ol, tribromo derivative; 3-bromo-2,2-bis(bromomethyl)propan-1-ol"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "2-4-6-tri-tert-butylphenol",
@@ -3757,7 +3824,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 8 October 2020 concerning 2,4,6-tri-tert-butylphenol"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "4-4-sulphonyldiphenol",
@@ -3816,7 +3884,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning 4,4'-sulphonyldiphenol; bisphenol S; — Opinion of 10 December 2020 2-[ N -ethyl-4-[(5-nitrothiazol-2-yl)azo]-m-toluidino]ethyl acetate; C.I. Disperse Blue 124"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "benzophenone",
@@ -3875,7 +3944,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 11 June 2020 concerning benzophenone"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "quinoclamine",
@@ -3934,7 +4004,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning quinoclamine (ISO); 2-amino-3-chloro-1,4-naphthoquinone"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 2"
   },
   {
    "substance_id": "perfluoroheptanoic-acid",
@@ -3993,7 +4064,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning perfluoroheptanoic acid; tridecafluoroheptanoic acid"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "methyl-n-isopropoxycarbonyl-l-valyl-3rs-3-4-chlorophenyl-ala",
@@ -4052,7 +4124,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning methyl N -(isopropoxycarbonyl)- L -valyl-(3 RS )-3-(4-chlorophenyl)- β -alaninate; valifenalate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "6-c12-18-alkyl-branched-unsaturated-2-5-dioxopyrrolidin-1-yl",
@@ -4109,7 +4182,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning 6-[C12-18-alkyl-(branched, unsaturated)-2,5-dioxopyrrolidin-1-yl]hexanoic acid, sodium and tris(2-hydroxyethyl)ammonium salts"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "6-c10-c13-alkyl-branched-unsaturated-2-5-dioxopyrrolidin-1-y",
@@ -4168,7 +4242,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning 6-[C12-18-alkyl-(branched, unsaturated)-2,5-dioxopyrrolidin-1-yl]hexanoic acid, sodium and tris(2-hydroxyethyl)ammonium salts"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "6-c12-18-alkyl-branched-unsaturated-2-5-dioxopyrrolidin-1-yl",
@@ -4225,7 +4300,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning 6-[C12-18-alkyl-(branched, unsaturated)-2,5-dioxopyrrolidin-1-yl]hexanoic acid, sodium and tris(2-hydroxyethyl)ammonium salts"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "theophylline",
@@ -4284,7 +4360,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning theophylline; 1,3-dimethyl-3,7-dihydro-1 H -purine-2,6-dione"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "1-3-5-triazine-2-4-6-triamine",
@@ -4343,7 +4420,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning 1,3,5-triazine-2,4,6-triamine; Melamine"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "fluopicolide",
@@ -4402,7 +4480,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 11 June 2020 concerning fluopicolide (ISO); 2,6-dichloro- N -[3-chloro-5-(trifluoromethyl)-2-pyridylmethyl]benzamide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "n-2-nitrophenyl-phosphoric-triamide",
@@ -4461,7 +4540,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning N -(2-nitrophenyl)phosphoric triamide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "n-5-chloro-2-isopropylbenzyl-n-cyclopropyl-3-difluoromethyl",
@@ -4520,7 +4600,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 8 October 2020 concerning N -(5-chloro-2-isopropylbenzyl)- N -cyclopropyl-3-(difluoromethyl)-5-fluoro-1-methyl-1 H -pyrazole-4-carboxamide; isoflucypram"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 1B, Repr. 2"
   },
   {
    "substance_id": "reaction-mass-of-3-difluoromethyl-1-methyl-n-1-rs-4-sr-9-rs",
@@ -4579,7 +4660,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning reaction mass of 3-(difluoromethyl)-1-methyl- N -[(1 RS ,4 SR ,9 RS )-1,2,3,4-tetrahydro-9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole-4-carboxamide and 3-(difluoromethyl)-1-methyl- N -[(1 RS ,4 SR ,9 SR )-1,2,3,4-tetrahydro-9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole-4-carboxamide [≥ 78 % syn"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 1B"
   },
   {
    "substance_id": "margosa-ext-from-the-kernels-of-azadirachta-indica-extracted",
@@ -4638,7 +4720,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning Margosa, ext. [from the kernels of Azadirachta indica extracted with water and further processed with organic solvents]"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "cumene",
@@ -4697,7 +4780,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning cumene"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "2-ethyl-2-1-oxoallyl-oxy-methyl-1-3-propanediyl-diacrylate",
@@ -4756,7 +4840,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 17 September 2020 concerning 2-ethyl-2-[[(1-oxoallyl)oxy]methyl]-1,3-propanediyl diacrylate; 2,2-bis(acryloyloxymethyl)butyl acrylate;trimethylolpropane triacrylate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "pentapotassium-2-2-2-2-2-ethane-1-2-diylnitrilo-pentaacetate",
@@ -4769,7 +4854,7 @@
    "stages": {
     "clh_intention": null,
     "clh_proposal": null,
-    "rac_opinion": null,
+    "rac_opinion": "2020-06-11",
     "clp_atp_adopted": "2022-02-16",
     "clp_atp_published": "2022-05-03",
     "clp_atp_applies": "2023-11-23",
@@ -4784,7 +4869,9 @@
    "act": "Commission Regulation (EU) 2023/1490 (CMR Omnibus VI)",
    "atp": "Commission Delegated Regulation (EU) 2022/692 (ATP 18)",
    "annex_entry": "Annex II entry 1719",
-   "imputed": [],
+   "imputed": [
+    "rac_opinion"
+   ],
    "status": "applied",
    "sources": [
     {
@@ -4811,7 +4898,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "It shall apply from 23 November 2023"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B",
+   "notes": "RAC date imputed from the DTPA (pentetic acid) group opinion."
   },
   {
    "substance_id": "n-carboxymethyliminobis-ethylenenitrilo-tetra-acetic-acid",
@@ -4870,7 +4959,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 11 June 2020 concerning a reassessment at the request of the European Commission of the developmental toxicity of N-carboxymethyliminobis (ethylenenitrilo)tetra(acetic acid) (DTPA) and its pentasodium and pentapotassium salts"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "pentasodium-carboxylatomethyl-iminobis-ethylenenitrilo-tetra",
@@ -4883,7 +4973,7 @@
    "stages": {
     "clh_intention": null,
     "clh_proposal": null,
-    "rac_opinion": null,
+    "rac_opinion": "2020-06-11",
     "clp_atp_adopted": "2022-02-16",
     "clp_atp_published": "2022-05-03",
     "clp_atp_applies": "2023-11-23",
@@ -4898,7 +4988,9 @@
    "act": "Commission Regulation (EU) 2023/1490 (CMR Omnibus VI)",
    "atp": "Commission Delegated Regulation (EU) 2022/692 (ATP 18)",
    "annex_entry": "Annex II entry 1721",
-   "imputed": [],
+   "imputed": [
+    "rac_opinion"
+   ],
    "status": "applied",
    "sources": [
     {
@@ -4925,7 +5017,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "It shall apply from 23 November 2023"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B",
+   "notes": "RAC date imputed from the DTPA (pentetic acid) group opinion."
   },
   {
    "substance_id": "acetamiprid",
@@ -4985,7 +5079,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 4 May 2020 concerning acetamiprid (ISO); (1 E )- N -[(6-chloropyridin-3-yl)methyl]- N ’-cyano- N -methylethanimidamide; ( E )- N 1-[(6-chloro-3-pyridyl)methyl]- N 2-cyano- N 1-methylacetamidine"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "pendimethalin",
@@ -5044,7 +5139,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 8 October 2020 concerning pendimethalin (ISO); N -(1-ethylpropyl)-2,6-dinitro-3,4-xylidene"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "bentazone",
@@ -5103,7 +5199,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0692",
      "quote": "Opinion of 10 December 2020 concerning bentazone (ISO); 3-isopropyl-2,1,3-benzothiadiazine-4-one-2,2-dioxide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "diphenyl-2-4-6-trimethylbenzoyl-phosphine-oxide",
@@ -5162,7 +5259,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-2-6-6-tetrabromo-4-4-isopropylidenediphenol",
@@ -5221,7 +5319,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning 2,2',6,6'-tetrabromo-4,4'-isopropylidenediphenol; tetrabromobisphenol-A"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "transfluthrin",
@@ -5280,7 +5379,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning transfluthrin (ISO); 2,3,5,6-tetrafluorobenzyl (1R,3S)-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "clothianidin",
@@ -5339,7 +5439,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning clothianidin (ISO); (E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl-2-nitroguanidine"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "benzyl-diethylamino-diphenylphosphonium-4-1-1-1-3-3-3-hexafl",
@@ -5398,7 +5499,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning benzyl(diethylamino)diphenylphosphonium 4-[1,1,1,3,3,3-hexafluoro-2-(4-hydroxyphenyl)propan-2-yl]phenolate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "benzyltriphenylphosphonium-salt-with-4-4-2-2-2-trifluoro-1-t",
@@ -5457,7 +5559,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning benzyltriphenylphosphonium, salt with 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]bis[phenol] (1:1)"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "reaction-mass-of-4-4-2-2-2-trifluoro-1-trifluoromethyl-ethyl",
@@ -5514,7 +5617,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning reaction mass of 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol and benzyl(diethylamino)diphenylphosphonium 4-[1,1,1,3,3,3-hexafluoro-2-(4-hydroxyphenyl)propan-2-yl]phenolate (1:1)"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "reaction-mass-of-4-4-2-2-2-trifluoro-1-trifluoromethyl-ethyl",
@@ -5571,7 +5675,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning reaction mass of 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol and benzyltriphenylphosphonium, salt with 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol (1:1)"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "dimethyl-propylphosphonate",
@@ -5630,7 +5735,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning dimethyl propylphosphonate"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 1B, Repr. 1B"
   },
   {
    "substance_id": "dibutyltin-maleate",
@@ -5689,7 +5795,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning dibutyltin maleate"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 2, Repr. 1B"
   },
   {
    "substance_id": "dibutyltin-oxide",
@@ -5748,7 +5855,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 16 September 2021 concerning dibutyltin oxide"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 2, Repr. 1B"
   },
   {
    "substance_id": "reaction-mass-of-1-2-3-epoxypropoxy-2-2-bis-2-3-epoxypropoxy",
@@ -5805,7 +5913,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 10 June 2021 concerning reaction mass of 1-(2,3-epoxypropoxy)-2,2-bis ((2,3-epoxypropoxy)methyl) butane and 1-(2,3-epoxypropoxy)-2-((2,3-epoxypropoxy)methyl)-2-hydroxymethyl butane"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "4-4-2-2-2-trifluoro-1-trifluoromethyl-ethylidene-diphenol",
@@ -5864,7 +5973,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning 4,4'-[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]diphenol; bisphenol AF"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "benfluralin",
@@ -5923,7 +6033,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning benfluralin (ISO); N-butyl-N-ethyl-α,α,α-trifluoro-2,6-dinitro-p-toluidine"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Repr. 2"
   },
   {
    "substance_id": "n-n-dimethyl-p-toluidine",
@@ -5982,7 +6093,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 10 June 2021 concerning N,N-dimethyl-p-toluidine"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "1-4-benzenediamine-n-n-mixed-ph-and-tolyl-derivs",
@@ -6041,7 +6153,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 26 November 2021 concerning 1,4-Benzenediamine, N,N’-mixed Ph and tolyl derivs.; Reaction mass of N-phenyl,N’-o-tolyl-phenylene diamine, N,N’-diphenyl-p-phenylene diamine and N,N’-di-o-tolyl-phenylene diamine"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "4-nitrosomorpholine",
@@ -6100,7 +6213,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 10 June 2021 concerning 4-nitrosomorpholine"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 2"
   },
   {
    "substance_id": "difenoconazole",
@@ -6159,7 +6273,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 10 June 2021 concerning difenoconazole (ISO); 1-({2-[2-chloro-4-(4-chlorophenoxy)phenyl]-4-methyl-1,3-dioxolan-2-yl}methyl)-1H-1,2,4-triazole; 3-chloro-4-[(2RS,4RS;2RS,4SR)-4-methyl-2-(1H-1,2,4-triazol-1-ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "4-methylimidazole",
@@ -6218,7 +6333,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 26 November 2021 concerning 4-methylimidazole"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Carc. 2, Repr. 1B"
   },
   {
    "substance_id": "3-3-dimethylbiphenyl-4-4-diyl-diisocyanate",
@@ -6277,7 +6393,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning 3,3'-dimethylbiphenyl-4,4'-diyl diisocyanate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "foramsulfuron",
@@ -6338,7 +6455,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0197",
      "quote": "Opinion of 18 March 2021 concerning foramsulfuron (ISO); 2-{[(4,6-dimethoxypyrimidin-2-yl)carbamoyl]sulfamoyl}-4-formamido-N,N-dimethylbenzamide; 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2-dimethylcarbamoyl-5-formamidophenylsulfonyl)urea"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "multi-walled-carbon-tubes-synthetic-graphite-in-tubular-shap",
@@ -6395,7 +6513,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 18 March 2022 concerning multi-walled carbon tubes (synthetic graphite in tubular shape) with a geometric tube diameter range ≥ 30 nm to < 3 μm and a length ≥ 5 μm and aspect ratio > 3:1, including multi-walled carbon nanotubes, MWC(N)T"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "reaction-mass-of-1-3-dioxan-5-ol-and-1-3-dioxolan-4-ylmethan",
@@ -6452,7 +6571,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 1 December 2022 concerning reaction mass of 1,3-dioxan-5-ol and 1,3-dioxolan-4-ylmethanol"
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "acetone-oxime",
@@ -6511,7 +6631,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 18 March 2022 concerning acetone oxime"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "2-dimethylamino-2-4-methylphenyl-methyl-1-4-morpholin-4-yl-p",
@@ -6570,7 +6691,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 2 June 2022 concerning 2-(dimethylamino)-2-[(4-methylphenyl)methyl]-1-[4-(morpholin-4-yl)phenyl]butan-1-one"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-3-epoxypropyl-neodecanoate",
@@ -6629,7 +6751,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 18 March 2022 concerning 2,3-epoxypropyl neodecanoate"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 2"
   },
   {
    "substance_id": "benthiavalicarb-isopropyl",
@@ -6688,7 +6811,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 18 March 2022 concerning benthiavalicarb-isopropyl (ISO); isopropyl [(S)-1-{[(R)-1-(6-fluoro-1,3-benzothiazol-2-yl)ethyl]carbamoyl}-2-methylpropyl]carbamate"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Repr. 2"
   },
   {
    "substance_id": "7-oxabicyclo-4-1-0-hept-3-ylmethyl-7-oxabicyclo-4-1-0-heptan",
@@ -6747,7 +6871,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 2 June 2022 concerning 7-oxabicyclo[4.1.0]hept-3-ylmethyl 7-oxabicyclo[4.1.0]heptane-3-carboxylate"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 2"
   },
   {
    "substance_id": "sodium-3-allyloxy-2-hydroxypropanesulphonate",
@@ -6806,7 +6931,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 15 September 2022 concerning Sodium 3-(allyloxy)-2-hydroxypropanesulphonate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "1-4-dichloro-2-nitrobenzene",
@@ -6865,7 +6991,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 1 December 2022 concerning 1,4-dichloro-2-nitrobenzene"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B"
   },
   {
    "substance_id": "fenpropidin",
@@ -6924,7 +7051,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 1 December 2022 concerning fenpropidin (ISO); (R,S)-1-[3-(4-tert-butylphenyl)-2-methylpropyl]piperidine. (3) The Commission has received additional information from stakeholders contesting the scientific assessment set out in the RAC opinions of 18 March 2022 concerning benthiavalicarb-isopropyl, 2,3-epoxypropyl neodecanoate,"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "n-n-methylenediacrylamide",
@@ -6983,7 +7111,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 15 September 2022 concerning N,N'-methylenediacrylamide"
     }
-   ]
+   ],
+   "hazard_class": "Muta. 1B"
   },
   {
    "substance_id": "tert-butyl-2-ethylperoxyhexanoate",
@@ -7042,7 +7171,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 1 December 2022 concerning tert-butyl 2-ethylperoxyhexanoate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "trimethyl-borate",
@@ -7101,7 +7231,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 15 September 2022 concerning trimethyl borate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "s-metolachlor",
@@ -7160,7 +7291,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 2 June 2022 concerning S-metolachlor (ISO); 2-chloro-N-(2-ethyl-6-methylphenyl)-N-[(2S)-1-methoxypropan-2-yl]acetamide; (R a S a)-2-chloro-N-(6-ethyl-o-tolyl)-N-[(1S)-2-methoxy-1-methylethyl]acetamide [contains 80-100 % 2-chloro-N-(2-ethyl-6-methylphenyl)-N-[(2S)-1-methoxypropan-2-yl]acetamide and 0-20 % 2-chloro-N-(2-eth"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "pyraclostrobin",
@@ -7219,7 +7351,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "Opinion of 1 December 2022 concerning pyraclostrobin (ISO); methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3-yl]oxymethyl}phenyl) N-methoxy carbamate"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2"
   },
   {
    "substance_id": "salicylic-acid",
@@ -7275,7 +7408,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1480",
      "quote": "COMMISSION REGULATION (EU) 2018/1480 of 4 October 2018"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2",
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "titanium-dioxide",
@@ -7335,7 +7470,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0217",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2020/217 of 4 October 2019"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2",
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "methyl-salicylate",
@@ -7395,7 +7532,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R0849",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2021/849 of 11 March 2021"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2",
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "silver",
@@ -7459,7 +7598,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2024/2564 of 19 June 2024"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2",
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "hexyl-salicylate",
@@ -7519,7 +7660,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2024/2564 of 19 June 2024"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 2",
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "o-phenylphenol",
@@ -7579,7 +7722,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2564",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2024/2564 of 19 June 2024"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2",
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "2-ethylhexanoic-acid-monoester-with-propane-1-2-diol",
@@ -7627,7 +7772,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "propylenedinitrilodi-o-cresol",
@@ -7675,7 +7821,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "ozone",
@@ -7723,7 +7870,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2, Muta. 2"
   },
   {
    "substance_id": "dinitrogen-oxide",
@@ -7771,7 +7919,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "9-octadecenoic-acid-z-sulfonated-potassium-salts",
@@ -7820,7 +7969,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-3-epoxypropyl-isopropyl-ether",
@@ -7868,7 +8018,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "tetrahydrofurfuryl-methacrylate",
@@ -7916,7 +8067,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "trimethyl-phosphate",
@@ -7964,7 +8116,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1B, Muta. 1B, Repr. 1B"
   },
   {
    "substance_id": "fluoroethylene",
@@ -8012,7 +8165,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 1A, Muta. 2"
   },
   {
    "substance_id": "2-bromo-3-3-3-trifluoroprop-1-ene",
@@ -8060,7 +8214,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Repr. 1B"
   },
   {
    "substance_id": "2-phenylpropene-methylstyrene",
@@ -8108,7 +8263,8 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1222",
      "quote": "COMMISSION DELEGATED REGULATION (EU) 2025/1222 of 2 April 2025"
     }
-   ]
+   ],
+   "hazard_class": "Carc. 2"
   },
   {
    "substance_id": "retinol",
@@ -8162,7 +8318,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "alpha-arbutin",
@@ -8214,7 +8372,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "arbutin",
@@ -8266,7 +8426,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "4-methylbenzylidene-camphor",
@@ -8318,7 +8480,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "inconclusive"
   },
   {
    "substance_id": "genistein",
@@ -8370,7 +8534,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "daidzein",
@@ -8422,7 +8588,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "kojic-acid",
@@ -8474,7 +8642,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "triclosan",
@@ -8528,7 +8698,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "triclocarban",
@@ -8582,7 +8754,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996",
      "quote": "| | 2024/996 | 4.4.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "benzophenone-3",
@@ -8634,7 +8808,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1176",
      "quote": "| 8.7.2022 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "octocrylene",
@@ -8686,7 +8862,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1176",
      "quote": "| 8.7.2022 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "homosalate",
@@ -8734,7 +8912,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
      "quote": "| 11.11.2022 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "bht",
@@ -8782,7 +8962,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
      "quote": "| 11.11.2022 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "acid-yellow-3",
@@ -8830,7 +9012,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2195",
      "quote": "| 11.11.2022 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "styrene-acrylates-copolymer-nano",
@@ -8880,7 +9064,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0858",
      "quote": "| | 2024/858 | 15.3.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "inconclusive"
   },
   {
    "substance_id": "copper-nano",
@@ -8932,7 +9118,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0858",
      "quote": "| | 2024/858 | 15.3.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "inconclusive"
   },
   {
    "substance_id": "gold-nano",
@@ -8984,7 +9172,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0858",
      "quote": "| | 2024/858 | 15.3.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "inconclusive"
   },
   {
    "substance_id": "hydroxyapatite-nano",
@@ -9036,7 +9226,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0858",
      "quote": "| | 2024/858 | 15.3.2024 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "triphenyl-phosphate",
@@ -9088,7 +9280,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0909",
      "quote": "| | 2026/909 | 28.4.2026 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "inconclusive"
   },
   {
    "substance_id": "citral",
@@ -9140,7 +9334,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0909",
      "quote": "| | 2026/909 | 28.4.2026 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "benzyl-salicylate",
@@ -9192,7 +9388,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0909",
      "quote": "| | 2026/909 | 28.4.2026 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "zinc-salts-water-soluble",
@@ -9248,7 +9446,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0909",
      "quote": "| | 2026/909 | 28.4.2026 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "aluminium",
@@ -9300,7 +9500,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0909",
      "quote": "| | 2026/909 | 28.4.2026 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "acetylated-vetiver-oil",
@@ -9352,7 +9554,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0909",
      "quote": "| | 2026/909 | 28.4.2026 |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "methyl-n-methylanthranilate",
@@ -9400,7 +9604,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0135",
      "quote": "| 1.2.2022 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "dihydroxyacetone",
@@ -9448,7 +9654,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1099",
      "quote": "| 6.7.2021 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "2-chloro-p-phenylenediamine",
@@ -9496,7 +9704,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0681",
      "quote": "| 2.5.2019 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "hicc-lyral",
@@ -9545,7 +9755,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1410",
      "quote": "| 3.8.2017 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "atranol",
@@ -9593,7 +9805,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1410",
      "quote": "| 3.8.2017 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "chloroatranol",
@@ -9641,7 +9855,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1410",
      "quote": "| 3.8.2017 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "o-phenylphenol-2018",
@@ -9689,7 +9905,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1847",
      "quote": "| 27.11.2018 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "unsafe"
   },
   {
    "substance_id": "hema",
@@ -9737,7 +9955,9 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1682",
      "quote": "| 13.11.2020 | EN |"
     }
-   ]
+   ],
+   "hazard_class": null,
+   "sccs_conclusion": "safe_with_limits"
   },
   {
    "substance_id": "benzophenone-1",
@@ -9777,7 +9997,8 @@
      "url": "https://criticalcatalyst.com/european-union-will-ban-and-restrict-new-substances-in-cosmetics-omnibus-act-ix",
      "quote": "On 8 July 2026, the European Commission notified the World Trade Organization (WTO) about the draft Omnibus Act IX, proposing amendments to Annexes II, III, and V of the EU Cosmetics Regulation."
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "benzophenone-2",
@@ -9817,7 +10038,8 @@
      "url": "https://criticalcatalyst.com/european-union-will-ban-and-restrict-new-substances-in-cosmetics-omnibus-act-ix",
      "quote": "On 8 July 2026, the European Commission notified the World Trade Organization (WTO) about the draft Omnibus Act IX, proposing amendments to Annexes II, III, and V of the EU Cosmetics Regulation."
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "basic-brown-16",
@@ -9857,7 +10079,8 @@
      "url": "https://criticalcatalyst.com/european-union-will-ban-and-restrict-new-substances-in-cosmetics-omnibus-act-ix",
      "quote": "On 8 July 2026, the European Commission notified the World Trade Organization (WTO) about the draft Omnibus Act IX, proposing amendments to Annexes II, III, and V of the EU Cosmetics Regulation."
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "basic-blue-99",
@@ -9897,7 +10120,8 @@
      "url": "https://criticalcatalyst.com/european-union-will-ban-and-restrict-new-substances-in-cosmetics-omnibus-act-ix",
      "quote": "On 8 July 2026, the European Commission notified the World Trade Organization (WTO) about the draft Omnibus Act IX, proposing amendments to Annexes II, III, and V of the EU Cosmetics Regulation."
     }
-   ]
+   ],
+   "hazard_class": null
   },
   {
    "substance_id": "prostaglandin-analogues",
@@ -9935,7 +10159,8 @@
      "url": "https://criticalcatalyst.com/european-union-will-ban-and-restrict-new-substances-in-cosmetics-omnibus-act-ix",
      "quote": "On 8 July 2026, the European Commission notified the World Trade Organization (WTO) about the draft Omnibus Act IX, proposing amendments to Annexes II, III, and V of the EU Cosmetics Regulation."
     }
-   ]
+   ],
+   "hazard_class": null
   }
  ]
 }
