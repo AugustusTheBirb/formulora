@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:18:49+00:00",
+ "generated_at": "2026-12-03T12:19:25+00:00",
  "as_of": "2026-12-03",
  "stage_vocabulary": {
   "clh_intention": "Member State registered intention to propose harmonised classification (ECHA Registry of intentions)",
@@ -12,6 +12,8 @@
   "exemption_request": "Industry dossier to keep a CMR in cosmetics under Art. 15 (turns ban into restriction if SCCS positive)",
   "no_defence": "No exemption dossier submitted: full ban expected",
   "sccs_mandate": "Commission asked SCCS for an opinion",
+  "bpr_assessment": "Biocides (BPR) competent-authority assessment report",
+  "bpc_opinion": "ECHA Biocidal Products Committee opinion",
   "sccs_preliminary": "SCCS preliminary opinion published for comments",
   "sccs_final": "SCCS final opinion (contract alias: sccs_opinion)",
   "wto_notified": "Draft cosmetics regulation notified to WTO TBT",
@@ -3196,6 +3198,76 @@
       "COLORANT"
      ],
      "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/97171"
+    }
+   ]
+  },
+  {
+   "id": "ethanol",
+   "name": "Ethanol",
+   "inci_names": [
+    "Alcohol",
+    "Alcohol Denat."
+   ],
+   "synonyms": [
+    "Ethyl alcohol",
+    "SD Alcohol"
+   ],
+   "cas": [
+    "64-17-5"
+   ],
+   "ec": [
+    "200-578-6"
+   ],
+   "hazard_class": "CMR status open (BPR review): Repr. 2 proposed by Greece in 2024; BPC WG discussed Carc. 1/Repr. 1",
+   "cosmetic_uses": "Solvent in perfumes, body mists, hair sprays, toners, hand gels.",
+   "current_eu_status": "allowed",
+   "annex_entry": null,
+   "route": "watch",
+   "demo_priority": true,
+   "notes": "Low near-term risk: no CLH dossier on ethanol; included because audiences ask about it. Any future CMR classification would need a CLH process (3+ years).",
+   "pipeline": [
+    {
+     "stage": "bpr_assessment",
+     "date": "2024-03-01",
+     "detail": "Greek BPR assessment report proposed Repr. 2 (H361).",
+     "source_url": "https://i-k.ch/wp-content/uploads/2026/03/Ethanol_CMR_20260310_en.pdf",
+     "quote": "the assessment report from Greece proposed, among other things, that ethanol be classified as “possibly toxic to reproduction” (Repr. 2, H361).",
+     "status": "occurred",
+     "quote_verified": true
+    },
+    {
+     "stage": "bpc_opinion",
+     "date": "2026-02-23",
+     "detail": "ECHA Biocidal Products Committee supported approval but did not conclude on CMR properties (data gaps).",
+     "source_url": "https://personalcareinsights.com/news/echa-backs-ethanol-disinfectants.html",
+     "quote": "The committee did not conclude whether the substance has carcinogenic or reproductive properties because of a lack of relevant scientific evidence on ethanol’s exposure routes.",
+     "status": "occurred",
+     "quote_verified": true
+    }
+   ],
+   "inci_check": [
+    {
+     "inci": "Alcohol",
+     "in_cosing": false,
+     "cosing_cas": [],
+     "functions": [],
+     "cosing_url": null
+    },
+    {
+     "inci": "Alcohol Denat.",
+     "in_cosing": true,
+     "cosing_cas": [
+      "64-17-5"
+     ],
+     "functions": [
+      "ANTIFOAMING",
+      "ANTIMICROBIAL",
+      "ASTRINGENT",
+      "FRAGRANCE",
+      "SOLVENT",
+      "VISCOSITY CONTROLLING"
+     ],
+     "cosing_url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74174"
     }
    ]
   },
