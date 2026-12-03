@@ -106,14 +106,13 @@ async def verify_many(pairs: list[tuple[str, str]], force: bool = False) -> dict
                 r = await client.post(KEENABLE_URL, headers={"X-API-Key": key}, json={"urls": batch})
                 r.raise_for_status()
                 data = r.json()
-                items = data.get("results") or data.get("pages") or data.get("data") if isinstance(data, dict) else data
-                if isinstance(items, list) and len(items) == len(batch):
+                items = data.get("results") if isinstance(data, dict) else data
+                for it in items or []:
+                    if isinstance(it, dict) and it.get("url") in todo:
+                        texts[it["url"]] = norm(f"{it.get('title') or ''} {it.get('content') or ''}")
+                if not texts and isinstance(items, list) and len(items) == len(batch):
                     for u, it in zip(batch, items):
                         texts[u] = norm(" ".join(_strings(it)))
-                else:
-                    blob = norm(" ".join(_strings(data)))
-                    for u in batch:
-                        texts[u] = blob
             except Exception as e:  # network / quota: leave unverified, don't cache failures as False
                 for u in batch:
                     for q in todo[u]:

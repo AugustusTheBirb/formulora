@@ -4,7 +4,12 @@ from __future__ import annotations
 import os
 from datetime import date
 
-from fastapi import FastAPI, HTTPException, Query, Request
+import asyncio
+import importlib
+import inspect
+import sys
+
+from fastapi import FastAPI, File, Form, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -12,8 +17,8 @@ from pydantic import BaseModel, Field
 
 from . import verify as V
 from .backtest import run_backtest
-from .data import REPO_DIR, Store
-from .forecast import LeadModel, forecast_substance, parse_date
+from .data import BACKEND_DIR, REPO_DIR, Store
+from .forecast import LeadModel, forecast_substance, parse_date, risk_bucket
 from .inci import Matcher, parse_and_match
 
 app = FastAPI(title="Banwatch API", version="0.1.0")
@@ -57,6 +62,58 @@ class AnalyzeRequest(BaseModel):
     markets: list[str] = ["EU"]
     as_of: str | None = None          # optional: analyse as if on this date
     verify: bool = False              # re-fetch sources via Keenable (slow); default uses cache only
+    llm: bool | None = None           # LLM adjustment (live only); default: env BANWATCH_LLM=1
+
+
+# ------------------------------------------------------------------ optional LLM layer (backend/llm, other branch)
+_LLM_MOD = None
+P_CLIP = (0.02, 0.98)
+
+
+def llm_module():
+    """backend/llm if importable, else None. Never used by /api/backtest."""
+    global _LLM_MOD
+    if _LLM_MOD is None:
+        try:
+            if str(BACKEND_DIR) not in sys.path:
+                sys.path.insert(0, str(BACKEND_DIR))
+            _LLM_MOD = importlib.import_module("llm")
+        except Exception:
+            _LLM_MOD = False
+    return _LLM_MOD or None
+
+
+def llm_enabled(flag: bool | None) -> bool:
+    on = flag if flag is not None else os.environ.get("BANWATCH_LLM") == "1"
+    m = llm_module()
+    return bool(on and m and hasattr(m, "adjust_forecast"))
+
+
+async def apply_llm(sub: dict, base: dict, as_of: date) -> dict:
+    """Statistical forecast stays the anchor; the LLM layer may shift it (capped there at ±1 logit).
+    Legally fixed / no-pipeline cases are not adjusted. Output probabilities clipped to [0.02, 0.98]."""
+    if base.get("method") in ("legally_fixed", "no_pipeline"):
+        return base
+    fn = llm_module().adjust_forecast
+    try:
+        if inspect.iscoroutinefunction(fn):
+            adj = await fn(sub, base, as_of=as_of, enabled=True)
+        else:   # sync network calls: run off the event loop, in parallel across ingredients
+            adj = await asyncio.to_thread(fn, sub, base, as_of=as_of, enabled=True)
+    except Exception as e:
+        return {**base, "llm": {"applied": False, "error": type(e).__name__}}
+    if not isinstance(adj, dict):
+        return base
+    out = {**base, **adj}
+    for h in (12, 24, 36):
+        k = f"p_ban_{h}m"
+        if out.get(k) is not None:
+            out[k] = round(min(P_CLIP[1], max(P_CLIP[0], float(out[k]))), 4)
+    out["risk"] = risk_bucket(out["p_ban_12m"], out["p_ban_24m"], out["p_ban_36m"], True)
+    out["statistical"] = {k: base.get(k) for k in ("p_ban_12m", "p_ban_24m", "p_ban_36m", "expected_date",
+                                                     "interval_80", "risk", "reason")}
+    out.setdefault("llm", {"applied": True})
+    return out
 
 
 def evidence_for(sub: dict, as_of: date) -> list[dict]:
@@ -84,7 +141,8 @@ def health():
             "generated_at": S.store.generated_at, "n_substances": len(S.store.substances),
             "n_history_events": len(S.store.history), "model": S.model.source,
             "using_fixtures": any(str(v).startswith("fixture") for v in S.store.sources.values()),
-            "keenable_configured": V._api_key() is not None}
+            "keenable_configured": V._api_key() is not None,
+            "llm_layer_available": bool(llm_module()), "llm_default_on": os.environ.get("BANWATCH_LLM") == "1"}
 
 
 @app.post("/api/admin/reload")
@@ -95,7 +153,12 @@ def admin_reload():
 
 @app.post("/api/analyze")
 async def analyze(req: AnalyzeRequest):
+    return await analyze_text(req)
+
+
+async def analyze_text(req: AnalyzeRequest) -> dict:
     as_of = parse_date(req.as_of) or today()
+    use_llm = llm_enabled(req.llm)
     matches = parse_and_match(req.inci_text, S.matcher)
     subs = S.store.by_id
     out = []
@@ -125,6 +188,12 @@ async def analyze(req: AnalyzeRequest):
                     "cosmetic_uses": sub.get("cosmetic_uses"), "forecast": fc,
                     "evidence": evidence_for(sub, as_of)})
 
+    if use_llm:
+        tracked = [i for i in out if i["tracked"]]
+        adjusted = await asyncio.gather(*(apply_llm(subs[i["matched_id"]], i["forecast"], as_of) for i in tracked))
+        for i, fc in zip(tracked, adjusted):
+            i["forecast"] = fc
+
     if req.verify:
         pairs = [(e["source_url"], e["quote"]) for i in out for e in i["evidence"] if e.get("source_url")]
         res = await V.verify_many(pairs)
@@ -148,9 +217,25 @@ async def analyze(req: AnalyzeRequest):
         headline = f"No likely bans in 3 years; {watch} ingredient{'s' if watch > 1 else ''} on the watch list."
     else:
         headline = f"None of the {n} ingredients has a known EU ban pipeline."
-    return {"as_of": as_of.isoformat(), "markets": req.markets, "ingredients": out,
+    return {"as_of": as_of.isoformat(), "markets": req.markets, "llm_adjusted": use_llm, "ingredients": out,
             "summary": {"n": n, "banned": banned, "restricted": restricted, "at_risk": len(at_risk),
                         "watch": watch, "untracked": sum(not i["tracked"] for i in out), "headline": headline}}
+
+
+@app.post("/api/analyze-image")
+async def analyze_image(image: UploadFile = File(...), llm: bool | None = Form(None), as_of: str | None = Form(None),
+                        verify: bool = Form(False)):
+    m = llm_module()
+    if not m or not hasattr(m, "ocr_label"):
+        raise HTTPException(501, "OCR not available: backend/llm (ocr_label) is not installed yet. Paste the INCI text instead.")
+    data = await image.read()
+    if len(data) > 15 * 1024 * 1024:
+        raise HTTPException(413, "image too large (max 15 MB)")
+    text = (await m.ocr_label(data)) if inspect.iscoroutinefunction(m.ocr_label) else await asyncio.to_thread(m.ocr_label, data)
+    if not text or not str(text).strip():
+        raise HTTPException(422, "no ingredient text recognised in the image")
+    res = await analyze_text(AnalyzeRequest(inci_text=str(text)[:20000], as_of=as_of, verify=verify, llm=llm))
+    return {"ocr_text": text, **res}
 
 
 @app.get("/api/substances")
