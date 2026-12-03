@@ -521,7 +521,7 @@ def forecast(stages: dict[str, date], as_of: date, model: LeadModel, route: str 
                      f" The CLP classification applies from {point.isoformat()}; Art. 15 bans normally apply on that date (prior weight {a:.0%}).")
     elif proposed_date and proposed_date > as_of:
         point, w = proposed_date, PRIOR_PROPOSED_DATE_KEPT
-        point_txt = (f" The draft measure proposes application from {proposed_date.isoformat()} "
+        point_txt = (f" The draft measure implies application from {proposed_date.isoformat()} "
                      f"(assumed kept with {w:.0%} probability if adopted; not yet law).")
     t_pt = months_between(d_s, point) if point else None
     if t_pt is not None and t_pt <= e:
@@ -585,5 +585,11 @@ def forecast_substance(sub: dict, as_of: date, model: LeadModel) -> dict:
             fixed = st["ban_applies"]          # legally fixed future date (adopted act)
         elif any(x in known for x in PROPOSAL_STAGES):
             proposed = st["ban_applies"]       # date in a draft measure, not yet adopted
+    if fixed is None and proposed is None and "ban_applies" not in known and any(x in known for x in PROPOSAL_STAGES):
+        # 'estimated' application date derived from the draft's transition period (e.g. entry into force + 12 months)
+        est = [parse_date(p.get("date")) for p in sub.get("pipeline", [])
+               if p.get("stage") == "ban_applies" and (p.get("status") or "").lower() == "estimated"]
+        est = [d for d in est if d and d > as_of]
+        proposed = min(est) if est else None
     return forecast(known, as_of, model, route=sub.get("route"), hazard_class=sub.get("hazard_class"),
                     proposed_date=proposed, fixed_ban_date=fixed)

@@ -121,7 +121,9 @@ def test_step_status_handling():
     f = forecast_substance(sched, date(2026, 12, 3), m)
     assert f["method"] == "legally_fixed" and f["expected_date"] == "2027-06"
     g = forecast_substance(est, date(2026, 12, 3), m)
-    assert g["method"] != "legally_fixed" and g["stage"] == "wto_notified" and g["point_date"] is None
+    # estimated dates are not facts: no legal fix, estimated clp_atp_adopted ignored; the estimated
+    # application date is only used as a draft-proposal point mass
+    assert g["method"] != "legally_fixed" and g["stage"] == "wto_notified" and g["point_date"] == "2027-06-01"
     # scheduled date of an adopted act is legally fixed even without an omnibus_adopted step
     sched2 = {"pipeline": [{"stage": "committee_vote", "date": "2026-09-21", "status": "occurred"},
                            {"stage": "ban_applies", "date": "2027-02-01", "status": "scheduled"}]}
